@@ -1,5 +1,26 @@
 [
   {
+    "title": "At XPeng AI Day 2026, He Xiaopeng Says the Brain and Body Must Evolve Together",
+    "link": "https://pandaily.com/xpeng-ai-day-2026-he-xiaopeng-brain-and-body-must-evolve-together",
+    "published": "Sat, 28 Nov 2026 09:56:13 GMT",
+    "keywords": [
+      "humanoid",
+      "Physical AI"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-11-28 19:53:20",
+    "ai_summary": {
+      "title_ja": "XPeng AI Day 2026：何小鵬CEOが脳と体の進化の同期発展を強調",
+      "summary": "XPengが広州で開催した第8回AI Dayでは、自動車、IRONヒューマノイド、YOYO-01ロボタクシー、Aridge飛行車両に対応した統一的なPhysical AIスタックを発表した。CEOの何小鵬は、物理的AIシステムにおいて、ソフトウェア（脳）とハードウェア（体）の同時進化の重要性を主張している。",
+      "insights": [
+        "Physical AI時代において、異なるロボティクスプラットフォーム（車、ヒューマノイド、エアモビリティ）間で共通のAIアーキテクチャを統合することで、スケーラビリティと開発効率を大幅に向上させる可能性",
+        "脳（AI/ソフトウェア）と体（ハードウェア/機構設計）の協調進化という哲学的アプローチが、単なるAI性能追求ではなく、実用的で適応性の高いロボティクスシステムの構築に不可欠",
+        "XPengが自動車産業から複数のロボティクス領域への多角化を推進することで、AIスタック活用の汎用性を検証し、業界標準化の可能性を探索している"
+      ]
+    }
+  },
+  {
     "title": "GXO doubling down on robotics in 2027",
     "link": "https://www.therobotreport.com/gxo-doubling-down-on-robotics-in-2027/",
     "published": "Fri, 27 Nov 2026 13:56:43 +0000",
