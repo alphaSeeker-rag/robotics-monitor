@@ -1,5 +1,242 @@
 [
   {
+    "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+    "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+    "published": "Mon, 30 Nov 2026 21:27:48 +0000",
+    "keywords": [
+      "robotics",
+      "Physical AI"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-01 01:45:02",
+    "ai_summary": {
+      "title_ja": "MassRobotics、AWS、NVIDIAがフィジカルAIスタートアップを募集",
+      "summary": "MassRobotics、AWS、NVIDIAが第3期Physical AI Fellowshipプログラムを実施し、ロボティクススタートアップの開発・商用化を支援する。プログラムでは実践的なエンジニアリング支援、専門家メンタリング、最大20万ドルのAWSクレジットを提供する。",
+      "insights": [
+        "大手テック企業（AWS、NVIDIA）とロボティクスハブ（MassRobotics）の連携により、フィジカルAI分野のスタートアップエコシステムが急速に成熟・拡大している",
+        "クラウドインフラ（AWSクレジット）とAIチップ（NVIDIA）の組み合わせが、スタートアップの技術開発コストを大幅に削減し、商用化の加速に直結している",
+        "複数年にわたるFellowshipプログラム（第3期）の継続実施から、フィジカルAI領域が産業化の重要段階に入り、投資・育成の対象として認識されている"
+      ]
+    }
+  },
+  {
+    "title": "China imposes export controls on robotics",
+    "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+    "published": "Mon, 30 Nov 2026 21:04:29 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-01 01:45:06",
+    "ai_summary": {
+      "title_ja": "中国、ロボティクス分野に輸出規制を課す",
+      "summary": "中国が特定のロボット、部品、ソフトウェア、および関連技術に対する輸出規制を新たに実施した。この規制措置はグローバルなサプライチェーンに混乱をもたらし、国際的なロボティクス産業の関係を複雑化させる可能性がある。",
+      "insights": [
+        "地政学的な技術規制：中国による戦略的なロボティクス技術の輸出統制は、米国などの対中技術規制への報復的措置の可能性がある",
+        "サプライチェーン再編のリスク：ロボット部品・ソフトウェアの供給源多様化が急務となり、調達コストと納期の増加が予想される",
+        "産業標準化の複雑化：国家ごとの異なる規制フレームワークにより、ロボティクス企業のグローバル展開戦略の見直しが必要になる"
+      ]
+    }
+  },
+  {
+    "title": "Why humanoids need more than position feedback",
+    "link": "https://www.therobotreport.com/why-humanoids-need-more-than-position-feedback/",
+    "published": "Mon, 30 Nov 2026 18:22:07 +0000",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-01 01:45:10",
+    "ai_summary": {
+      "title_ja": "ヒューマノイドロボットに必要なのはポジションフィードバック以上のもの",
+      "summary": "ヒューマノイドロボットの開発者は、従来のポジション(位置)フィードバックだけでなく、直接的な力とトルクセンシングの活用を検討する必要がある。力とトルクセンシングにより、ロコモーション(移動)、器用性、安全性、リアルタイム制御の向上が実現できる。",
+      "insights": [
+        "位置フィードバックのみでは、ヒューマノイドロボットが環境との複雑な相互作用に適応できず、器用性と動的安定性が制限される",
+        "力とトルクセンシングはロボットの安全性を向上させ、人間との接触時の力加減制御とリアルタイム衝突検出を可能にする",
+        "直接力覚フィードバックループはロボットの自律性を高め、不規則な地形でのロコモーション制御と精密な把持操作の実現を促進する"
+      ]
+    }
+  },
+  {
+    "title": "Can robots help America build nuclear reactors faster?",
+    "link": "https://www.therobotreport.com/can-robots-help-america-build-nuclear-reactors-faster/",
+    "published": "Mon, 30 Nov 2026 17:35:20 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-01 01:45:14",
+    "ai_summary": {
+      "title_ja": "ロボットはアメリカの原子炉建設を加速させることができるか?",
+      "summary": "米国は中国と比べて原子炉の建設速度が遅れているという課題に直面している。Everstarという企業はロボティクス技術を活用することで、この建設速度格差を縮小できると考えている。ロボットの導入により、原子炉建設プロセスの効率化と工期短縮が期待されている。",
+      "insights": [
+        "ロボティクス技術が原子炉建設などの大型インフラプロジェクトの生産性向上に活用される新しい産業応用領域となる可能性",
+        "米国と中国の原子力産業における建設スピードの競争力格差を、自動化・ロボット化により埋める戦略的な試み",
+        "フィジカルAIやロボットの高精度作業能力が、危険性の高い原子力施設の建設において安全性と効率性の両立を実現する可能性"
+      ]
+    }
+  },
+  {
+    "title": "Greater Zurich: A frontier lab for physical AI",
+    "link": "https://www.technologyreview.com/2026/11/30/1148915/greater-zurich-a-frontier-lab-for-physical-ai/",
+    "published": "Mon, 30 Nov 2026 13:00:00 +0000",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "MIT Tech Review",
+    "flag": "US",
+    "detected_at": "2026-12-01 01:45:18",
+    "ai_summary": {
+      "title_ja": "グレーター・チューリッヒ：フィジカルAIの最前線実験室",
+      "summary": "チューリッヒを拠点とするスタートアップのEnact Intelligenceが、AI研究者Yann LeCunやMistral CEOなど著名投資家から3,000万ドルのプレシード資金調達に成功しました。同社はロボットに触覚を持たせる技術開発に注力しており、視覚だけでなく触覚センシングを通じてロボットの操作精度を向上させることを目指しています。",
+      "insights": [
+        "触覚AIはロボティクスの重要な課題：視覚認識だけでなく、物体を把握する際の力加減や質感認識が必要",
+        "フィジカルAIへの投資が活況：LeCun、Mensch、Wolfなど著名なAI研究者・起業家が次世代ロボット技術に投資を集中",
+        "スイス・チューリッヒがロボティクス・ハブ化：タレント集積と資金流入により、フィジカルAI開発の最前線地域として浮上"
+      ]
+    }
+  },
+  {
+    "title": "パナソニックG、ロボット関連技術を統合--搬送・配送向けロボット統合ソリューション",
+    "link": "https://japan.zdnet.com/article/35255604/",
+    "published": "",
+    "keywords": [
+      "ロボティクス"
+    ],
+    "source": "ZDNet",
+    "flag": "JP",
+    "detected_at": "2026-12-01 01:45:26",
+    "ai_summary": null
+  },
+  {
+    "title": "パナソニックEW、トンネル内の照度測定を省力化--手押し治具と四足歩行ロボ活用",
+    "link": "https://japan.zdnet.com/article/35255554/",
+    "published": "",
+    "keywords": [
+      "ロボティクス"
+    ],
+    "source": "ZDNet",
+    "flag": "JP",
+    "detected_at": "2026-12-01 01:45:26",
+    "ai_summary": null
+  },
+  {
+    "title": "“데이터 센터가 물류 처리·로봇공학 성장 견인”",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49871",
+    "published": "2026-12-01 00:10:38",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-01 01:45:27",
+    "ai_summary": {
+      "title_ja": "データセンター容量の急成長が物流処理・ロボティクス分野の成長を牽引",
+      "summary": "データセンター容量の急速な拡大に伴い、供給チェーン全体への投資が加速している。施設の建設と拡張に伴い、サーバー、ラック、部品、予備部品の保管・準備量が増加し、自動化とロボティクスへの需要が高まっている。この傾向はAIインフラストラクチャーの拡張需要に直結し、物流自動化市場の成長機会を創出している。",
+      "insights": [
+        "データセンターのスケーリングがマテリアルハンドリングロボティクス市場の直接的な成長ドライバーとなっており、両産業の連動性が強化されている",
+        "AI・クラウド基盤の拡大に伴うインフラ投資が、ロボティクス・自動化技術の導入を必須化させる産業構造変化が進行中",
+        "供給チェーン最適化と運用効率化のニーズが、高度な自動化ソリューション(AMR、自動保管・検索システムなど)への投資拡大を牽引している"
+      ]
+    }
+  },
+  {
+    "title": "英 ID테크엑스, “휴머노이드 로봇 배터리 수요 2037년 10.5GWh 달할 것”",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49869",
+    "published": "2026-11-30 23:38:15",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-01 01:45:31",
+    "ai_summary": {
+      "title_ja": "英IDテックエックス「ヒューマノイドロボットの電池需要は2037年に10.5GWhに達する」",
+      "summary": "ヒューマノイドロボットが実際の製造工場や物流センター、倉庫などの産業現場に導入され始めており、電池交換技術の重要性が高まっている。英国の市場調査機関IDテックエックスは、電池交換（バッテリースワッピング）方式がヒューマノイドロボットの生産性向上と電池市場成長を牽引すると予測している。2027～2037年のヒューマノイドロボット用電池市場に関する最新報告書を発表した。",
+      "insights": [
+        "ヒューマノイドロボットの電池需要が2037年までに10.5GWhへ急速拡大するため、電池産業における大型ビジネス機会が創出される",
+        "電池交換方式の採用により、ロボットの稼働時間を最大化でき、産業現場での生産性が大幅に向上する可能性がある",
+        "自動車製造や物流・倉庫業界でのロボット実装進展に伴い、電池技術と交換インフラの開発が競争力の差別化要因となる"
+      ]
+    }
+  },
+  {
+    "title": "휴머노이드 로봇, 기술 성능만큼 사람과의 상호작용이 중요하다",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49863",
+    "published": "2026-11-30 11:14:13",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-01 01:45:35",
+    "ai_summary": {
+      "title_ja": "ヒューマノイドロボット、技術性能と同じくらい人間との相互作用が重要",
+      "summary": "ヒューマノイドロボットが人々に受け入れられるには、優れた技術力だけでなく、自然で肯定的な人間との相互作用が不可欠であることが判明した。ロボットの外形、音声、動作が初印象と信頼を形成し、繰り返しの接触と経験が長期的な受容性を決定する。ドイツ・ポツダム大学の研究チームが国際学術誌『Science Robotics』にこの知見を発表した。",
+      "insights": [
+        "ロボット受容性は技術スペック単独では決定されず、ユーザー体験設計（UX）とヒューマンインタラクション能力が市場導入の鍵となる",
+        "ロボットの非言語表現（外形・声・動作）が信頼構築と初期受容度に直結するため、デザイン開発と感情知能の融合が競争優位性を生む",
+        "長期的な受容性確保には単発の接触ではなく、反復的で肯定的な相互作用の累積が必要であり、サービスモデル設計にライフタイムエンゲージメントの観点が必要"
+      ]
+    }
+  },
+  {
+    "title": "LG전자, CES 2027서 이족보행 클로이드 공개",
+    "link": "https://zdnet.co.kr/view/?no=20261201084234",
+    "published": "Tue, 01 Dec 2026 10:00:04 +0900",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-01 01:45:40",
+    "ai_summary": {
+      "title_ja": "LG電子、CES 2027で二足歩行ヒューマノイドロボット「CLOI」を公開",
+      "summary": "LG電子は2027年1月初旬にラスベガスで開催されるCES 2027で、二足歩行型ヒューマノイドロボット「CLOI」を初公開する。同社は2026年のCESで下半身に車輪を備えたモバイル型CLOIを発表しており、今回は大幅な進化を示すことになる。CEOの柳在哲氏がフィジカルAIのビジョンを発表する「LG World Premiere」で、現実を認知・判断して行動するAIが顧客の生活をいかに改善するかを紹介する予定である。",
+      "insights": [
+        "LGは段階的なロボット進化戦略を展開：車輪型から二足歩行型への技術革新により、ヒューマノイドロボットの実用化に向けた開発の加速を示唆している",
+        "フィジカルAIの実装化が業界の焦点：単なるロボット展示ではなく、現実認知・判断・行動能力を備えた統合型AIシステムの実現可能性を業界に問う動き",
+        "CESでの戦略的プレゼンス強化：CEO自らが発表し1000名以上の招待により、LGのロボティクス領域での主導権確立と市場形成の意図が明確"
+      ]
+    }
+  },
+  {
+    "title": "Inside Seres' Super Factories: A Chongqing Tour of Assembly and Range-Extenders",
+    "link": "https://pandaily.com/inside-seres-super-factories-longxing-range-extenders",
+    "published": "Mon, 30 Nov 2026 12:11:27 GMT",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-01 01:45:46",
+    "ai_summary": {
+      "title_ja": "赛力斯の超級工場内部：重慶ツアーで見る組立とレンジエクステンダーシステム",
+      "summary": "赛力斯（Seres）の龍興超級工場と大学城パワートレイン工場の技術ツアーでは、AITO生産を支えるロボティクスとレンジエクステンダーシステムが紹介された。同社は先進的な自動化製造とハイブリッド駆動技術の統合により、次世代電動車両の生産能力を強化している。重慶に位置する複数の生産施設は、垂直統合型のパワートレイン開発と製造戦略を体現している。",
+      "insights": [
+        "赛力斯がロボティクス自動化に大規模投資し、AITO向けの高効率組立ラインを構築している点は、中国EV/PHEVメーカーの製造高度化トレンドを示唆している",
+        "レンジエクステンダー技術の自社開発・製造により、垂直統合とサプライチェーン自給率向上を実現し、競争優位性を確保している",
+        "複数の特化工場（組立、パワートレイン）による機能分散型生産は、スケーラビリティと生産効率の最適化戦略を反映している"
+      ]
+    }
+  },
+  {
+    "title": "UBTech unveils Walker S3 humanoid with eight-hour battery life",
+    "link": "https://technode.com/2026/11/30/ubtech-unveils-walker-s3-humanoid-with-eight-hour-battery-life/",
+    "published": "Mon, 30 Nov 2026 07:07:03 +0000",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-01 01:45:53",
+    "ai_summary": null
+  },
+  {
     "title": "UBTECH Unveils Walker S3 Industrial Humanoid With 2,070 TOPS and Eight-Hour Runtime",
     "link": "https://pandaily.com/ubtech-walker-s3-industrial-humanoid-2070-tops-eight-hour-runtime",
     "published": "Mon, 30 Nov 2026 02:01:27 GMT",
