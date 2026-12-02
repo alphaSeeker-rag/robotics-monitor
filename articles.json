@@ -1,5 +1,380 @@
 [
   {
+    "title": "Top 10 robotics stories of November 2026",
+    "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+    "published": "Tue, 01 Dec 2026 19:59:21 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:39:34",
+    "ai_summary": {
+      "title_ja": "2026年11月のロボティクス産業トップ10ニュース",
+      "summary": "2026年11月のロボティクス業界では、企業買収、大型の新規公開株（IPO）、ヒューマノイドロボットの新展開が主要なニュースとなった。これらのトレンドは業界の急速な成長と技術革新の加速を示唆している。読者の関心は特に資金調達と新型ロボット開発に集中していた。",
+      "insights": [
+        "M&Aと大型IPOの活発化により、ロボティクス産業が成熟期へ向かい、企業の再編・統合が加速している",
+        "ヒューマノイドロボット開発が業界の重要な焦点となり、次世代ロボット技術への投資が集中している",
+        "資本市場でのロボティクス関連企業への高い関心が、産業全体の投資拡大と事業化の機運を加速させている"
+      ]
+    }
+  },
+  {
+    "title": "Proception takes hands-first approach with Pro-1 robot",
+    "link": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+    "published": "Tue, 01 Dec 2026 17:08:29 +0000",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:39:37",
+    "ai_summary": {
+      "title_ja": "Proceptionが手先優先アプローチで「Pro-1」ロボットを発表",
+      "summary": "Proceptionが開発した6万5千ドルの研究用ロボット「Pro-1」は、腱駆動型の器用な両手、触覚センシング、人間のデモンストレーションデータを組み合わせて、両腕操作タスクの高度化を実現している。このロボットは手先を中心に設計された「ハンズファースト」アプローチを採用し、繊細な物体操作能力を重視している。",
+      "insights": [
+        "腱駆動メカニズムと触覚フィードバックの統合により、人間レベルの器用さを備えた双腕ロボット実現に向けた進展を示している",
+        "人間のデモンストレーションデータの活用は、模倣学習(imitation learning)を通じた実用的なタスク習得の新しい可能性を提供する",
+        "研究用ロボットの適切な価格帯($65k)設定により、大学・研究機関への普及が促進され、双腕操作技術の産業応用の加速が期待できる"
+      ]
+    }
+  },
+  {
+    "title": "There’s a lot of open-source robotics data all of a sudden",
+    "link": "https://techcrunch.com/2026/12/01/theres-a-lot-of-open-source-robotics-data-all-of-a-sudden/",
+    "published": "Tue, 01 Dec 2026 20:50:04 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "TechCrunch",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:39:42",
+    "ai_summary": {
+      "title_ja": "オープンソースロボティクスデータが急増している",
+      "summary": "Hugging Faceの半年ごとのオープンソース報告書から、ロボットからのデータ共有が急速に増加していることが明らかになった。これはロボティクス分野におけるオープンソースコミュニティの活性化を示している。",
+      "insights": [
+        "ロボティクス産業がオープンソース化へシフトしており、企業間でのデータ共有が促進されている",
+        "オープンなロボットデータの蓄積により、AIモデルの学習データセットが充実し、ロボティクス技術の汎用化が加速する可能性がある",
+        "オープンソースロボティクスの浸透により、スタートアップや研究機関の参入障壁が低下し、イノベーション競争が活性化する傾向が見られる"
+      ]
+    }
+  },
+  {
+    "title": "NVIDIA’s Rev Lebaredian: America’s Factory Comeback Pairs Humans With Machines",
+    "link": "https://blogs.nvidia.com/blog/gtc-washington-dc-rev-lebaredian/",
+    "published": "Wed, 02 Dec 2026 01:19:00 +0000",
+    "keywords": [
+      "humanoid",
+      "Physical AI"
+    ],
+    "source": "NVIDIA Blog",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:39:45",
+    "ai_summary": {
+      "title_ja": "NVIDIAのRev Lebaredian氏：アメリカの工場復興は人間と機械の協働にある",
+      "summary": "NVIDIAの物理AI シミュレーション担当副社長Rev Lebaredian氏は、次のテクノロジー波は「デジタルではなく物理的」だと述べた。GTC Washington D.C.で、人型ロボット向けのオープンモデル、ナビゲーション技術、安全認証済みロボットチップ、およびAgile Robotsと共同開発した研究用ヒューマノイドを発表した。これらは米国の製造業復興に向け、人間と機械の協働を実現するものである。",
+      "insights": [
+        "物理AIがデジタルAIに次ぐ次世代テクノロジー波となり、産業用ロボット分野での実装が急速に進展している",
+        "安全認証済みロボットチップの開発により、製造業での人ロボット協働が法規制面でも現実化し、採用障壁が低下する",
+        "オープンモデルの公開戦略により、ロボティクスエコシステムの標準化と民主化が進み、中小製造業への普及が加速する可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "NVIDIA and AWS Bring Vera Rubin to General Availability on Amazon EC2, Advancing Agentic and Physical AI",
+    "link": "https://blogs.nvidia.com/blog/aws-vera-rubin-general-availability-amazon-ec2-agentic-physical-ai/",
+    "published": "Tue, 01 Dec 2026 18:00:22 +0000",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "NVIDIA Blog",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:39:50",
+    "ai_summary": {
+      "title_ja": "NVIDIAとAWSがAmazon EC2でVera Rubinを一般提供開始、エージェンティックAIとフィジカルAIを推進",
+      "summary": "NVIDIAのVera Rubinプラットフォームを搭載したAmazon EC2 P7 UltraServersがAWSで一般提供開始となり、顧客はモデル学習、推論、エージェンティックAIのための高速化コンピューティングにアクセス可能になった。Vera Rubin NVL72システムを含む新インスタンスにより、企業はNVIDIAの最新インフラストラクチャをAWSサービスを通じて利用できるようになった。これにより、フィジカルAIとエージェンティックAIの開発・展開が加速する。",
+      "insights": [
+        "エンタープライズAI市場でNVIDIAとAWSの深い統合が進行中であり、高性能AIインフラの民主化が実現している",
+        "フィジカルAI（ロボティクス・制御システム）とエージェンティックAI（自律エージェント）の実装がクラウドネイティブになり、開発コストと参入障壁が低下する",
+        "Vera Rubin NVL72などの専用ハードウェアの提供により、大規模言語モデルの学習と推論の両方で顧客が最適なパフォーマンスを得られるようになり、次世代AI製品開発が加速する"
+      ]
+    }
+  },
+  {
+    "title": "NVIDIA Advances Wireless Networks as Platforms for Physical AI",
+    "link": "https://blogs.nvidia.com/blog/wireless-networks-physical-ai/",
+    "published": "Tue, 01 Dec 2026 10:00:52 +0000",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "NVIDIA Blog",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:39:54",
+    "ai_summary": {
+      "title_ja": "NVIDIAが物理AIのプラットフォームとしてワイヤレスネットワークを推進",
+      "summary": "NVIDIAは新しいオープンソースポートフォリオ「Aerial Sense」を発表し、5G・将来の6G信号から情報を抽出して、専用レーダーハードウェアなしでオブジェクトの検出・追跡・位置特定を実現する。このソリューションはソフトウェア、開発者ツール、データセットを包含し、ワイヤレスネットワークを物理世界の認識に活用する新たなアプローチを提示する。",
+      "insights": [
+        "5G/6Gネットワークをセンシングプラットフォームとして再定義し、専用ハードウェアコストを削減しながら物理AI機能を実装可能にする",
+        "オープンソース化により、開発者エコシステムの拡大と標準化を推進し、産業全体での物理AI導入を加速させる",
+        "通信と認識機能の融合は、自動運転・ロボティクス・スマートシティなど複数業界での新規ユースケース創出の可能性を提供する"
+      ]
+    }
+  },
+  {
+    "title": "Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research",
+    "link": "https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/",
+    "published": "Tue, 01 Dec 2026 10:00:26 +0000",
+    "keywords": [
+      "robotics",
+      "Physical AI"
+    ],
+    "source": "NVIDIA Blog",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:39:58",
+    "ai_summary": {
+      "title_ja": "NVIDIAと医療関連企業がAIで研究加速、患者により良い治療法を提供へ",
+      "summary": "NVIDIAと米国の生命科学企業がAIを活用して生物医学研究を推進し、潜在的な治療法の開発と患者への専門治療の提供を加速させている。GTC Washington D.C.で展示されるプロジェクトは、生物学的データ、科学的推論、実験室実験を統合し、フィジカルAIを医療ロボティクスに拡張している。特に脳卒中治療など患者に近い形での特殊治療の提供が進められている。",
+      "insights": [
+        "フィジカルAI技術が医療ロボティクス領域に統合され、診断・治療の自動化と精度向上が実現可能になった",
+        "生物学的データと科学的推論の統合により、個別化医療の実装と治療開発の高速化が加速している",
+        "AI・ロボティクスの導入により、専門医療を地理的制約なく患者に近い距離で提供する医療アクセス民主化が進行中"
+      ]
+    }
+  },
+  {
+    "title": "From Factory Floors to Farm Fields, Robots Take On the Heavy Lifting With NVIDIA Technologies",
+    "link": "https://blogs.nvidia.com/blog/america-safer-robots-grow-build-produce/",
+    "published": "Tue, 01 Dec 2026 10:00:08 +0000",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "NVIDIA Blog",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:40:02",
+    "ai_summary": {
+      "title_ja": "工場から農場へ：NVIDIAテクノロジーでロボットが重労働を担う",
+      "summary": "NVIDIAのフィジカルAI技術により、ロボットは米国の労働者がこなせる作業を拡大し、危険な業務をオフロードしている。NVIDIA Halosはロボット開発者向けの唯一の統合型安全プラットフォームで、NVIDIA IGX Thorを含む全スタック安全性を組み合わせている。各レイヤーに組み込まれた安全設計により、ロボットはより要求度の高い作業に対応できるようになっている。",
+      "insights": [
+        "フィジカルAIと安全性エンジニアリングの統合により、ロボットが産業用途での実用化を加速させている",
+        "NVIDIA Halosのような全スタック安全プラットフォームが、ロボット開発の障壁を低減し、採用促進の鍵となっている",
+        "工場から農場への展開拡大は、労働力不足と危険作業対策という社会的課題への解決策として機能している"
+      ]
+    }
+  },
+  {
+    "title": "Building the next cognitive network",
+    "link": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
+    "published": "Tue, 01 Dec 2026 15:00:00 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "MIT Tech Review",
+    "flag": "US",
+    "detected_at": "2026-12-02 10:40:06",
+    "ai_summary": {
+      "title_ja": "次世代認知ネットワークの構築",
+      "summary": "古典的な二進法コンピューティングは数学的論理や数据管理に最適化されていますが、エージェンティックAI、先進ロボティクス、分子シミュレーションなどの現代的ワークロードは本質的に不確定性、連続性、近似性を持っています。従来の決定論的システムから、確率的で適応的な認知ネットワークへのシステムシフトが求められています。",
+      "insights": [
+        "エージェンティックAIとロボティクスの高度化に伴い、従来の二進法コンピューティングアーキテクチャの限界が顕在化している",
+        "確率的・連続的計算を効率的に処理できる新しいコンピューティングパラダイムの必要性が業界レベルで増加している",
+        "分子シミュレーションを含む科学計算領域での複雑な最適化問題解決には、決定論的ルールベースシステムより適応的なアーキテクチャが必須である"
+      ]
+    }
+  },
+  {
+    "title": "現場の3Dデータとデジタルツインをつなぎ、フィジカルAI導入へ",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news023.html",
+    "published": "Wed, 02 Dec 2026 13:00:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ITmedia AI+",
+    "flag": "JP",
+    "detected_at": "2026-12-02 10:40:11",
+    "ai_summary": null
+  },
+  {
+    "title": "AIに「人間性」や「道徳」は宿るか、東大・國吉氏が語るフィジカルAIの未来",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news004.html",
+    "published": "Wed, 02 Dec 2026 08:00:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ITmedia AI+",
+    "flag": "JP",
+    "detected_at": "2026-12-02 10:40:11",
+    "ai_summary": null
+  },
+  {
+    "title": "フィジカルAIで社会インフラ施設を最適化、日立製作所が3社統合し新会社発足へ",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news060.html",
+    "published": "Wed, 02 Dec 2026 16:00:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-02 10:40:12",
+    "ai_summary": null
+  },
+  {
+    "title": "日本精工がヒューマノイド用アクチュエータ拡充、QDD方式も新開発",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/02/news068.html",
+    "published": "Wed, 02 Dec 2026 14:30:00 +0900",
+    "keywords": [
+      "ヒューマノイド",
+      "アクチュエータ"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-02 10:40:12",
+    "ai_summary": null
+  },
+  {
+    "title": "AMD、「AIエージェント時代、CPUが再び主役」に",
+    "link": "https://pc.watch.impress.co.jp/docs/news/2160999.html",
+    "published": "",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "PC Watch",
+    "flag": "JP",
+    "detected_at": "2026-12-02 10:40:12",
+    "ai_summary": null
+  },
+  {
+    "title": "脳にインプラントを埋め込んだハトを「遠隔操作できるカメラ付きドローン」として活用する航空撮影サービスがロシアで始まる",
+    "link": "https://gigazine.net/news/20261201-brain-implanted-pigeons/",
+    "published": "Tue, 01 Dec 2026 21:00:00 +0900",
+    "keywords": [
+      "遠隔操作"
+    ],
+    "source": "GIGAZINE",
+    "flag": "JP",
+    "detected_at": "2026-12-02 10:40:12",
+    "ai_summary": null
+  },
+  {
+    "title": "印 아티 로보틱스, 자율주행차 HW 검증에 심스케일 엔지니어링 AI 도입",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49913",
+    "published": "2026-12-02 18:04:26",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-02 10:40:14",
+    "ai_summary": {
+      "title_ja": "インド・アティ・ロボティクス、自動運搬ロボットのハードウェア検証にSimScaleのエンジニアリングAIを導入",
+      "summary": "米国に本社を置くインド系のアティ・ロボティクスが、自社の自動運搬ロボット「Sherpa」のハードウェア検証にSimScaleのエンジニアリングAIを導入した。このAIツールにより、構造・機械シミュレーションを実施し、24時間稼働する工場環境での負荷、速度、信頼性要件に基づいた車両設計と駆動システム部品を評価できるようになった。仮想環境でのハードウェア性能検証が可能になり、開発効率が向上する。",
+      "insights": [
+        "AI駆動型シミュレーション技術がAMR（自動運搬ロボット）の設計検証プロセスを加速化させ、物理試験前の仮想検証による開発コスト削減が実現可能",
+        "24時間稼働の過酷な工場環境での信頼性評価が仮想環境で実施でき、より堅牢なロボット設計が実現できる",
+        "エンジニアリングAIの産業用ロボット領域への浸透により、ロボットメーカーの競争力強化と市場投入までのタイムシェア短縮が進行中"
+      ]
+    }
+  },
+  {
+    "title": "美 니코 로보틱스, 대규모 특수작물 농사용 광폭 AI 제초기 공개",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49911",
+    "published": "2026-12-02 17:43:19",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-02 10:40:19",
+    "ai_summary": null
+  },
+  {
+    "title": "퀄컴, TYM 과 드래곤윙 IQ10 시리즈 기반 농업용 로봇 개발 추진",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49907",
+    "published": "2026-12-02 11:41:56",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-02 10:40:19",
+    "ai_summary": null
+  },
+  {
+    "title": "NTT서일본-아이리스 오야마, 피지컬 AI 횔용해 이종 로봇 협업 실증",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49904",
+    "published": "2026-12-02 09:26:30",
+    "keywords": [
+      "robotics",
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-02 10:40:19",
+    "ai_summary": null
+  },
+  {
+    "title": "Zelos Says Its Advanced Defensive-Driving Suite Is Now Fully Onboard",
+    "link": "https://pandaily.com/zelos-advanced-defensive-driving-suite-fully-onboard",
+    "published": "Wed, 02 Dec 2026 02:22:55 GMT",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-02 10:40:19",
+    "ai_summary": null
+  },
+  {
+    "title": "Xpeng plans to sell Turing chips to rival automakers and robotics companies",
+    "link": "https://technode.com/2026/12/02/xpeng-plans-to-sell-turing-chips-to-rival-automakers-and-robotics-companies/",
+    "published": "Wed, 02 Dec 2026 05:13:04 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-02 10:40:22",
+    "ai_summary": null
+  },
+  {
+    "title": "AgiBot reportedly raises billions of yuan at valuation above $9 billion",
+    "link": "https://technode.com/2026/12/02/agibot-reportedly-raises-billions-of-yuan-at-valuation-above-9-billion/",
+    "published": "Wed, 02 Dec 2026 05:11:59 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-02 10:40:22",
+    "ai_summary": null
+  },
+  {
+    "title": "XPENG’s IRON humanoid robot eyes 2027 sales at an EV-like price",
+    "link": "https://technode.com/2026/12/02/xpengs-iron-humanoid-robot-eyes-2027-sales-at-an-ev-like-price/",
+    "published": "Wed, 02 Dec 2026 03:52:12 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-02 10:40:22",
+    "ai_summary": null
+  },
+  {
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "link": "http://bair.berkeley.edu/blog/2026/12/02/fcs2/",
+    "published": "Wed, 02 Dec 2026 01:00:00 -0800",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-02 10:40:25",
+    "ai_summary": null
+  },
+  {
     "title": "How Generative Bionics built a humanoid robot in six months",
     "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
     "published": "Tue, 01 Dec 2026 05:34:29 +0000",
