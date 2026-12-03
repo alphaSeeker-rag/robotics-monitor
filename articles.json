@@ -1,5 +1,157 @@
 [
   {
+    "title": "SafeWorld collaborates with NVIDIA to further safety testing for robotics",
+    "link": "https://www.therobotreport.com/safeworld-collaborates-with-nvidia-to-further-safety-testing-for-robotics/",
+    "published": "Wed, 02 Dec 2026 22:37:42 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-03 14:56:41",
+    "ai_summary": {
+      "title_ja": "SafeWorldがNVIDIAと協業し、ロボティクスの安全性テストをさらに推進",
+      "summary": "SafeWorldはNVIDIAと協業し、ロボティクスの安全性テストワークフローおよびベンチマークを開発している。新世代のエージェント型ロボットに対応したより良い安全性ポリシーの構築を目指している。",
+      "insights": [
+        "エージェント型ロボット（自律意思決定能力を持つロボット）の普及に伴い、安全性テストの標準化とベンチマーク整備が業界的な急務となっている",
+        "NVIDIAのような大手テック企業とスタートアップの協業により、ロボティクス安全性の体系的な検証フレームワークが確立される可能性が高い",
+        "ロボット産業の信頼性構築と規制対応のため、事前の安全性テストワークフローの導入が今後の差別化要因になると予想される"
+      ]
+    }
+  },
+  {
+    "title": "「日本こそ最良のパートナー」──クアルコムが日本にロボット開発拠点　その狙いは",
+    "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003678/",
+    "published": "Thu, 03 Dec 2026 12:35:56 +0900",
+    "keywords": [
+      "robotics",
+      "フィジカルAI"
+    ],
+    "source": "ITmedia NEWS",
+    "flag": "JP",
+    "detected_at": "2026-12-03 14:56:46",
+    "ai_summary": null
+  },
+  {
+    "title": "「ヒューマノイドのハッキングはWebよりもシャレにならない」　日本のロボットベンチャーがわざわざ独自チップを作った理由",
+    "link": "https://www.itmedia.co.jp/news/article/2612/03/2000003652/",
+    "published": "Thu, 03 Dec 2026 08:30:00 +0900",
+    "keywords": [
+      "ロボティクス",
+      "ヒューマノイド",
+      "フィジカルAI"
+    ],
+    "source": "ITmedia NEWS",
+    "flag": "JP",
+    "detected_at": "2026-12-03 14:56:46",
+    "ai_summary": null
+  },
+  {
+    "title": "シェフラーが5MPa加圧の車載全固体電池モジュールを公開、ヒューマノイド向けも",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/03/news047.html",
+    "published": "Thu, 03 Dec 2026 06:30:00 +0900",
+    "keywords": [
+      "全固体電池",
+      "ヒューマノイド"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-03 14:56:47",
+    "ai_summary": null
+  },
+  {
+    "title": "AMD、エージェント型AI時代を制する「AI Everywhere」--フルスタック戦略と日本市場での手応え",
+    "link": "https://japan.zdnet.com/article/35255784/",
+    "published": "",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ZDNet",
+    "flag": "JP",
+    "detected_at": "2026-12-03 14:56:49",
+    "ai_summary": null
+  },
+  {
+    "title": "이탈리아 인공지능연구소, '피지컬 AI 연구센터' 출범…산업용 로봇 지능 고도화 추진",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49922",
+    "published": "2026-12-03 11:34:41",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-03 14:56:50",
+    "ai_summary": {
+      "title_ja": "イタリア人工知能研究所、『フィジカルAI研究センター』を設立…産業用ロボット知能の高度化を推進",
+      "summary": "イタリア人工知能研究所(AI4I)がフィジカルAI研究に特化した『フィジカルインテリジェンスシステムセンター』を設立した。このセンターは産業現場に適用可能な知能型ロボット技術の開発に取り組む。イタリア政府の産業分野におけるAI研究と技術普及戦略の一環として位置づけられている。",
+      "insights": [
+        "欧州主要国がフィジカルAIの産業応用に本格的に取り組み始め、地政学的なAI競争が激化している",
+        "産業用ロボットの知能化は製造業の競争力強化に直結する重要技術であり、各国が国家戦略として推進している",
+        "政府主導の研究機関設立により、基礎研究から実装までの一貫した技術開発エコシステムの構築を目指している"
+      ]
+    }
+  },
+  {
+    "title": "ATOMIX, 로보넥스트 2026에서 글로벌 무대에 임바디드 AI 생태계 공개",
+    "link": "https://zdnet.co.kr/view/?no=20261203181015",
+    "published": "Thu, 03 Dec 2026 18:10:15 +0900",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-03 14:56:54",
+    "ai_summary": {
+      "title_ja": "ATOMIX、ロボネクスト2026でグローバル市場に組み込みAI生態系を公開",
+      "summary": "汎用組み込みAI開発企業Dexmalとその知能型物流ブランドATOMIXが、2026年12月に大阪で開催されたロボネクスト2026に初参加し、組み込みAIファウンデーションモデル、モデルサービス、汎用ロボット、知能型物流ソリューションを統合したポートフォリオを展示した。同社らは産業・物流分野における4つの実践的デモンストレーションを実施し、海外市場への本格的な進出を実現した。",
+      "insights": [
+        "DexmalとATOMIXは、組み込みAIを実運用現場に適用することを核とする戦略により、理論から実装への橋渡しを強化している",
+        "ロボット産業のグローバル展示会への出展を通じ、アジア太平洋地域を中心とした国際市場への展開を加速化させている",
+        "産業物流分野における複数の実場面シナリオでのデモ展示により、汎用AI技術の実用性と市場需要の検証を行っている"
+      ]
+    }
+  },
+  {
+    "title": "SCALEFORCE Launches Matrix OS 1.0 as an OS-Class Platform for Physical AI",
+    "link": "https://pandaily.com/scaleforce-matrix-os-1-physical-ai-data-platform",
+    "published": "Thu, 03 Dec 2026 01:43:58 GMT",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-03 14:56:58",
+    "ai_summary": {
+      "title_ja": "SCaleforceがフィジカルAI向けOS級プラットフォーム「Matrix OS 1.0」をローンチ",
+      "summary": "SCaleforceは2024年12月1日に北京でMatrix OS 1.0をローンチし、フィジカルAI向けのOS級データプラットフォームとして位置づけた。同時にデータインフラストラクチャのパートナープログラムを発表し、エコシステム構築を推進している。このプラットフォームはロボティクスや物理世界のAI化を支える基盤となることを目指している。",
+      "insights": [
+        "フィジカルAIの実用化に向けて、汎用的なOS級プラットフォームの必要性が業界で認識されはじめた",
+        "データインフラストラクチャのパートナー制度により、ロボティクス企業間の協業・データ共有生態系の構築が進む可能性",
+        "中国がフィジカルAI領域での標準化・プラットフォーム開発をリード、競争力強化に注力"
+      ]
+    }
+  },
+  {
+    "title": "Xiaomi opens robotics model that edits training scenes across multiple cameras",
+    "link": "https://technode.com/2026/12/03/xiaomi-opens-robotics-model-that-edits-training-scenes-across-multiple-cameras/",
+    "published": "Thu, 03 Dec 2026 07:12:24 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-03 14:57:04",
+    "ai_summary": {
+      "title_ja": "シャオミがロボティクス向けマルチカメラシーン編集モデルをオープンソース化",
+      "summary": "シャオミは、ロボットの頭部とリスト部のカメラを通じた複数視点のシーン生成・編集が可能なオープンソースモデル「Xiaomi-Robotics-U1」を発表した。340億パラメータのこのモデルは、ロボットの物理的状態とシーン説明から複数カメラビューを生成・編集できる。モデルの重み、学習・推論コード、技術レポートが12月2日に公開されている。",
+      "insights": [
+        "マルチビューシーン生成は、ロボット操作タスク学習のシミュレーション・データ拡張を大幅に効率化する可能性を持つ",
+        "オープンソース化戦略により、ロボティクスAIの産業標準形成へシャオミが主導権を確立しようとしている",
+        "340億パラメータモデルは、ロボットビジョン・制御統合AIの実用化段階への進展を示唆している"
+      ]
+    }
+  },
+  {
     "title": "제이엠로보틱스, 서울현대교육재단과 피지컬 AI 전문인력 양성 ‘맞손’",
     "link": "https://www.irobotnews.com/news/articleView.html?idxno=49918",
     "published": "2026-12-03 00:06:23",
