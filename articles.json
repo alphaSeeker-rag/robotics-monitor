@@ -1,5 +1,46 @@
 [
   {
+    "title": "Video Friday: The Robot You’ll Want to Hug",
+    "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
+    "published": "Fri, 04 Dec 2026 17:00:01 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "IEEE Spectrum",
+    "flag": "US",
+    "detected_at": "2026-12-04 20:39:50",
+    "ai_summary": {
+      "title_ja": "ビデオフライデー：思わず抱きしめたくなるロボット",
+      "summary": "IEEE Spectrumが厳選したロボティクス関連動画を毎週紹介する企画。Verne Roboticsが一般企業向けの実用的なロボット「Ardan」を発表し、従来の産業用ロボットより親しみやすい設計が特徴。東京大学の川原田健人氏は、人間の顔の骨構造を含む65個の人工構造を再現した解剖学的インスパイアの顔ロボットをHumanoids 2026で発表予定。",
+      "insights": [
+        "コンシューマーロボット市場における『親しみやすさ』『抱きしめたくなる』デザインが、採用障壁の低減と普及拡大の重要な戦略として注目されている",
+        "産業用ロボットから一般企業向けへのシフトが進み、複雑性と高コスト削減が実装の最優先課題になりつつある",
+        "人間らしい顔・表情ロボットの開発が学術界で活発化し、解剖学的構造の再現がヒューマノイドロボットの重要な研究テーマになっている"
+      ]
+    }
+  },
+  {
+    "title": "Ash: a leading Physical AI model built for the edge",
+    "link": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+    "published": "Fri, 04 Dec 2026 15:30:06 GMT",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "Hugging Face",
+    "flag": "Lab",
+    "detected_at": "2026-12-04 20:40:07",
+    "ai_summary": {
+      "title_ja": "Ash：エッジ向けに構築された主要なフィジカルAIモデル",
+      "summary": "Ashは、エッジデバイス上での実行を想定して設計されたフィジカルAIモデルであり、ロボットやデバイスがクラウド依存なしにリアルタイム処理を実現できます。このモデルは低遅延性、プライバシー保護、オフライン動作を特徴としており、ロボティクス産業における実装の障壁を低減します。エッジAIの進展により、フィジカルAIの実用化が加速する可能性があります。",
+      "insights": [
+        "エッジコンピューティングの採用により、ロボットのレスポンス遅延が最小化され、危険環境や自律性が重要な応用での実装が現実的になる",
+        "クラウド通信への依存低減はセキュリティ・プライバシーを強化し、企業や製造業での採用障壁を軽減する",
+        "フィジカルAIモデルの標準化と最適化により、開発コスト削減と市場参入の容易化が進み、ロボティクス産業の民主化を促進する可能性がある"
+      ]
+    }
+  },
+  {
     "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
     "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
     "published": "Thu, 03 Dec 2026 22:58:50 +0000",
