@@ -1,5 +1,746 @@
 [
   {
+    "title": "U.S. Air Force to test Agility’s Digit humanoid in aircraft inspections",
+    "link": "https://www.therobotreport.com/u-s-air-force-to-test-agilitys-digit-humanoid-in-aircraft-inspections/",
+    "published": "Thu, 03 Dec 2026 22:58:50 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-04 10:30:05",
+    "ai_summary": {
+      "title_ja": "米空軍がAgilityのヒューマノイドロボット「Digit」を航空機検査テストに採用",
+      "summary": "米空軍がAgilityロボティクスのヒューマノイドロボット「Digit」を航空機検査業務に試験導入する。Digitは詳細な手作業を担当し、Asylon Roboticsの既存プラットフォームを補完する役割を果たす。これにより、危険で複雑な航空機検査業務の自動化と効率化が期待される。",
+      "insights": [
+        "防衛・航空宇宙産業での汎用ヒューマノイドロボット実装が加速しており、危険な検査業務の自動化による安全性向上と運用効率化が実現段階に入っている",
+        "複数のロボティクス企業（Agility、Asylon）の協業モデルが構築されつつあり、異なるプラットフォーム間の役割分担と統合が産業標準化への道筋を示している",
+        "ヒューマノイドロボットの手先器用性と移動能力が実用レベルに達し、従来は人間のみが対応していた複雑な検査・保守作業の代替が技術的に可能になってきている"
+      ]
+    }
+  },
+  {
+    "title": "Light Switch to Dimmer: NVIDIA’s Vladimir Troy and Warren Barkley on Data Centers That Work With the Grid",
+    "link": "https://blogs.nvidia.com/blog/grid-data-centers/",
+    "published": "Thu, 03 Dec 2026 23:41:53 +0000",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "NVIDIA Blog",
+    "flag": "US",
+    "detected_at": "2026-12-04 10:30:10",
+    "ai_summary": {
+      "title_ja": "ライトスイッチからディマーへ：NVIDIAのウラジミール・トロイとウォーレン・バークレーが語る、電力網と協調するデータセンター",
+      "summary": "NVIDIAのスーパーインテリジェンス工場担当副社長ウォーレン・バークレーは、従来のデータセンターが電力網に対してオン・オフの二値的に機能するのに対し、次世代データセンターはディマー（調光機能）のように段階的に需要を調整し、電力網への負荷を平準化すべきだと述べた。電力網は需要ピーク時を想定して設計されているため、柔軟な電力消費制御が今後の重要課題となる。",
+      "insights": [
+        "次世代データセンターは電力網との動的な協調制御が必須となり、AIインフラの持続可能性が産業課題として浮上している",
+        "デマンドレスポンス型の計算リソース管理により、電力系統の効率化と再生可能エネルギー統合の促進が期待される",
+        "NVIDIAのスーパーインテリジェンス戦略に電力最適化が組み込まれており、ハードウェアとグリッドインテリジェンスの統合が次世代AI基盤の差別化要因になる可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "ロボティクス開発の3要件とは、AMDはフィジカルAIにオープンな開発基盤で対応",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news063.html",
+    "published": "Fri, 04 Dec 2026 07:00:00 +0900",
+    "keywords": [
+      "ロボティクス",
+      "フィジカルAI"
+    ],
+    "source": "ITmedia AI+",
+    "flag": "JP",
+    "detected_at": "2026-12-04 10:30:16",
+    "ai_summary": null
+  },
+  {
+    "title": "鉄道データの保護とAIの透明性／フィジカルAIに向けたAMDの戦略",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/04/news064.html",
+    "published": "Fri, 04 Dec 2026 10:30:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-04 10:30:16",
+    "ai_summary": null
+  },
+  {
+    "title": "「自宅にノートPCを置くだけで報酬がもらえる副業」に応募したら知らぬ間に北朝鮮のIT労働者に協力させられていた事例",
+    "link": "https://gigazine.net/news/20261204-north-korea-laptop-farm-canada/",
+    "published": "Fri, 04 Dec 2026 12:05:00 +0900",
+    "keywords": [
+      "遠隔操作"
+    ],
+    "source": "GIGAZINE",
+    "flag": "JP",
+    "detected_at": "2026-12-04 10:30:18",
+    "ai_summary": null
+  },
+  {
+    "title": "中国が人型ロボット向けに「感情停止スイッチ」を提案、「親密な身体的接触」にユーザーの承認を求める案も",
+    "link": "https://gigazine.net/news/20261204-china-humanoid-robot-kill-switch/",
+    "published": "Fri, 04 Dec 2026 11:33:00 +0900",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "GIGAZINE",
+    "flag": "JP",
+    "detected_at": "2026-12-04 10:30:18",
+    "ai_summary": null
+  },
+  {
+    "title": "名工大とQNX、SDV・フィジカルAI時代の組み込み人材育成で連携--RTOS教育をカリキュラム化",
+    "link": "https://japan.zdnet.com/article/35255823/",
+    "published": "",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ZDNet",
+    "flag": "JP",
+    "detected_at": "2026-12-04 10:30:19",
+    "ai_summary": null
+  },
+  {
+    "title": "美 센서리 로보틱스-투룰 로보틱스, 울타리 없는 로봇 가공 안전성 제공",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49953",
+    "published": "2026-12-04 15:24:55",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-04 10:30:20",
+    "ai_summary": {
+      "title_ja": "センサリーロボティクスとトゥルルロボティクス、フェンスレス安全システムでロボット加工の安全性を実現",
+      "summary": "米国のセンサリーロボティクスは、フェンスレス（柵なし）安全システム「SR-1」をトゥルルロボティクスと協業し、ロボット加工アプリケーションに統合する。従来の安全フェンスが占有していた工場床面積を削減でき、生産設備へのアクセス性が向上する。シンシナティ大学のイノベーションハブに属するセンサリーロボティクスは、産業自動化における空間・安全課題の解決を目指している。",
+      "insights": [
+        "フェンスレス安全システムにより、製造現場の作業空間効率が大幅に改善され、限定的な工場スペースの有効活用が可能になる",
+        "センサー技術とロボティクスの融合により、従来のハード的な安全対策（物理的フェンス）からスマート安全システムへのパラダイムシフトが起こっている",
+        "大学発ベンチャーと産業ロボット企業のパートナーシップが、実装段階での実用的なソリューション開発を加速させるビジネスモデルとして機能している"
+      ]
+    }
+  },
+  {
+    "title": "아토믹스, '로보넥스트 2026'에서 임바디드 AI 생태계 공개",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49945",
+    "published": "2026-12-04 11:15:37",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-04 10:30:24",
+    "ai_summary": {
+      "title_ja": "アトミックス、『ロボネクスト2026』でエンボディドAI生態系を公開",
+      "summary": "汎用エンボディドAI開発企業のデックスマル傘下の知能型物流ブランド・アトミックスが、2026年12月2～4日に大阪で開催される『ロボネクスト2026』に共同出展し、エンボディドAIファウンデーションモデル・モデルサービス・汎用ロボット・知能型物流ソリューションを統合したポートフォリオを展示した。本展示はデックスマルとアトミックスが海外市場に本格進出するための重要なマイルストーンとなり、エンボディドAIを実運用現場に適用することが両社の中核的アプローチである。",
+      "insights": [
+        "エンボディドAIの実装化へのシフト：デックスマル傘下企業が理論から実運用への転換を加速させており、ファウンデーションモデル単体ではなく統合的なソリューション提供へ進化している",
+        "知能型物流への集中：アトミックスなど子会社ブランドを通じた物流・ロジスティクス領域での実装が戦略的優先課題となっており、B2B実装での競争力構築を狙っている",
+        "グローバル展開の加速：アジア太平洋地域での主要展示会への出展を通じ、海外市場での認知度向上と実装パートナーシップの構築を推進している"
+      ]
+    }
+  },
+  {
+    "title": "Tencent Formally Open-Sources Hy-Embodied-Apexio-1.0 Robot Architecture",
+    "link": "https://pandaily.com/tencent-hy-embodied-apexio-1-0-open-source",
+    "published": "Fri, 04 Dec 2026 06:50:21 GMT",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-04 10:30:30",
+    "ai_summary": {
+      "title_ja": "テンセント、Hy-Embodied-Apexio-1.0ロボットアーキテクチャをオープンソース化",
+      "summary": "テンセント・ロボティクスX、フーティアンラボラトリー、テンセント Hyチームが、層状化された具現化アーキテクチャ「Hy-Embodied-Apexio-1.0」をオープンソース化した。コードと学習済みウェイトが公開されており、ロボティクスコミュニティの研究開発を加速させる取り組みである。",
+      "insights": [
+        "大型テック企業によるロボティクス基盤技術のオープンソース化は、業界全体の技術民主化とイノベーション加速を促進する戦略的動き",
+        "層状化されたアーキテクチャ設計により、異なるロボティクスハードウェアやタスクへの汎用性と拡張性が実現される可能性",
+        "学習済みウェイトの公開は、開発者の開発時間短縮とAIと物理ロボットの統合研究の進展を支援する重要な基盤となる"
+      ]
+    }
+  },
+  {
+    "title": "SKILLTIDE: Managing the Tencent Machine Learning Platform Agent with Evolving Skills",
+    "link": "https://arxiv.org/abs/2612.04441",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Data Flywheel"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:30:37",
+    "ai_summary": {
+      "title_ja": "SKILLTIDE：進化するスキルを備えたテンセント機械学習プラットフォームエージェントの管理",
+      "summary": "テンセントが開発したSkillTideは、本番環境のフィードバックから機械学習プラットフォームエージェントのスキルを継続的に進化させるシステムである。断片化され未ラベル化されたフィードバックから証拠ベースのケース構築によってタスク境界を復元し、マルチターンセッションから実行記録を通じてタスク完了を判定する手法を採用している。従来の手法が仮定する理想的な条件（クリーンなタスクケース、直接的なフィードバック、固定評価セット）が存在しない本番環境での実運用を前提に設計されている。",
+      "insights": [
+        "エンタープライズML環境では、理想的な学習条件（ラベル付きデータ、明確なフィードバック）が存在しないため、本番ログから自動的に学習信号を抽出する手法が必須となっている",
+        "LLMエージェントのスキル（タスク手順）は静的ではなく、ツール・リソース・ユーザー要件の変化に対応して動的に進化する必要があり、このライフサイクル管理がプロダクション化の重要課題である",
+        "マルチターンの会話セッションから暗黙的なタスク境界を推定し、実行結果との照合で成功判定する「証拠ベース」アプローチは、ロボティクス・エージェント全般の自律学習における新しいパラダイムを示唆している"
+      ]
+    }
+  },
+  {
+    "title": "Scholarly Communication Should Employ World Models to Make Implicit Knowledge Explicit",
+    "link": "https://arxiv.org/abs/2612.04593",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:30:43",
+    "ai_summary": {
+      "title_ja": "学術コミュニケーションは暗黙知を明示化するためにワールドモデルを採用すべき",
+      "summary": "本論文は、学術コミュニケーションが静的PDFから科学ワールドモデル(SWMs)への転換を提唱している。現在の機械学習システムは科学テキストの処理・生成能力が向上する一方、既存アプローチは学術文献を静的なPDFや埋め込み表現として扱うため、科学的主張、因果関係、不確実性、由来などの認識論的構造を表現できていない。",
+      "insights": [
+        "ファウンデーションモデルの進化により、AI活用の科学支援は次段階へ移行する必要があり、単なるテキスト処理から構造化された知識表現へのパラダイムシフトが求められている",
+        "知識グラフ(KG)と本体論の活用が、機械解釈可能な科学知識の表現を実現する重要な技術基盤であり、今後の学術情報システムの主流となる可能性がある",
+        "暗黙知の形式化と明示化は、科学文献の検索・推論・検証プロセスを高度化させ、研究の再現性と信頼性を向上させるための重要な課題である"
+      ]
+    }
+  },
+  {
+    "title": "Predict the Product, Not the Observation: Product-Level World Models for Coding Agents",
+    "link": "https://arxiv.org/abs/2612.04946",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:30:47",
+    "ai_summary": {
+      "title_ja": "観測ではなく製品を予測する：コーディングエージェント向けプロダクトレベルワールドモデル",
+      "summary": "本研究は、従来の観測予測ではなく、コーディングエージェントが構築するプログラムの最終的な成否状態を予測するワールドモデル「PreVision」を提案しています。バグ修正や公式テスト合格といったプロダクトレベルの実質的な変化を予測することで、エージェントの意思決定精度を向上させます。訓練時に検証済みの製品予測をエージェントの推論に組み込むことで、より正確な行動選択を実現します。",
+      "insights": [
+        "コーディングエージェントの世界モデルは低レベルの観測変化ではなく、プログラムの実行結果という高レベルの因果関係を学習する必要がある",
+        "局所テストと公式テストの乖離といった実環境特有の問題に対応するには、最終成果物の状態予測が従来手法より有効",
+        "LLMエージェントの計画精度向上には、訓練段階での検証済み予測信号の組み込みが重要な方法論となる可能性"
+      ]
+    }
+  },
+  {
+    "title": "FlowForce: Hand Contact Force Estimation from Surface Electromyography via Conditional Flow Matching",
+    "link": "https://arxiv.org/abs/2612.05279",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:30:51",
+    "ai_summary": {
+      "title_ja": "FlowForce: 条件付きフロー マッチングによる表面筋電図からの手接触力推定",
+      "summary": "本研究は、前腕の表面筋電図(sEMG)から手の接触力を推定する「FlowForce」という条件付きフロー マッチング框組を提案している。sEMG信号は混合された運動ユニット活動を記録するため、単一の力推定値ではなく複数の可能な力分布に対応する必要があり、本手法はsEMGエンコーダと速度場を共同学習して確率的な力推定を実現する。局所的に一貫性のある平均速度ヘッドにより、確率的サンプリングを維持しながら予測を単一の値に集約することができる。",
+      "insights": [
+        "sEMGベースの力推定は義肢制御、没入型インタラクション、ロボット学習において非侵襲的な代替手段となり、装着型センサの負担を軽減できる産業応用ポテンシャルが高い",
+        "決定論的回帰器ではなく確率的フロー マッチング框組を採用することで、sEMG信号の内在的な多様性・曖昧性を数学的に正当に扱える点は、生理信号処理における重要な技術的進化である",
+        "ロボット操作・把持タスクにおいて、より正確で信頼性の高い力フィードバック推定が実現でき、人間ロボット協働やインテリジェント義肢の制御精度向上に直結する応用可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "HyFi-Flow: Dependency-Preserving Latent Generation for Hybrid Financial Data Synthesis",
+    "link": "https://arxiv.org/abs/2612.05829",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:30:57",
+    "ai_summary": {
+      "title_ja": "HyFi-Flow: ハイブリッド金融データ合成のための依存関係保存潜在生成",
+      "summary": "本論文は、顧客プロファイルと時系列金融記録の構造的依存関係を保存する金融データ合成モデル「HyFi-Flow」を提案している。プライバシー規制と機関のデータサイロにより、高品質な合成金融データへのニーズが高まっており、ゲート付き依存性認識アテンション機構と潜在フロー・マッチングを活用して依存関係を明示的にモデル化する。このアプローチにより、プライバシーを保護しながら個人の金融リスク分析に必要な構造的情報を維持する。",
+      "insights": [
+        "金融AIにおいてプライバシー規制と実用性のトレードオフ解決は重要な課題であり、依存関係保存型合成データ生成は規制環境での機械学習活用を促進する可能性がある",
+        "アテンション機構とフロー・マッチング技術の組み合わせは、複雑な構造依存を持つハイブリッドデータ生成に有効であり、他のドメイン（医療、流通など）への応用可能性が示唆される",
+        "顧客プロファイルと時系列記録の関係性を明示的にモデル化することで、より精密なリスク分析モデルの学習が可能となり、金融機関の意思決定精度向上に貢献できる"
+      ]
+    }
+  },
+  {
+    "title": "Scaling Neural Network Verification with Distributed $\\alpha\\beta$-CROWN",
+    "link": "https://arxiv.org/abs/2612.06067",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "S$^2$Mem: From Sparse Cues to Decision-Relevant Memory in Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.06133",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "MedLean: A Modest Step Toward Reviving Formal Medical Verification as a Safety World Model in the Era of MLLMs",
+    "link": "https://arxiv.org/abs/2612.06157",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "CASC: Cross-Attention Safety Critic for Failure Prediction and Mitigation",
+    "link": "https://arxiv.org/abs/2612.04466",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "LangSteer: Inference-Time Steering of Generative Policies with Language-Derived Value Maps",
+    "link": "https://arxiv.org/abs/2612.04646",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "AEGIS: Almost Surely Safe Offline Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2612.04716",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "Nostos: Towards Place Permanence in Interactive World Generation",
+    "link": "https://arxiv.org/abs/2612.04759",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "GEAR: Bridging the Planner-Actor Gap via Gradient-Aligned Policy Extraction",
+    "link": "https://arxiv.org/abs/2612.04799",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "A Generalist World Model of Human Anatomy from Sparse Medical Observations",
+    "link": "https://arxiv.org/abs/2612.04833",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:01",
+    "ai_summary": null
+  },
+  {
+    "title": "HandoffSelect: External Skill Retrieval and World-Model-Guided Selection for Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2612.05107",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Reflex: Serving Interactive World Models in Real Time",
+    "link": "https://arxiv.org/abs/2612.05223",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Pass-Critic: A Phase-Semantic Critic with Online-to-Offline Memory for Deployed Vision-Language-Action Policies",
+    "link": "https://arxiv.org/abs/2612.05317",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "When Action History Overrides Vision: Understanding and Mitigating Late-Layer Copying in Multimodal Game Agents",
+    "link": "https://arxiv.org/abs/2612.05412",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Thor2: Force-Aware Humanoid Whole-Body Control from Aligned Motion-Force Priors",
+    "link": "https://arxiv.org/abs/2612.05666",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Imitation Learning",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "What Transfers to Action: Linking VLM Capabilities to VLA Performance",
+    "link": "https://arxiv.org/abs/2612.05699",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "GeXCo: Geometry-Aware World Model Conditioning for Biplanar X-ray-to-CT Reconstruction",
+    "link": "https://arxiv.org/abs/2612.05724",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Think Less, Act Better: Adaptive Reasoning for Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.05733",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning Task Completion: Unified Training for VLA and Egocentric Video",
+    "link": "https://arxiv.org/abs/2612.05789",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Beyond Motion Execution: Benchmarking Embodied Agents on Wet-Lab Operations and Procedures",
+    "link": "https://arxiv.org/abs/2612.05836",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "ABot-World-0.5: Reliable Physical Intelligence via Scaling",
+    "link": "https://arxiv.org/abs/2612.05986",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "DriveZip: Geometry- and Semantics-Guided Visual Token Compression for Driving Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.06007",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Decodable, Not Transferable: Latent Actions Across Worlds",
+    "link": "https://arxiv.org/abs/2612.06101",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Scaling Laws for End-to-End LeVJEPA Pretraining: Compute- and Data-Efficient Representation Learning",
+    "link": "https://arxiv.org/abs/2612.06223",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Language to Co-Design (L2D): Towards Self Evolving Robots",
+    "link": "https://arxiv.org/abs/2612.06259",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "RoboLINE: Learning Interaction-Aware Navigation from Egocentric Human Videos",
+    "link": "https://arxiv.org/abs/2612.06297",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Introspective Features for Failure Prediction in Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.06308",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Training Expressive Video Diffusion World Models from Scratch in Under 50 GPU Hours",
+    "link": "https://arxiv.org/abs/2612.06312",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "CMU-Drive: Cooperative Multi-agent Unified Driving with Reasoning",
+    "link": "https://arxiv.org/abs/2608.07621",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
+    "link": "https://arxiv.org/abs/2611.38107",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "DreamPulse: Multi-Rate RGB-Event Sensing for World Action Models",
+    "link": "https://arxiv.org/abs/2612.01440",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "World-as-Prompt: Rewriting Robot Observations for Robust Policy Execution",
+    "link": "https://arxiv.org/abs/2612.03472",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Liaohe-CobotMagic-PnP: An Imitation Learning Dataset of Intelligent Robot for Industrial Applications",
+    "link": "https://arxiv.org/abs/2509.23111",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Memory Inception: Latent-Space KV Cache Manipulation for Steering LLMs",
+    "link": "https://arxiv.org/abs/2605.06225",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "AffordCraft: Scalable Construction of Task-Ready Simulation Assets from Single Images",
+    "link": "https://arxiv.org/abs/2610.06643",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Reusing formal Vlasov-Maxwell proofs to audit plasma simulations",
+    "link": "https://arxiv.org/abs/2611.23319",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "StarCore: The Model that Dreams the Cybersecurity World",
+    "link": "https://arxiv.org/abs/2611.40560",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "link": "https://arxiv.org/abs/2611.41729",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
+    "title": "ReSOAR: Towards Responsive and Self-organizing Agentic Robot Systems",
+    "link": "https://arxiv.org/abs/2612.02952",
+    "published": "Fri, 04 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-04 10:31:02",
+    "ai_summary": null
+  },
+  {
     "title": "서큘러스, 쿠다 종속 벗어난 심투리얼 솔루션 ‘아크심’ 개발",
     "link": "https://www.irobotnews.com/news/articleView.html?idxno=49941",
     "published": "2026-12-04 00:37:10",
