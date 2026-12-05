@@ -1,5 +1,26 @@
 [
   {
+    "title": "Put the right intelligence in the right place",
+    "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+    "published": "Fri, 04 Dec 2026 23:33:53 +0000",
+    "keywords": [
+      "robotics",
+      "Physical AI"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-05 02:44:57",
+    "ai_summary": {
+      "title_ja": "適切なインテリジェンスを適切な場所に配置する",
+      "summary": "Intel CorporationのフィジカルAI・ロボティクス部門のゼネラルマネージャーであるNagesh Puppalaが、ロボティクス産業における戦略と実行について述べている。本記事は、AIと計算能力をロボットシステムの最適な場所に配置することの重要性を強調している。エッジデバイスとクラウドコンピューティングのバランスが、実用的で効率的なロボティクスソリューションの実現に不可欠であることが示唆されている。",
+      "insights": [
+        "エッジAI処理とクラウドコンピューティングの最適配置がロボティクス性能向上の鍵",
+        "IntelはフィジカルAI領域に戦略的に注力し、プロセッサ設計からシステムアーキテクチャまで統合的に推進",
+        "産業用ロボットから自律システムまで、異なる用途に応じた計算リソースの効率的配分が市場競争力を左右する"
+      ]
+    }
+  },
+  {
     "title": "Video Friday: The Robot You’ll Want to Hug",
     "link": "https://spectrum.ieee.org/video-friday-general-purpose-robot",
     "published": "Fri, 04 Dec 2026 17:00:01 +0000",
