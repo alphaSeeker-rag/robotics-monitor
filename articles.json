@@ -1,5 +1,203 @@
 [
   {
+    "title": "Xiaomi Open-Sources Xiaomi-Robotics-U1 Multi-View Generation and Editing Model",
+    "link": "https://pandaily.com/xiaomi-robotics-u1-open-source-multi-view-generation-editing",
+    "published": "Sat, 05 Dec 2026 07:39:00 GMT",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-05 20:17:42",
+    "ai_summary": {
+      "title_ja": "シャオミがロボティクス向け多視点生成・編集モデル「Xiaomi-Robotics-U1」をオープンソース化",
+      "summary": "シャオミが34Bパラメータの自己回帰型多視点生成・編集モデル「Xiaomi-Robotics-U1」をApache-2.0ライセンスでオープンソース化した。ScanARベンチマークと公式XR-1でOOD（分布外）成功率が11.1%から82.2%に大幅向上し、ロボティクスビジョン処理の実用性が飛躍的に改善された。",
+      "insights": [
+        "ロボティクス向け基盤モデルのオープンソース化により、産業全体の開発加速とロボット知覚能力の民主化が進む",
+        "82.2%のOOD成功率達成は、現実環境での予測不可能なシナリオにおけるAIロボットの対応能力が大幅に改善されたことを示唆",
+        "マルチビュー生成技術は3D環境認識とXR応用に不可欠であり、ハードウェア×ソフトウェアの統合戦略でシャオミが次世代エコシステムを構築中"
+      ]
+    }
+  },
+  {
+    "title": "Fantastic ML Discoveries and Where to Find Them",
+    "link": "https://bair.berkeley.edu/blog/2026/12/05/fantasticml/",
+    "published": "Sat, 05 Dec 2026 01:00:00 -0800",
+    "keywords": [
+      "Vision-Language-Action"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-05 20:17:53",
+    "ai_summary": {
+      "title_ja": "素晴らしいML発見とその見つけ方",
+      "summary": "大規模言語モデルは数学や理論計算機科学など検証可能な領域で超人的進歩を遂げているが、実験的機械学習では同等のブレークスルーがない。その原因はML分野における信頼できる進捗検証の欠如にある。研究チームはこの問題を解決するため、ML研究の最前線にある48タスクの専門家検証済みベンチマーク「FantasticML」を構築した。",
+      "insights": [
+        "LLMの性能と実用的なML応用のギャップは、能力不足ではなく進捗検証の信頼性問題が根本原因である",
+        "FantasticMLのような専門家検証済みベンチマークは、AI研究の自動化を評価する際の標準化を実現する可能性がある",
+        "2026年時点でML研究の最前線を定義する48タスク体系は、業界全体の研究方向性を示す重要な指標になり得る"
+      ]
+    }
+  },
+  {
+    "title": "BAIR at NeurIPS 2026",
+    "link": "https://bair.berkeley.edu/blog/2026/12/04/bair-at-neurips-2026/",
+    "published": "Fri, 04 Dec 2026 01:00:00 -0800",
+    "keywords": [
+      "VLA",
+      "Flow Matching",
+      "World Model",
+      "Imitation Learning"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-05 20:17:56",
+    "ai_summary": {
+      "title_ja": "NeurIPS 2026におけるBAIR(バークレイAI研究所)の発表",
+      "summary": "バークレイAI研究所(BAIR)は2026年12月6～12日にシドニー、アトランタ、パリで開催されるNeurIPS2026で、5件のオーラル発表と12件のスポットライト論文を含む計17件の研究発表を行う。シドニーをメイン開催地として、複数サイトでの並行開催により、グローバルな研究コミュニティとの連携が促進される。BAIRは224件の採択論文のうち、主要トラック168件、評価・データセット51件、ポジションペーパー5件に貢献している。",
+      "insights": [
+        "ロボティクスおよびPhysical AI分野における基礎研究の国際的な発表・交流拠点としてNeurIPSの重要性が継続的に高まっている",
+        "単一開催地から複数地域での同時開催へのシフトにより、地理的な制約を超えた研究者の参加が容易になり、グローバル化した学術コミュニティの形成が加速している",
+        "BAIRの多数のオーラル・スポットライト採択は、ロボティクス・AI融合領域での同研究所の研究水準が業界トップレベルであることを示している"
+      ]
+    }
+  },
+  {
+    "title": "Delete the Paper, Beat the Authors: Introducing FrontierCS 2",
+    "link": "https://bair.berkeley.edu/blog/2026/12/03/fcs2/",
+    "published": "Thu, 03 Dec 2026 01:00:00 -0800",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-05 20:18:01",
+    "ai_summary": {
+      "title_ja": "論文を削除して著者を超える：FrontierCS 2の紹介",
+      "summary": "FrontierCS 2は、機械学習システム、HPC、データベース、暗号化、ロボティクスなど13分野の48個のオープンエンドな研究開発タスクからなるベンチマークである。各タスクは発表済み論文から著者の主要な貢献をリポジトリから削除し、AIエージェントがそれを再現できるかテストする。Claude Opus 5.5が最高性能で48タスク中28タスク（58%）に合格した。",
+      "insights": [
+        "AIエージェントの実用的な研究開発能力評価が可能になり、単なるベンチマークスコアではなく実装レベルでの競争力が測定される",
+        "ロボティクスを含む13分野での包括的なテスト環境により、AI汎用性の強化領域と限界が明確になる",
+        "5時間という制限時間と隠蔽テストセット(held-out workload)による厳密な評価基準により、AIの実装品質と汎化能力がより正確に判定される"
+      ]
+    }
+  },
+  {
+    "title": "How to Peel with a Knife: Aligning Fine-Grained Manipulation with Human Preference",
+    "link": "https://bair.berkeley.edu/blog/2026/12/02/peel/",
+    "published": "Wed, 02 Dec 2026 01:00:00 -0800",
+    "keywords": [
+      "Imitation Learning",
+      "robotics",
+      "manipulation"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-05 20:18:05",
+    "ai_summary": {
+      "title_ja": "ナイフでの皮むき：細粒度操作を人間の嗜好に合わせる方法",
+      "summary": "食品調理から手術まで多くの実務的なロボット操作タスクは、接触豊富で力感応性の高いダイナミクスと主観的な成功基準により、従来の二値判定型タスク（ピック・アンド・プレイス）とは異なる課題を抱えている。本研究は、じゃがいもの皮むきなどの細粒度操作タスクにおいて、高品質なデモンストレーション収集と報酬関数の設計という困難を、人間の嗜好学習によって解決することを目指している。",
+      "insights": [
+        "接触豊富な操作タスクの成功定義は連続的で主観的であり、従来の二値的な評価指標では不十分であることが、ロボット学習の重大な制約となっている",
+        "人間の嗜好学習（RLHF等）を活用することで、明示的な報酬関数設計の困難を回避し、動作の滑らかさや美的品質などの暗黙的基準を学習できる可能性がある",
+        "食品調理などの細粒度操作タスクは産業応用と日常生活の自動化において高いニーズがあり、この課題解決はロボティクスの実用化を大きく推進する要因になり得る"
+      ]
+    }
+  },
+  {
+    "title": "BAIR at CoRL 2026",
+    "link": "https://bair.berkeley.edu/blog/2026/11/09/bair-at-corl-2026/",
+    "published": "Mon, 09 Nov 2026 01:00:00 -0800",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Sim-to-Real",
+      "sim2real",
+      "Compositional Generalization",
+      "World Model",
+      "robotics",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-05 20:18:10",
+    "ai_summary": {
+      "title_ja": "BAIR(バークレー人工知能研究所)のCoRL 2026での発表",
+      "summary": "バークレー大学のロボティクス研究機関BAIRは、2026年11月9日から12日にテキサス州オースティンで開催されるロボット学習国際会議(CoRL)に、教員、ポスドク、学生が複数の研究発表を行う。ネガル・メー教授が初期キャリア基調講演を務めるほか、33件のメイン会議論文、4件の最新成果ポスター、10件のオーラル・スポットライト発表が予定されている。大学や企業の協力研究機関との共同論文も含まれている。",
+      "insights": [
+        "BAIRはロボット学習分野の主要な研究機関として、CoRLで大規模な研究成果を発表する立場を占めており、産業界との連携も活発である",
+        "初期キャリア基調講演の設定は、次世代ロボティクス研究者の育成とメンターシップに対するコミットメントを示している",
+        "複数形式の発表方法(メイン論文、ポスター、オーラル、スポットライト)の採用により、基礎研究から応用研究まで幅広い研究段階の成果が共有される環境が構築されている"
+      ]
+    }
+  },
+  {
+    "title": "From CUDA to MLX: How K-Search Brings Decades of Kernel Expertise to Apple Silicon",
+    "link": "https://bair.berkeley.edu/blog/2026/07/29/cuda-to-mlx-k-search/",
+    "published": "Wed, 29 Jul 2026 02:00:00 -0700",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-05 20:18:14",
+    "ai_summary": {
+      "title_ja": "CUDAからMLXへ：K-SearchがApple Siliconに数十年のカーネル専門知識をもたらす方法",
+      "summary": "現代のAIコンピューティングはハードウェアの急速な多様化に直面しており、異なるベンダーの各アーキテクチャに対応したGPUカーネル最適化が重要な課題となっている。K-Searchは命令レベルの直接移植ではなく、CUDAの最適化知識をアーキテクチャネイティブなMLX戦略に翻訳することで、Apple Siliconにおける効率的なカーネル開発を実現する。数十年にわたるカーネル最適化の専門知識を異なるハードウェアプラットフォーム間で活用可能にする新しいアプローチである。",
+      "insights": [
+        "マルチベンダー・マルチアーキテクチャ時代において、カーネル最適化知識の移植可能性がAI開発の生産性を左右する重要要因となる",
+        "命令レベルの直接移植ではなく、アーキテクチャの本質的な特性に基づく戦略的翻訳がハードウェア多様化に対応する実践的なソリューション",
+        "AI生成コードの時代において、低レベルGPUカーネル最適化の専門知識はいまなお数年の修習を要する希少スキルであり、その自動化・移植は大きな競争優位性をもたらす"
+      ]
+    }
+  },
+  {
+    "title": "Intelligence is Free, Now What?  Data Systems for, of, and by Agents",
+    "link": "https://bair.berkeley.edu/blog/2026/07/07/intelligence-is-free-now-what/",
+    "published": "Tue, 07 Jul 2026 02:00:00 -0700",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-05 20:18:19",
+    "ai_summary": {
+      "title_ja": "知能はもう無料だ。では次は何か？エージェントのためのデータシステム",
+      "summary": "AI推論コストが劇的に低下しており、2023年の30ドル/百万トークンから現在は1ドル未満、さらには0.10ドル以下まで下がっている。年間50倍の中央値での価格低下により、ノーベル賞級の天才的知能ではないものの、ほぼすべての知識労働に十分な知能がほぼ無料で利用可能な時代が到来しようとしている。",
+      "insights": [
+        "AI推論コストの劇的な低下（年間9〜900倍）により、知能の商品化が進み、競争優位の源泉が知能そのものから、データシステムおよびエージェントの制御・運用能力にシフトする可能性",
+        "フロンティアモデルとオープンソースモデルの価格収束により、スケーラビリティとアクセス民主化が加速し、エンタープライズから個人・小規模組織までのAIエージェント導入が広がる転機",
+        "ほぼ無料の知能環境では、データの質、プライバシー、エージェントの信頼性・透明性を管理するガバナンスシステムの重要性が急速に高まり、『for agents, of agents, by agents』というデータシステムの新パラダイムの構築が緊急課題"
+      ]
+    }
+  },
+  {
+    "title": "2026 BAIR Graduate Showcase",
+    "link": "https://bair.berkeley.edu/blog/2026/07/01/grads-2026/",
+    "published": "Wed, 01 Jul 2026 02:00:00 -0700",
+    "keywords": [
+      "World Model",
+      "Imitation Learning",
+      "robotics",
+      "humanoid",
+      "autonomous robot",
+      "manipulation"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-05 20:18:25",
+    "ai_summary": {
+      "title_ja": "2026年BAIR大学院卒業生ショーケース",
+      "summary": "バークレー人工知能研究(BAIR)ラボの2026年博士課程修了生が、ロボティクス、大規模言語モデル、コンピュータビジョン、AI安全性など、現代AIの広範な領域で革新的な研究を推進した。卒業生たちは学術界、産業界、スタートアップなど様々な進路に進み、実世界への影響を与える成果を生み出している。BAIRコミュニティから輩出される研究者たちが、AI技術の最前線で継続的な貢献を行う。",
+      "insights": [
+        "ロボティクスと具現化AI(Embodied Intelligence)が次世代AI研究の重要領域として確立され、産業界での実装が加速している",
+        "AI安全性と人間-AI相互作用が研究の重要な柱となっており、責任あるAI開発への学術的関心が高まっている",
+        "BAIRなどのトップ研究機関からの博士号取得者が、スタートアップ創業を含む起業活動に積極的に進出し、AI技術の商用化と実装が加速している"
+      ]
+    }
+  },
+  {
     "title": "Put the right intelligence in the right place",
     "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
     "published": "Fri, 04 Dec 2026 23:33:53 +0000",
