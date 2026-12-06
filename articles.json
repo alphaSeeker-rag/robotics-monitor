@@ -1,5 +1,125 @@
 [
   {
+    "title": "美 엑스텐드, 로봇·센서·AI 통합 운영 플랫폼 ‘XOS 커맨드’ 출시",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49969",
+    "published": "2026-12-07 01:19:34",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-06 20:18:17",
+    "ai_summary": {
+      "title_ja": "米エクステンド、ロボット・センサー・AI統合運営プラットフォーム『XOS コマンド』を発表",
+      "summary": "AI基盤のロボティクス企業エクステンド・AI・ロボティクスが、複数のロボット、センサー、AIアプリケーションを統一環境で運営できる『XOS コマンド』を商用化した。本製品はエクステンドのフィジカルAI OSとNVIDIA Jetsonベースのエッジコンピューティング技術を統合し、ロボット制御、センサー接続、AIデータ処理を単一プラットフォームで実現する。",
+      "insights": [
+        "エッジコンピューティングとロボット制御の統合により、クラウド依存を低減し低遅延な現場運用が可能になる",
+        "複数のロボット・センサーを統一プラットフォームで管理することで、導入企業の運用コストと複雑性を大幅に削減できる",
+        "NVIDIA Jetsonとの連携により、AI推論処理をエッジデバイスで実行可能にし、企業向けロボット・AI市場への参入障壁を低下させる"
+      ]
+    }
+  },
+  {
+    "title": "국립재활원, 오는 14일 ‘2026 재활로봇 심포지엄’ 개최",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49966",
+    "published": "2026-12-06 22:32:10",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-06 20:18:21",
+    "ai_summary": {
+      "title_ja": "国立リハビリテーション院、14日に「2026リハビリテーションロボットシンポジウム」を開催",
+      "summary": "韓国の国立リハビリテーション院は、リハビリロボット仲介研究事業団が主催する「2026リハビリテーションロボットシンポジウム」をソウルで開催する。産学研病の専門家が集結し、リハビリロボットの臨床応用拡大と技術開発の最新動向を共有する。上下肢・体幹リハビリロボットの高度化、小児認知・運動リハビリ、脳卒中患者の転倒予防などが重点研究テーマとなっている。",
+      "insights": [
+        "リハビリロボット市場は上下肢・体幹リハビリへの特化から小児認知機能リハビリへと多様化している",
+        "脳卒中患者向けの転倒予防機能の開発が臨床応用の重要な焦点となっており、高齢化社会への対応が急務",
+        "リハビリロボットのプラットフォーム化戦略が推進されており、複数の機能を統合したシステムへの転換が進行中"
+      ]
+    }
+  },
+  {
+    "title": "佛 인볼트, UR 로봇에 3D AI 시각 유도 SW 기본 탑재",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49964",
+    "published": "2026-12-06 22:21:22",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-06 20:18:25",
+    "ai_summary": {
+      "title_ja": "フランスのインボルト、UR ロボットの Gen 7 に 3D AI ビジョンガイダンスソフトウェアをプリインストール",
+      "summary": "フランスのロボティクス企業インボルトが、ユニバーサルロボット(UR)の最新型 Gen 7 ロボットに、同社の 3D AI ビジョンガイダンスソフトウェア「インボルト スタンダード」を標準装備することを発表した。ドイツの産業自動化展示会 SPS で両社が協力を発表し、このソフトウェアが UR の Gen 7 プラットフォームに基本統合されることになった。この統合により、ロボットの知能化と操作性の向上が実現される。",
+      "insights": [
+        "AI ビジョンガイダンスの標準装備化により、ユーザーは追加ソフトウェア導入コストを削減でき、即座に高度なビジョン機能を利用可能になる産業用ロボットの門戸が低くなる",
+        "フランスとテラダイン傘下のUR による戦略的パートナーシップは、欧州を中心とした協業トレンドを示し、アジア太平洋地域との競争力強化を意図している可能性がある",
+        "3D AI ビジョン技術の標準装備化は、自動化が困難だった複雑な組立・検査タスクの自動化を加速させ、スマートファクトリー実現の重要な転換点となる可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "美 애질리티 로보틱스, 미 공군 항공기 점검에  휴머노이드 '디짓' 투입",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49951",
+    "published": "2026-12-06 21:21:55",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-06 20:18:30",
+    "ai_summary": {
+      "title_ja": "米国防総省がAgilityロボティクスのヒューマノイド『Digit』を空軍航空機検査に導入",
+      "summary": "米国のヒューマノイド・ロボット企業Agility Roboticsが開発した『Digit』が、米空軍の航空機点検業務に配備される。自律ロボット企業Asylon Roboticsが米空軍から数百万ドル規模の中小企業革新研究(SBIR)フェーズ2契約を受注し、18ヶ月間のプロジェクトを主導する。",
+      "insights": [
+        "防衛・航空分野でのヒューマノイド・ロボットの実装が進展し、商用化の重要な転機となる可能性がある",
+        "危険・反復的な航空機検査業務の自動化により、人的リスク低減と作業効率化が実現される",
+        "SBIR契約による政府資金投入は、民間ロボティクス企業の技術開発と市場展開を加速させる重要な支援メカニズムとなっている"
+      ]
+    }
+  },
+  {
+    "title": "덴마크 오르후스대, 빛으로 헤엄치는 3D 프린팅 개구리 로봇 개발",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=49957",
+    "published": "2026-12-06 21:14:40",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-06 20:18:34",
+    "ai_summary": {
+      "title_ja": "デンマーク・オーフス大学、光で泳ぐ3Dプリント開発したカエル型ロボット",
+      "summary": "デンマークのオーフス大学の研究チームが、光に反応して収縮する人工筋肉を用いた小型のカエル型水中ソフトロボットを開発した。モーター、バッテリー、配線を必要とせず、6つの人工筋肉のみで脚を動かし、水上を泳ぐことが可能である。この研究成果は『Advanced Materials Technologies』に発表された。",
+      "insights": [
+        "光駆動型アクチュエータは従来の電子制御不要で小型化・軽量化が実現可能であり、マイクロロボティクス分野に革新をもたらす可能性",
+        "液晶エラストマー等の刺激応答性材料と3Dプリンティング技術の融合により、複雑な生物模倣ロボットの設計自由度が大幅に向上",
+        "水中環境での無線給電・制御が可能となることで、医療診断用カプセルロボットや環境調査用マイクロドローンなどへの応用が期待される"
+      ]
+    }
+  },
+  {
+    "title": "Horizon Robotics Releases HoloMotion-2 Whole-Body Control Model With G1 Validation",
+    "link": "https://pandaily.com/horizon-robotics-holomotion-2-holobrain-unitree-g1-validation",
+    "published": "Sun, 06 Dec 2026 07:25:23 GMT",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-06 20:18:38",
+    "ai_summary": {
+      "title_ja": "Horizon Roboticsが全身制御モデル「HoloMotion-2」をG1で検証・リリース",
+      "summary": "Horizon Roboticsが全身制御モデル「HoloMotion-2」をリリースし、オープンな「HoloBrain-0.5」と共にUnitree G1ロボットで共同検証を実施した。報告時点でHoloMotion-2のコードと重みパラメータはまだ公開待機中である。",
+      "insights": [
+        "全身制御の統一モデル化により、ロボットの汎用性と制御精度が向上し、異なるハードウェアプラットフォーム間の互換性が増す可能性がある",
+        "オープンなHoloBrain-0.5との組み合わせにより、ロボティクス分野での研究開発の民主化と技術の透明性が促進される",
+        "Unitree G1などのヒューマノイドロボットとの検証により、実機レベルでの実用的な全身制御技術の実現可能性が示されている"
+      ]
+    }
+  },
+  {
     "title": "Xiaomi Open-Sources Xiaomi-Robotics-U1 Multi-View Generation and Editing Model",
     "link": "https://pandaily.com/xiaomi-robotics-u1-open-source-multi-view-generation-editing",
     "published": "Sat, 05 Dec 2026 07:39:00 GMT",
