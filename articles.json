@@ -1,5 +1,2809 @@
 [
   {
+    "title": "Amazon、階段も上れる配達ロボットの試験運用開始　配達員の「最後の数歩」を支援",
+    "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003844/",
+    "published": "Tue, 08 Dec 2026 22:01:08 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ITmedia NEWS",
+    "flag": "JP",
+    "detected_at": "2026-12-08 23:27:16",
+    "ai_summary": null
+  },
+  {
+    "title": "[Books] Robot Universe: From Automata to Physical AI Robots",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50009",
+    "published": "2026-12-09 00:49:05",
+    "keywords": [
+      "robotics",
+      "humanoid",
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-08 23:27:21",
+    "ai_summary": {
+      "title_ja": "ロボット宇宙：オートマタから物理AIロボットへ",
+      "summary": "2017年韓国ロボット工学会会長であるヤング・ジョ・チョー博士が、ロボットの歴史的起源と未来の発展方向を追跡する新著を出版した。本書はヒューマノイドロボットと物理AIが注目を集める中で、ロボット開発の基礎となる理論的背景を提供している。",
+      "insights": [
+        "ロボット技術は古代のオートマタから現代の物理AIロボットへと進化する長期的な発展軌跡を持つ",
+        "物理AIとヒューマノイドロボットの急速な発展により、ロボット工学の理論的基礎の再評価が必要とされている",
+        "ロボット産業の発展には歴史的文脈と技術的理解の統合が重要であり、学術的なアプローチが求められている"
+      ]
+    }
+  },
+  {
+    "title": "가상공간서 학습한 AI로 물류로봇 제어…모빌테크, 국책과제 수행",
+    "link": "https://zdnet.co.kr/view/?no=20261209004407",
+    "published": "Wed, 09 Dec 2026 00:44:20 +0900",
+    "keywords": [
+      "Sim-to-Real"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-08 23:27:25",
+    "ai_summary": {
+      "title_ja": "仮想空間で学習したAIで物流ロボット制御…モビルテック、国策課題を推進",
+      "summary": "モビルテックがデジタルツイン基盤の仮想環境で学習したAIを実物流ロボットに適用するフィジカルAI技術開発に着手。約90億円規模の国家プロジェクトで、シミュレーションと実環境の性能差を5%未満に削減し、異なる種類のロボットを統合制御するエンドツーエンドAI技術を開発する。韓進の物流ターミナル3箇所での実証を通じて、物流処理量を20%以上向上させることを目標としている。",
+      "insights": [
+        "Sim-to-Real Gapの最小化（5%未満）が、仮想学習AIの実装の鍵。デジタルツイン×ドメイン適応技術の重要性が実証段階で検証される",
+        "異種ロボット統合制御（AMR+ロボットアーム等）により、物流現場の自動化範囲が大幅に拡大。エンドツーエンドAIアーキテクチャが産業応用の必須要件",
+        "実証インフラの72時間以内システム構築目標は、エッジAI導入による現場展開の高速化を示唆。クラウド依存からの脱却傾向が産業トレンドを示唆している"
+      ]
+    }
+  },
+  {
+    "title": "Youibot’s Hong Kong IPO: How Its Robots Entered Semiconductor Factories",
+    "link": "https://technode.com/2026/12/08/youibot-hong-kong-ipo-semiconductor-robots/",
+    "published": "Tue, 08 Dec 2026 09:22:13 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-08 23:27:33",
+    "ai_summary": {
+      "title_ja": "ユーアイボットの香港IPO：ロボットが半導体工場に進出した経緯",
+      "summary": "中国のロボティクス企業ユーアイボット（Youibot）が2023年11月29日に香港IPO上場審査を通過し、工場自動化事業の公開市場進出が現実となった。2017年に西安交通大学のチームにより創立された同社は、材料搬送および積載を行う移動ロボットを開発している。半導体工場などの高度な製造環境への進出は、中国の産業用ロボット企業のグローバル競争力を示す事例となっている。",
+      "insights": [
+        "大学発ベンチャーの実装化：西安交通大学発のユーアイボットは、基礎研究から商用化への成功例であり、中国の産学連携ロボティクス産業の成熟度を示唆している",
+        "半導体産業への深化：材料搬送ロボットの半導体工場への導入は、単純な工場自動化から高精度・高信頼性が求められる先端製造への進出を意味し、技術的差別化の進展を示している",
+        "IPO市場への登場：香港上場により、ロボティクス・フィジカルAI分野の資金調達環境の拡大と、投資家による同セクターへの関心の高まりが反映されている"
+      ]
+    }
+  },
+  {
+    "title": "Convergent Additive Manufacturing Enables Multiscale and Multimaterial Printing of Microfluidics and Soft Robotics",
+    "link": "https://arxiv.org/abs/2612.08031",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:27:40",
+    "ai_summary": {
+      "title_ja": "収束型積層造形により、マイクロフルイディクスとソフトロボティクスの多スケール・多材料プリンティングを実現",
+      "summary": "エアロゾルジェットプリンティング（AJP）と液晶ディスプレイ（LCD）プリンティングを組み合わせた収束型積層造形（CAM）戦略により、複雑な3D構造、異種材料、微細な特徴、組み込み機能を統合できるようになった。LCD印刷は剛性・弾性・ハイドロゲル材料から複雑な3D構造を迅速に構築し、AJP技術は高解像度の犠牲層と導電性機能を局所的に堆積させる。この手法により15μm以下のマイクロフルイディックチャネルや変形可能な非平面3D構造内への金属・導電性ポリマー電子部品の組み込みが可能となり、ウェアラブル汗センサなどの応用が実現される。",
+      "insights": [
+        "複数AM技術の統合により単一手法では実現困難な複合機能デバイスの製造が可能に。これは医療・ウェアラブル・マイクロロボティクス産業の設計制約を大幅に緩和する",
+        "15μm以下の微細マイクロフルイディック特徴と3D導電性構造を同時に実装できることで、次世代バイオセンサやLab-on-Chipデバイスの高度な統合化が加速される見込み",
+        "変形可能な非平面構造への電子部品統合は、ソフトロボティクスやストレッチャブルエレクトロニクス分野に革新的な応用可能性をもたらす"
+      ]
+    }
+  },
+  {
+    "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+    "link": "https://arxiv.org/abs/2612.08034",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:27:45",
+    "ai_summary": {
+      "title_ja": "ERIBench: 人間とロボット間の具体化された参照相互作用の包括的ベンチマーク",
+      "summary": "マルチモーダル大規模言語モデル(MLLM)をロボットの「脳」として活用する手法が進展する中、本研究は実世界での言語的・非言語的手がかり(指差しジェスチャーなど)を組み合わせた相互作用シナリオに対応する包括的評価フレームワーク「ERIBench」を提案している。ERIBenchは視覚認識、推論など5つの重要な次元を定義し、MLLMsの具体化された参照相互作用(ERI)能力を系統的に評価する。",
+      "insights": [
+        "現在の具体化エージェント評価フレームワークは非相互作用的タスク中心であり、実世界での複合的な指示表現(言語+非言語)に対応する評価が欠落している課題に着目している",
+        "マルチモーダル情報の融合とロボット制御の統合評価が、AGI実現に向けたMLLMsの実装では必須要件であることが示唆される",
+        "ジェスチャー認識、空間推論、タスク割り当てなどの複合能力を評価することで、実用的なロボットシステム開発の標準化に貢献する可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "AsimovBM: Toward Automatic Evaluation of Human-Perceived Traits in Physical AI Robots",
+    "link": "https://arxiv.org/abs/2612.08036",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:27:50",
+    "ai_summary": {
+      "title_ja": "AsimovBM: フィジカルAIロボットにおける人間知覚特性の自動評価に向けて",
+      "summary": "人間中心の環境で動作するモバイルロボットの標準化されたベンチマークフレームワーク「AsimovBM」が提案されている。ロボットシミュレーションから16個の解釈可能な行動特性を抽出し、知覚的器用さ・安全性・社会認識・印象の4つの人間知覚次元に統合する。明示的な閾値と文献基盤の重み付けにより、評価をタスク完了といった従来指標ではなく、具体的なロボット行動に紐付けることで透明性を実現している。",
+      "insights": [
+        "ロボット評価パラダイムの転換：タスク成功率のみから人間知覚に基づく多次元評価へのシフト。人間-ロボット相互作用の質的評価が重要性を増している",
+        "解釈可能性と透明性の実装：ブラックボックス的なスコアリング方式から、特定の行動メトリクスへトレーサビリティを確保した設計。AIロボットの信頼性構築に不可欠",
+        "標準化ベンチマークの産業的価値：異なるロボット間の客観的比較と改善領域の特定が可能になり、開発効率化と市場競争の透明化を促進"
+      ]
+    }
+  },
+  {
+    "title": "Beyond Success Rate: Phase-Conditioned Diagnosis of Behavior Cloning Policies for Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2612.08042",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:27:55",
+    "ai_summary": {
+      "title_ja": "成功率を超えて：ロボット操作のための行動クローニングポリシーの段階条件付き診断",
+      "summary": "本研究は、ロボットの行動クローニング学習の失敗要因を単なる成功率ではなく、タスクの各段階における詳細な性能分析で診断するフレームワーク「PhaseDiag」を提案している。robosuiteのLiftおよびStackタスクを用いた実験で、訓練期間や評価条件による段階別の性能差異を明らかにし、従来の全体的な成功率では検出できない詳細な課題を検出した。",
+      "insights": [
+        "行動クローニング学習の失敗分析には、全体的な成功率ではなく段階別（phase-conditioned）の診断が必須であり、特定のタスク段階での困難さと試行間のばらつきを区別できる",
+        "訓練エポック数（50 vs 500）による段階別性能の差異は、単一メトリクスでは見落とされるため、ロボット操作タスクの開発では多段階評価フレームワークが重要",
+        "PhaseDiagのような診断フレームワークはデータ効率化やトレーニング戦略最適化に活用でき、ロボティクスAIの実装精度向上に直結する価値がある"
+      ]
+    }
+  },
+  {
+    "title": "OrchardWorld-Sim: Physics-Grounded Action-Conditioned World Models for Robotic Apple Harvesting in Digital Orchards",
+    "link": "https://arxiv.org/abs/2612.08044",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:00",
+    "ai_summary": {
+      "title_ja": "OrchardWorld-Sim：ロボットリンゴ収穫用の物理グラウンディング型動作条件付き世界モデル",
+      "summary": "本研究は、商業果樹園でのデータ収集の困難さを克服するため、物理シミュレーションベースのデジタル果樹園環境を構築し、ランダム化された動作と軌跡チェックポイントを用いてロボット収穫の予測モデルを学習するアプローチを提案しています。RGB-D観測、ロボット状態、実行動作、接触イベント、果実脱離結果などを同期的に生成し、ドメイン・ランダム化されたカノピー環境で1540万パラメータの潜在動力学モデルにより収穫成功を予測します。物理グラウンディングにより、シミュレーションから実環境への転移学習が実現可能になります。",
+      "insights": [
+        "果実脱離の不確実性や枝のしなり、葉による遮蔽など複雑な物理相互作用をシミュレーションで再現することで、安全かつ低コストな学習データの生成が可能",
+        "世界モデル（World Model）アプローチにより、ロボットが将来の状態を予測してから動作を決定できるため、実環境での試行錯誤を大幅に削減可能",
+        "ドメイン・ランダム化による学習により、異なる樹形や季節条件への汎化性能が向上し、実用的な農業ロボット運用が現実化に近づく"
+      ]
+    }
+  },
+  {
+    "title": "A Rose by Any Other Name Is Not as Sweet: How Rephrasings Induce Failures in Embodied AI",
+    "link": "https://arxiv.org/abs/2612.08045",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:06",
+    "ai_summary": {
+      "title_ja": "言い換えの力：具現化AI（Embodied AI）における言語指示の脆弱性",
+      "summary": "基盤モデルを用いたロボット計画システムは、言語指示をロボット行動計画に変換する際、わずかな言い換えによって一貫性のある失敗を示すことが判明した。複数のプランナー設計と基盤モデルにおいて、指示の順序変更、条件付け、否定表現などの6種類の言い換えテストを実施した結果、ほとんどのシステムが少なくとも1種類の言い換えで50%以上の失敗率を示した。",
+      "insights": [
+        "基盤モデルベースのロボットプランナーは意味的には同等の言語表現に対して著しく脆弱であり、自然言語インターフェースの堅牢性が重大な課題である",
+        "プランナーの設計方法が性能に大きく影響するため、言語変動への耐性を考慮した建築設計が具現化AIの信頼性向上に不可欠である",
+        "実運用環境では利用者が多様な表現方法で指示を与えるため、現在のシステムは実装上の大きなギャップを有しており、堅牢性の向上が商用化の前提条件となる"
+      ]
+    }
+  },
+  {
+    "title": "Learning Virtual Passive Dynamic Walking Using the Kneed Walker Model for Guiding Policies",
+    "link": "https://arxiv.org/abs/2612.08048",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:10",
+    "ai_summary": {
+      "title_ja": "膝関節付きウォーカーモデルを用いた仮想受動動歩行学習とポリシーガイダンス",
+      "summary": "本研究は、受動動歩行の低い安定性と地形感度の問題に対処するため、膝関節付きウォーカーモデルと強化学習を組み合わせた新規手法を提案している。高レベルの行動計画は簡略化された受動歩行モデルで実行され、低レベル制御は理想化されたモデルと実世界の動力学のギャップを埋めるため学習されたポリシーで処理される。Sim2Simセットアップで複数ロボットプラットフォームを用いて検証されている。",
+      "insights": [
+        "階層的制御フレームワークにより、単純なモデルプランニングと学習ベースの適応制御を統合することで、受動動歩行の実装可能性が向上する",
+        "強化学習により理想モデルと実機の乖離を吸収することで、シミュレーション環境での汎用性が実ロボットで実現可能になる",
+        "受動動歩行の高いエネルギー効率と人間に近い歩容特性は、ロボティクス・フィジカルAIの実用化において長時間自律運用が必要なアプリケーションに応用価値がある"
+      ]
+    }
+  },
+  {
+    "title": "Phaseformer: Minimum Requirements for Multimodal Behavior Cloning",
+    "link": "https://arxiv.org/abs/2612.08054",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Ukemi-SafeFall: An Ukemi-inspired Injury-Aware Falling and Recovery",
+    "link": "https://arxiv.org/abs/2612.08058",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "From a Few Demos to the Whole Table: Active Noise Maps for Spatial Generalization of VLA Policies",
+    "link": "https://arxiv.org/abs/2612.08215",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Jailbreaking Robot Coding Agents via Sequential Decomposition Attacks",
+    "link": "https://arxiv.org/abs/2612.08233",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Can an Off-the-Shelf Robot Policy Guide Camera Placement?",
+    "link": "https://arxiv.org/abs/2612.08282",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Action-Efficient Planning with Memory-Augmented Latent World Models",
+    "link": "https://arxiv.org/abs/2612.08301",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Online Motion Similarity Assessment of Robot-Guided Arm Imitation for Children with Autism Spectrum Disorder",
+    "link": "https://arxiv.org/abs/2612.08327",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Expanded Capabilities of Isoperimetric Robots through Eulerian Routing",
+    "link": "https://arxiv.org/abs/2612.08352",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "BeyondContact: Function-Aware Retargeting of Human-Object Interactions to Humanoids and New Objects",
+    "link": "https://arxiv.org/abs/2612.08389",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "A Twin Knows What Pixels Don't: Video Generators as Physically Grounded Robot World Models",
+    "link": "https://arxiv.org/abs/2612.08422",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "GrowMoE: A Growing Mixture of Experts for Lifelong Reinforcement Learning of Vision-Language-Action Policies",
+    "link": "https://arxiv.org/abs/2612.08445",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Curating Synthetic Robot Data via Replay Consistency in Learned Dynamics",
+    "link": "https://arxiv.org/abs/2612.08489",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Progressive Feature and Knowledge Evolution for Continuous Understanding of Complex Open Worlds by Autonomous Robots",
+    "link": "https://arxiv.org/abs/2612.08528",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "autonomous robot"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RoboMetriX: Benchmarking Metric-Constrained Manipulation for Vision-Language Models",
+    "link": "https://arxiv.org/abs/2612.08560",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "LuBan: Learned-Dynamics Unrolled Backpropagation with Adversarial Natural-Gait Priors for Quadruped Locomotion",
+    "link": "https://arxiv.org/abs/2612.08572",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "EdgeWAM: An Efficient One-Step World Action Model for Low-Cost Edge Device Manipulation",
+    "link": "https://arxiv.org/abs/2612.08581",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Who Moved the Robot? Humanoid Datasets Remember Their Operators",
+    "link": "https://arxiv.org/abs/2612.08583",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation",
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Mixed-Initiative Hierarchical Robot Control with Procedural Memory",
+    "link": "https://arxiv.org/abs/2612.08595",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Kinematic Analysis and PID Control of a Pivot-Free Four-Limb Ball-on-Plate Platform with Exact Modelling and Experimental Validation",
+    "link": "https://arxiv.org/abs/2612.08598",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RoVLA: Hierarchical Ground-and-Align Post-Training for Video-Pretrained VLAs",
+    "link": "https://arxiv.org/abs/2612.08606",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "What-If Weights: Adapting a Frozen World Model to Physical Faults with a Few Dials",
+    "link": "https://arxiv.org/abs/2612.08607",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Vision-Based Punch Evasion and Rapid Stance Recovery for Humanoid Boxing Defense",
+    "link": "https://arxiv.org/abs/2612.08611",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DETOX: Runtime Defense for Vision-Language-Action Models under Attack",
+    "link": "https://arxiv.org/abs/2612.08621",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "System 0.5: Learning to Restore Nominal VLA Execution Under Unknown Low-Level Changes",
+    "link": "https://arxiv.org/abs/2612.08624",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RAPID-WAM: Rethinking the World-Action Interface for Compact Action Decoding",
+    "link": "https://arxiv.org/abs/2612.08628",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ESM-VLA: Event-Linked Spatial Memory for Hierarchical Robot Manipulation in Simulation",
+    "link": "https://arxiv.org/abs/2612.08651",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SpatialNav: Revisit-Aware Spatial Exploration with Active Viewpoint Generation for Zero-Shot Object Navigation",
+    "link": "https://arxiv.org/abs/2612.08660",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "sim2real"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "One Look Is All You Need: Robot Manipulation Without Memorization, 93.8% on LIBERO-PRO",
+    "link": "https://arxiv.org/abs/2612.08663",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SG2Dex: Transferring Gripper VLAs to Dexterous Hands via Selective Adaptation",
+    "link": "https://arxiv.org/abs/2612.08689",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "TopoDex: Topology-Structured Action Generation for Dexterous Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.08770",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "How Far Is an IK Solution from the Closest Reachable Pose? Certified Optimality Gaps in Inverse Kinematics",
+    "link": "https://arxiv.org/abs/2612.08832",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "FACET: An Efficient Toolkit for Robotics Dataset Filtering and Multimodal Annotation",
+    "link": "https://arxiv.org/abs/2612.08839",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DemoShift-Bench: Are In-Context Learning Robot Policies Ready Beyond Curated Demonstrations?",
+    "link": "https://arxiv.org/abs/2612.08887",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning What Rewards Cannot Teach: A Ball-Conditioned Motion Prior for Humanoid Racket Sports",
+    "link": "https://arxiv.org/abs/2612.08939",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "$\\Delta$-Plan: World-Model Planning Before the Next Frame via Differential Solution Tracking",
+    "link": "https://arxiv.org/abs/2612.08946",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "LoopVLN: A Dual-Brain Harness Coupling Reasoning and VLA Execution Loops for Agentic Vision-and-Language Navigation",
+    "link": "https://arxiv.org/abs/2612.08956",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "KIWI: An Adaptive Robot Policy with Key-Interval World Imagination",
+    "link": "https://arxiv.org/abs/2612.08995",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "PhysBridge: Learning Humanoid Skill Transitions to Target Motion States",
+    "link": "https://arxiv.org/abs/2612.09024",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "High-Order Control Barrier Function Adaptation in SE(3)",
+    "link": "https://arxiv.org/abs/2612.09062",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Ensemble World Models for Multi-Agent Reinforcement Learning in Cooperative Robotics",
+    "link": "https://arxiv.org/abs/2612.09071",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "robotics",
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "From Foresight to Insight: Grounding Robotic Manipulation in Physical Dynamics",
+    "link": "https://arxiv.org/abs/2612.09072",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations",
+    "link": "https://arxiv.org/abs/2612.09076",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Imitation Learning",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "JEV-WAM: In-Context Learning from Human Ego Demonstrations",
+    "link": "https://arxiv.org/abs/2612.09104",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "EvoTac-VLA: Unifying Interaction Foresight and Contact Dynamics Awareness for Visuotactile Manipulation",
+    "link": "https://arxiv.org/abs/2612.09116",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "THING: Driving Frozen Vision-Based Robot Policies by Active Touch",
+    "link": "https://arxiv.org/abs/2612.09138",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SEER: State-Estimated Event-Triggered Replanning for Frozen Robot Foundation Models",
+    "link": "https://arxiv.org/abs/2612.09158",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RoboMOPD: Interaction-Efficient Multi-Teacher On-Policy Distillation for Flow-Based Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.09185",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Beyond Decodability: Understanding LLM-Generated Affective Touch for Human-Robot Interaction",
+    "link": "https://arxiv.org/abs/2612.09193",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
+    "link": "https://arxiv.org/abs/2612.09232",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Who Controls What in Human-Robot Manipulation? A Framework and Study of Shared Control",
+    "link": "https://arxiv.org/abs/2612.09240",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Efficient Task-Space Control of Bellows-Actuated Soft Robotic Arms via Configuration-Aware Prediction",
+    "link": "https://arxiv.org/abs/2612.09247",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Robo3DSG: Benchmarking Spatial Understanding in Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.09378",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "EVA: Geometry-Grounded Sparse Planning for Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2612.09399",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SpotOn: From Visual Perception to Precise Physical Contact with a Mobile Billiards Robot",
+    "link": "https://arxiv.org/abs/2612.09420",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Hear the Contact: Retargeting Human Hand Motion and Sound to a Dexterous Robot Hand with an Acoustic World Model",
+    "link": "https://arxiv.org/abs/2612.09437",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SoundMimic: Tracking Hand Motion and Contact Sound through a Differentiable Acoustic World Model",
+    "link": "https://arxiv.org/abs/2612.09444",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Self-Refining Scene Memory toward Open-World Robot Autonomy",
+    "link": "https://arxiv.org/abs/2612.09451",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "autonomous robot"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning First-Order Symbolic Visual World Models for Multi-Skill Robot Manipulation",
+    "link": "https://arxiv.org/abs/2612.09464",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Reducing the Sample Complexity of Sampling-based Control via Horizon Splitting",
+    "link": "https://arxiv.org/abs/2612.09522",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Credit Where Credit Is Due: Milestone-Guided Reinforcement Learning for Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.09598",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Physics-Aware Retargeting and Minute-Scale Motion Tracking on a Real Robot",
+    "link": "https://arxiv.org/abs/2612.09601",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "PAI-Router: A MaaS Platform for Universal Physical AI",
+    "link": "https://arxiv.org/abs/2612.09630",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DEWM: Disentangling Physical Dynamics from Sensor Thresholds in Event-Based World Models for Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2612.09639",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "TouchWAM: Unification Unlocks Scale for Tactile Dexterous World Action Models",
+    "link": "https://arxiv.org/abs/2612.09653",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Zero-Shot Control from Latent World Models via Compiled Transition Memory",
+    "link": "https://arxiv.org/abs/2612.09657",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SParseToBody: Automated Loco-Manipulation Generation via Agentic Sparse Whole-Body Control",
+    "link": "https://arxiv.org/abs/2612.09664",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Fully autonomous long-horizon robotic in vivo surgery enabled by structural priors and embodied foundation model",
+    "link": "https://arxiv.org/abs/2612.09684",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DexWAM: Learning General Dexterous World Action Model from Egocentric Human Data",
+    "link": "https://arxiv.org/abs/2612.09718",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Pinpointing Targets Beyond Line of Sight: Zero-Shot Wi-Fi Grounding for VLM Navigation",
+    "link": "https://arxiv.org/abs/2612.09771",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Decoupling Spatial Memory in Navigation World Models",
+    "link": "https://arxiv.org/abs/2612.09794",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "BO-VLA: Behavior Routing and Object Grounding for Compositional Generalization in Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.09814",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Compositional Generalization",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "EquiModel: Gentle Object Placement through Local Equilibrium Identification",
+    "link": "https://arxiv.org/abs/2612.09872",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Ego2Multi: Zero-Shot Transfer from Human Egocentric Demonstrations to Multi-View Robot Manipulation",
+    "link": "https://arxiv.org/abs/2612.09895",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ConAct: Contact as Action for Multi-Fingered Robot Hand Policies from Human Videos",
+    "link": "https://arxiv.org/abs/2612.09925",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning Feedforward Actions with Flow Matching for Remote Magnetic Levitation",
+    "link": "https://arxiv.org/abs/2612.09942",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Between Policy and Controller: Post-Training Position Correction for a Frozen VLA",
+    "link": "https://arxiv.org/abs/2612.09961",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Vicinal Diffusion Policy: Learning Diverse Robot Trajectories with Noise-Gated Action Neighborhoods",
+    "link": "https://arxiv.org/abs/2612.09979",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RoboShadow: Benchmarking Bimanual Manipulation Policies in the Simulated Shadow of a Real Workbench",
+    "link": "https://arxiv.org/abs/2612.09980",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "NeuroSafeNav: Scene-Adaptive Neuro-Symbolic Navigation with Cascade Caching and Spatial Memory",
+    "link": "https://arxiv.org/abs/2612.10030",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ActuatorTwin: Physics-Guided Actuator Modeling for Sim-to-Real Transfer and Diagnosis",
+    "link": "https://arxiv.org/abs/2612.10060",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "manipulation",
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "PhysicalHarm: Safety Testing of Foundation Models for Robotics",
+    "link": "https://arxiv.org/abs/2612.10080",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DexFIT: Force Informed Transfer for Dexterous Manipulation using Kinematically Isomorphic Tactile Glove",
+    "link": "https://arxiv.org/abs/2612.10136",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "MuscleMan: Safe Humanoid Whole-Body Dexterous Loco-Manipulation of Heavy Objects",
+    "link": "https://arxiv.org/abs/2612.10181",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DexWavelet: Wavelet-Domain Action Refinement for Dexterous Embodied Policies",
+    "link": "https://arxiv.org/abs/2612.10186",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "NeuRobot: Self-Discovery-Driven Policy Evolution for Robot Manipulation with a Fully Autonomous Practice Loop",
+    "link": "https://arxiv.org/abs/2612.10197",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Game Agents Are Zero-Shot Robot Agents: Gamified Embodiment Alignment for Contact-Rich Manipulation",
+    "link": "https://arxiv.org/abs/2612.10228",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Teleoperation",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Sisyphus Never Stops: Task-Agnostic Object Reset Toward Unattended Real-Robot Manipulation",
+    "link": "https://arxiv.org/abs/2612.10240",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Clarification instructions and route-dependent access in simulated household manipulation",
+    "link": "https://arxiv.org/abs/2612.10251",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "WorldBind: Binding Intent and Consequence for Vision-Language-Action Policies",
+    "link": "https://arxiv.org/abs/2612.10297",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Compositional Scene-Task Transfer for Multi-Task Multi-Scene Robot Learning",
+    "link": "https://arxiv.org/abs/2612.10306",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "From Editable Task Rules to Robot Videos: A Spatiotemporal Code World Model",
+    "link": "https://arxiv.org/abs/2612.10326",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Code as DAgger: Teaching Robot Policies to Recover through Agentic Coding",
+    "link": "https://arxiv.org/abs/2612.10332",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "A Contact-Force-Informed Benchmark for Manipulation Relationship Detection in Cluttered Tabletop Scenes",
+    "link": "https://arxiv.org/abs/2612.10335",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "CARIO: Coding Agents for Long-Horizon Mobile Manipulation",
+    "link": "https://arxiv.org/abs/2612.10357",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "VM-VLA: Viewpoint-Robust Monocular Vision-Language-Action Model via Multi-View Representation Learning",
+    "link": "https://arxiv.org/abs/2612.10381",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "KPE-AC: Kinetic Path Energy for Adaptive Chunking in Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.10401",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "MXI-PhysICL: Adapting Robotic Manipulation to Unseen Physics from Routine Interactions",
+    "link": "https://arxiv.org/abs/2612.10457",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Patch, Don't Retrain: Can LLM Agents Program the Weights of a Complex Robot Policy?",
+    "link": "https://arxiv.org/abs/2612.10458",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RoboCodeVerse: Scaling Sim-Verified Articulated Assets as Code for Robot Manipulation",
+    "link": "https://arxiv.org/abs/2612.10470",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Beyond Per-Step Accuracy: Diagnosing and Reducing Structured Pseudo-Label Errors in Label-Efficient Robot Visual Imitation",
+    "link": "https://arxiv.org/abs/2612.10473",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DiscoFlow: Disentangled Component Flow Matching with Relational Flow Alignment for Bimanual Manipulation",
+    "link": "https://arxiv.org/abs/2612.10500",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Flow Matching",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "e2RUA: Evaluating and Evolving Vision-Language Robot-Use Agents",
+    "link": "https://arxiv.org/abs/2612.10501",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ToaSt: Touch as a State for Agentic Robot Manipulation",
+    "link": "https://arxiv.org/abs/2612.10533",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Dex-DAgger: Correcting Dexterous Hand Policies with a Compliant Active Leader Glove",
+    "link": "https://arxiv.org/abs/2612.10550",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "LinearEWM: Linear-Time Action-Conditioned Embodied World Model as Robot Simulator",
+    "link": "https://arxiv.org/abs/2612.10559",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "AgentDexSpan: Spanning Dexterous Manipulation via Agent-Explored Skill Bases",
+    "link": "https://arxiv.org/abs/2612.10606",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Feasibility Over Force: A Friction-Cone Wrench Representation for Tactile Dexterous Manipulation",
+    "link": "https://arxiv.org/abs/2612.10615",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Ortho2Policy: Two-Step 3D Manipulation through Orthogonal Coarse-to-Fine Generation",
+    "link": "https://arxiv.org/abs/2612.10646",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "EMBODY: From Egocentric Human Demonstrations to Whole-Body Humanoid Loco-Manipulation",
+    "link": "https://arxiv.org/abs/2612.10702",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "WE-Dream: Generalizable Humanoid World-Action Models with Latent-Action Pretraining and Routed Attention",
+    "link": "https://arxiv.org/abs/2612.10741",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "The Illusion of Success: Why Valid Demonstrations Break Visuomotor Policies",
+    "link": "https://arxiv.org/abs/2612.10781",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Data Curation and Stage-wise Policies for RoboSynChallenge 2026",
+    "link": "https://arxiv.org/abs/2612.10786",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Residual-based Composite Adaptive Backstepping Control for Articulated Soft Robots with Uncertain Elastic Model",
+    "link": "https://arxiv.org/abs/2612.10801",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "OneExo: From One Demonstration to Generalizable Humanoid Loco-Manipulation with Exocentric Imagination",
+    "link": "https://arxiv.org/abs/2612.10940",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Sim-to-Real",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "JAM: A Joint-Embedding Predictive Action Model for Visual Robot Control",
+    "link": "https://arxiv.org/abs/2612.10944",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "W-MoE: Predictive World-Model-Grounded Routing for Residual Flow Skill Experts",
+    "link": "https://arxiv.org/abs/2612.11015",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "R$^2$SI: Recursive Robot Self-Improvement for Generalizable Embodied Agents",
+    "link": "https://arxiv.org/abs/2612.11024",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SPARE: Learning Safety-Aware Shared Control of Quadrotors",
+    "link": "https://arxiv.org/abs/2612.11025",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RoboWorld100: Learning and Evaluating Robot World Models from Diverse Play",
+    "link": "https://arxiv.org/abs/2612.11069",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "The Blind Skateboarder: Unlocking Dexterous Robotic Skateboarding via Interactive Perception",
+    "link": "https://arxiv.org/abs/2612.11084",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "An Open-Source Framework for Early-Stage Warehouse Planning of Mobile Robot Fleets",
+    "link": "https://arxiv.org/abs/2612.11098",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RUAcc-3D: Toward Practical Robot-Use Agents via Chip and Harness Co-Design",
+    "link": "https://arxiv.org/abs/2612.11103",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "AnyWM: One World Model Reads Any VLA's Trajectory to Anticipate Hidden Motion",
+    "link": "https://arxiv.org/abs/2612.11135",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "A Component-Based Approach for Developing Actions in NonHumanoid Elderly Care Robots",
+    "link": "https://arxiv.org/abs/2612.11214",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems",
+    "link": "https://arxiv.org/abs/2612.11216",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation",
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning Natural Humanoid Locomotion across Morphologies: From Whole-Body Walking to Perceptive Stair Traversal",
+    "link": "https://arxiv.org/abs/2612.11355",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "From Hesitation to Decision: Guiding Robotic Actions through Introspective Attention Dynamics",
+    "link": "https://arxiv.org/abs/2612.11385",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Humanoid World: A Comprehensive Benchmark for Humanoid Loco-Manipulation from Simulation to the Real World",
+    "link": "https://arxiv.org/abs/2612.11498",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "Sim-to-Real",
+      "Teleoperation",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "GEAR-Nav: Geometric Energy-Guided Aggregation and Refinement for Vision-Language Navigation",
+    "link": "https://arxiv.org/abs/2612.11564",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Short Hops, Long Plans: Training-Free Long-Horizon Planning with JEPA World Models",
+    "link": "https://arxiv.org/abs/2612.11606",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SpaVLA: From Explicit 3D Spatial Understanding to Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2612.11628",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Who Decides What a Care Robot Does? Healthcare Professionals' Perspectives on Delegating Care to Robots in Aging in Place",
+    "link": "https://arxiv.org/abs/2612.11631",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "autonomous robot"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "UniWAVE: Unifying World as Video for Embodied Intelligence",
+    "link": "https://arxiv.org/abs/2612.11656",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ContactForge: Amortizing Dexterous Skill Learning via a Shared Contact-Centric World Model",
+    "link": "https://arxiv.org/abs/2612.11705",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "LAGEN: Are Vision-Language Agents Latency Aware?",
+    "link": "https://arxiv.org/abs/2612.08038",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Implementation of AI-Based Autonomous Vehicle Platooning, Attack, and Countermeasure",
+    "link": "https://arxiv.org/abs/2612.08070",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "autonomous robot"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SlipWM: A Transmission-Aware World Model for Robotic Colonoscopy",
+    "link": "https://arxiv.org/abs/2612.08226",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Beyond the Tool Tip: Arm and Grasp Kinematics Distinguish Surgical Teleoperation Experts from Novices",
+    "link": "https://arxiv.org/abs/2612.08337",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "TeamEgoWAM: A Joint World-Action Model for Egocentric Teams",
+    "link": "https://arxiv.org/abs/2612.08637",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Closing the Replay-Policy Loop: Adaptive Replay Curriculum and Future-Guided Policy Optimization for Online Goal-Conditioned Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2612.09383",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Adaptive Residual Transport for Counterfactual World Models",
+    "link": "https://arxiv.org/abs/2612.09871",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Bridge-WAM: Bridging Predictive World Modeling and One-Step Vision-Language-Action Control",
+    "link": "https://arxiv.org/abs/2612.10340",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "End-Edge-Cloud Split Computing for LLMs, VLMs, VLAs, and Agentic AI: Systems, Orchestration, Challenges, and Emerging Directions",
+    "link": "https://arxiv.org/abs/2612.10434",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Anydev-Auto: A Self-Improving System, from Human-in-the-Loop to Fully Automatic. Recursive Self-Improvement for AI Inference Infrastructure",
+    "link": "https://arxiv.org/abs/2612.10445",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ActionCap: Robot Action Logs as Free Supervision for Motion Captioning",
+    "link": "https://arxiv.org/abs/2612.10647",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "AffordArt: Generating Interaction-Ready Articulated 3D Assets for Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2612.10836",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ActionTTT: Geometry-Grounded Test-Time Training for Driving Action Models",
+    "link": "https://arxiv.org/abs/2612.11112",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Two by Two: Learning Multi-Task Pairwise Objects Assembly for Generalizable Robot Manipulation",
+    "link": "https://arxiv.org/abs/2504.06961",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Rethinking Progression of Memory State in Robotic Manipulation: An Object-Centric Perspective",
+    "link": "https://arxiv.org/abs/2511.11478",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "HiMoE-VLA: Hierarchical Mixture-of-Experts for Generalist Vision-Language-Action Policies",
+    "link": "https://arxiv.org/abs/2512.05693",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "AnyTask: an Automated Task and Data Generation Framework for Advancing Sim-to-Real Policy Learning",
+    "link": "https://arxiv.org/abs/2512.17853",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Di-BM: Distribution-Guided Expert Specialization for Multi-Task Behavior Models",
+    "link": "https://arxiv.org/abs/2601.12397",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Distributional Stability of Tangent-Linearized Gaussian Inference on Smooth Manifolds",
+    "link": "https://arxiv.org/abs/2602.19179",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "One-Step Flow Policy: Self-Distillation for Fast Visuomotor Policies",
+    "link": "https://arxiv.org/abs/2603.12480",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "CounterScene: Counterfactual Causal Reasoning in Generative World Models for Safety-Critical Closed-Loop Evaluation",
+    "link": "https://arxiv.org/abs/2603.21104",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SuperGrasp: Single-View Object Grasping via Superquadric Similarity Matching, Evaluation, and Refinement",
+    "link": "https://arxiv.org/abs/2603.29254",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "WM-DAgger: Enabling Efficient Data Aggregation for Imitation Learning with World Models",
+    "link": "https://arxiv.org/abs/2604.11351",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "Imitation Learning",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Toward Safe Autonomous Robotic Endovascular Interventions using World Models",
+    "link": "https://arxiv.org/abs/2604.20151",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "autonomous robot"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Analytical and Experimental Characterization of Force Generation in a Soft Linear Pneumatic Actuator",
+    "link": "https://arxiv.org/abs/2605.21836",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "FARO: Feasibility-Aware Robot Motion Optimization",
+    "link": "https://arxiv.org/abs/2607.18362",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Scale Up Strategically: Learning Compositional Generalization via Bias-Aware Evaluation and Data Collection for Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2607.21582",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Compositional Generalization",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ViTacWorld: Scaling Visuo-Tactile World Models for Contact-Rich Robot Manipulation",
+    "link": "https://arxiv.org/abs/2607.22530",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "P3: Probabilistic Policy Propagation for Stable VAE-Based Robot Learning",
+    "link": "https://arxiv.org/abs/2607.25541",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "CheckVLA: Execution-Time Verification with Action-Conditioned World Model for Long-Horizon Mobile Manipulation",
+    "link": "https://arxiv.org/abs/2607.26789",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DIME: A Dynamically Grounded Interactive-Environment Memory System for Embodied Agents",
+    "link": "https://arxiv.org/abs/2608.04933",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "LIRA: Local Cross-Layer Information Routing for Vision-Language-Action Decoding",
+    "link": "https://arxiv.org/abs/2608.07596",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Fabrication of Complex Soft Robotics: Challenges, Solutions, and Optimization",
+    "link": "https://arxiv.org/abs/2608.13233",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "MANIGUARD: A Benchmark and Data Suite for Specification-Grounded Safety Evaluation and Improvement of Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2608.17386",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Teleoperation",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "PhysReal: Learning Real-World Deformable Object Physics via Hybrid Constitutive Modeling",
+    "link": "https://arxiv.org/abs/2609.07532",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Blind Manipulation of Deformable Objects with Non-negligible Physical Response: A Model-Based Approach",
+    "link": "https://arxiv.org/abs/2609.26004",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "TAPNAV: Humanoid Navigation through Tactile Active Perception",
+    "link": "https://arxiv.org/abs/2610.10748",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "ReTrace: Cross-Stage Failure Attribution for Self-Improving Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2610.15814",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "YUBI-Real2Sim: 3DGS Scene Verification for Reliable Policy Evaluation",
+    "link": "https://arxiv.org/abs/2610.17521",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "SEAR: Self-Evolving Agentic Robotics",
+    "link": "https://arxiv.org/abs/2610.18792",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "T2-z: Test-Time Optimization of Environment Latents for Robotic World Models",
+    "link": "https://arxiv.org/abs/2610.22364",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Knowing When to Stop Thinking: A Dissection of Expected Free Energy as a Test-Time Compute Controller for Latent World-Model Planning",
+    "link": "https://arxiv.org/abs/2610.28011",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Envisioning Agentic Robotics: A New Era of Robotic Systems",
+    "link": "https://arxiv.org/abs/2611.18359",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "JARVIS: An Agent That Designs, Builds, and Tests Circuit Boards on Its Own",
+    "link": "https://arxiv.org/abs/2611.26503",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "AnyBodyCodec: A Shared Native Interface for Body-Model Conversion, Extension, and Humanoid Control",
+    "link": "https://arxiv.org/abs/2611.27397",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Representation Alignment Is Only as Good as the Teacher's Behavioral Structure",
+    "link": "https://arxiv.org/abs/2611.29483",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Quantizing in the Loop: Drift-Aware Ultra-Low-Bit Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2611.30178",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "RESET: One Demonstration, One Verified World, Self-Improved Skills Across Embodiments",
+    "link": "https://arxiv.org/abs/2611.31894",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Toward Agentic Robotics: A Large-Scale Study of Harness Design for Robot-Use Agents",
+    "link": "https://arxiv.org/abs/2611.34778",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "robotics",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Gated Recursive Self-Improvement for Robot Policies: From Self-Practice to Program Adaptation",
+    "link": "https://arxiv.org/abs/2611.36868",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "M-WAM: Motion-Centric World Action Model",
+    "link": "https://arxiv.org/abs/2611.37674",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Robo3D-VLM: Grounding Embodied Reasoning in 3D for Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2611.38702",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Venture: Long-Term Exploration with a Novelty Reward for Vision-Language-Action Policies",
+    "link": "https://arxiv.org/abs/2611.41235",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Heed: Obedience Reward and Written Memory for Vision-Language-Action Policies",
+    "link": "https://arxiv.org/abs/2611.41246",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Navigation Code World Model: Decoupling Semantic Path Planning from Visual Rendering",
+    "link": "https://arxiv.org/abs/2611.41729",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Re-enact, Don't Reconstruct: Compiling Human Videos into Physically Grounded Humanoid Data",
+    "link": "https://arxiv.org/abs/2612.01632",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Sim-to-Real",
+      "Teleoperation",
+      "humanoid"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "GigaEvo-Robotics: From Failed Rollouts to Reusable Skills for Long-Horizon Tasks in Simulation and on Real Robots",
+    "link": "https://arxiv.org/abs/2612.02290",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Sim-to-Real",
+      "robotics",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Amplifying Work Capacity in Bending and Twisting Soft Fabric Actuators via McKibben-Type Braiding",
+    "link": "https://arxiv.org/abs/2612.03211",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "What Should an Embodied Policy Model Remember? Learning Policy-Sufficient Memory for Non-Markovian Robotic Control",
+    "link": "https://arxiv.org/abs/2612.05151",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Fast-RUA: Post-Training a Real-Time Robot-Use Agent",
+    "link": "https://arxiv.org/abs/2612.06021",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates",
+    "link": "https://arxiv.org/abs/2612.06252",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Imitation Learning",
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "You Only Pose Once: A Minimalist's Detection Transformer for Monocular RGB Category-level 9D Multi-Object Pose Estimation",
+    "link": "https://arxiv.org/abs/2508.14965",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "CropCraft: Procedural Agricultural World Generation and Synthetic Data for Crop-Weed Semantic Segmentation",
+    "link": "https://arxiv.org/abs/2511.02417",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Nonholonomic Robot Parking by Feedback -- Part I: Modular Strict CLF Designs",
+    "link": "https://arxiv.org/abs/2511.15119",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "UAV-VLA Track: Benchmarking Vision-Language-Action Models for Embodied Aerial Tracking",
+    "link": "https://arxiv.org/abs/2604.02241",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Revealing Interpretable Failure Modes of VLMs",
+    "link": "https://arxiv.org/abs/2605.12674",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "DreamX-Phi 1.0: Action-Conditioned Video World Model for Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2608.13489",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Admissibility-Preserving Control for Multi-Input Systems with Joint Capacity Constraints",
+    "link": "https://arxiv.org/abs/2610.00533",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
+    "title": "Residual Ordered Action Tokenization",
+    "link": "https://arxiv.org/abs/2612.00919",
+    "published": "Tue, 08 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.RO",
+    "flag": "arXiv",
+    "detected_at": "2026-12-08 23:28:15",
+    "ai_summary": null
+  },
+  {
     "title": "三菱電機、半導体装置向けに磁気浮上式アクチュエーター　nm級超高精度位置決め",
     "link": "https://monoist.itmedia.co.jp/mn/articles/2612/08/news061.html",
     "published": "Tue, 08 Dec 2026 14:00:00 +0900",
