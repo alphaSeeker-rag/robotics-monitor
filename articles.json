@@ -1,5 +1,309 @@
 [
   {
+    "title": "Why biomechanical accuracy matters more than photorealism in humanoid training",
+    "link": "https://www.therobotreport.com/why-biomechanical-accuracy-matters-more-than-photorealism-in-humanoid-training/",
+    "published": "Wed, 09 Dec 2026 00:01:30 +0000",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-09 05:17:05",
+    "ai_summary": {
+      "title_ja": "ヒューマノイドロボット訓練において、フォトリアリズムより生体力学的精度がより重要である理由",
+      "summary": "1HMXのNexusは、生体力学的に正確な人間のデモンストレーションから、スケーラブルでマルチモーダルな訓練データを生成する。ヒューマノイドロボットの学習では、視覚的リアリズムよりも、動作の物理的・生物学的正確性が重視されている。この技術は少量の高品質デモから大規模な訓練データセットを構築することを可能にする。",
+      "insights": [
+        "生体力学的精度はロボットの実世界適応性と安全性を直結させる重要な要素であり、単なるビジュアルフィデリティでは代替できない",
+        "少量のデモンストレーションからのスケーリング技術は、高コストな訓練データ収集の課題を軽減し、ヒューマノイドロボット開発の効率化を促進する",
+        "マルチモーダル訓練データにより、ロボットは複数の知覚センサー（触覚、力覚など）と動作を統合的に学習できる可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "全固体電池の世界特許スコアランキング、1位はトヨタで2位はパナソニックHD",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/09/news045.html",
+    "published": "Wed, 09 Dec 2026 11:00:00 +0900",
+    "keywords": [
+      "全固体電池"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-09 05:17:14",
+    "ai_summary": null
+  },
+  {
+    "title": "Orthogonal Scaling in Agentic AI: Why a 0.8B Small Language Model in the YPipe Full-Stack Neuro-Symbolic AI Platform Outperforms 70B-671B LLMs on Safety Guardrails",
+    "link": "https://arxiv.org/abs/2612.11826",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:17:21",
+    "ai_summary": {
+      "title_ja": "エージェンティックAIにおける直交スケーリング：YPipeフルスタック神経シンボリックAIプラットフォームの0.8B小言語モデルが70B-671B LLMをセーフティガードレール性能で上回る理由",
+      "summary": "本論文は、パラメータスケーリングとテスト時計算がAI安全性を必ずしも改善しないことを実証している。Berkeley Function Calling Leaderboard V4の3,829テストケースを用いた評価により、YPipeの0.8B小言語モデルが大規模モデル（70B-671B）よりも安全性ガードレール性能で優れていることを示した。パラメータスケーリングと安全性の向上は直交（独立）していることが明らかになった。",
+      "insights": [
+        "パラメータスケーリングの落とし穴：Llama-3を70倍スケーリング（1B→70B）するとPython AST精度は75.0%から96.2%に向上する一方で、Live Irrelevance abstention（無関連性棄却）は67.3%から40.38%に低下し、安全性とスケーリングが必ずしも相関しない",
+        "フルスタック神経シンボリックアプローチの優位性：YPipeのような統合プラットフォームは、パラメータ効率性と安全性を両立させる新しい設計パラダイムを示唆しており、エージェンティックAIシステム構築の最適化が重要",
+        "エージェンティックAI/MCPワークフローの再評価の必要性：o1、o3、DeepSeek-R1などのCoT推論モデルが高い計算資源を必要とする一方で、小規模で安全性に優れたモデルがより実用的である可能性を提示"
+      ]
+    }
+  },
+  {
+    "title": "Outperforming Imperfect Demonstrator: Investigating Preference Integration in Adversarial Imitation Learning",
+    "link": "https://arxiv.org/abs/2612.11761",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:17:27",
+    "ai_summary": {
+      "title_ja": "不完全なデモンストレーターを上回る: 敵対的模倣学習における選好統合の調査",
+      "summary": "本研究は、環境報酬が疎または利用不可能な状況で、不完全なデモンストレーションと選好信号を敵対的模倣学習(AIL)フレームワーク内で統合する方法を調査しています。オンライン/オフラインで訓練された準最適報酬モデルから派生した選好信号が、不完全な行動デモンストレーションをいかに効果的に補完できるかを、データレベル、特徴レベル、目的レベルの3段階で多層的に統合する原理的アプローチを提案しています。",
+      "insights": [
+        "現実的な制約下では完全な教師が存在しないため、複数の不完全な教師信号を効果的に組み合わせることがロボティクスのAI学習において重要な課題である",
+        "デモンストレーションと選好フィードバックという補完的な監視形式の統合は、報酬が疎な環境でのロボット制御や行動学習において大きな応用可能性を持つ",
+        "多層統合(データ/特徴/目的レベル)による段階的なアプローチは、敵対的学習フレームワークを改善し、より堅牢な模倣学習システムの開発につながる可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2612.11873",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:17:33",
+    "ai_summary": {
+      "title_ja": "深層強化学習におけるポリシー最適化のための期待値最大化法に関する調査",
+      "summary": "本論文は、強化学習におけるポリシー最適化に対して期待値最大化(EM)アルゴリズムを適用する多様な手法を体系的に調査しています。EMフレームワークは、ポリシー最適化を潜在変数モデルにおける最尤推定として捉え、連続制御、ロボティクス、オフラインRL、言語モデルの報酬アライメント、ワールドモデル学習、拡散モデルなど広範な応用領域をカバーしています。この確率的視点により、最適性を観測証拠として導入し、将来のリターンを達成するための最適行動を推論することでポリシー最適化を実現します。",
+      "insights": [
+        "EM法はポリシー最適化を最尋推定問題として統一的に扱うことで、収束性・安定性・サンプル効率の向上を実現する理論的基盤を提供する",
+        "ロボティクス、オフラインRL、LLM報酬アライメント、ワールドモデル学習など多領域にわたるEM応用の汎用フレームワークが、現代的なAIシステムの統合に有効",
+        "確率的アプローチとしてのEMは、拡散モデル・フロー・マッチング等の生成モデルとの親和性が高く、次世代フィジカルAIシステムの設計原理となる可能性"
+      ]
+    }
+  },
+  {
+    "title": "Transferring Vision-Language-Action Models to Industry Applications: Architectures, Performance, and Challenges",
+    "link": "https://arxiv.org/abs/2509.23121",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:17:38",
+    "ai_summary": {
+      "title_ja": "ビジョン言語行動モデルの産業応用への転移：アーキテクチャ、性能、および課題",
+      "summary": "本論文は、Vision Language-Action (VLA)モデルの産業への実装可能性を検証し、既存の最先端モデルの産業シナリオにおける性能を比較している。VLAモデルはファインチューニング後も単純な把持タスクの遂行能力を保持するが、実世界の産業応用にはデータ収集とモデルアーキテクチャの面で大きな改善の余地がある。",
+      "insights": [
+        "VLAモデルは知覚・推論・制御を統一する重要なパラダイムだが、産業要件を完全に満たすには性能ギャップが存在する",
+        "産業環境での展開には、データ収集方法とモデルアーキテクチャの設計が主要な課題として浮上している",
+        "単純タスク（把持）では実用的な性能を示すが、複雑な産業作業への適用には更なる最適化が必要"
+      ]
+    }
+  },
+  {
+    "title": "Deferred Exposure of Future Trajectories for Verifiable Reasoning in Autonomous Driving VLMs",
+    "link": "https://arxiv.org/abs/2608.01755",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:17:42",
+    "ai_summary": {
+      "title_ja": "自動運転VLMにおける検証可能な推論のための将来軌跡の遅延露出",
+      "summary": "自動運転のVision-Language-Action(VLA)モデルは、チェーン・オブ・ソート(CoT)監督を使用していますが、教師モデルに正解の将来軌跡を事前に露出させると、軌跡アンカリングバイアスが発生し、推論の因果性が低下し幻覚が増加することが実証されました。本研究は、軌跡生成を高レベルの意思決定と低レベルの動力学合成に分離し、より因果的に忠実な推論を実現する手法を提案しています。",
+      "insights": [
+        "現在のVLA教師モデル学習パイプラインは、正解軌跡の事前露出により『軌跡アンカリングバイアス』を引き起こし、シーン証拠からの因果推論ではなく事後合理化を促進している",
+        "特に因果的に複雑なシーンにおいて、バイアスを持つ監督は幻覚と推論品質の著しい低下をもたらすため、自動運転の安全性と信頼性に直結する課題である",
+        "高レベル意思決定と低レベル幾何学的・動力学的合成を分離することで、より検証可能で因果的に忠実な自動運転VLMの実現が可能になる可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "Twin: Playing an Unknown Game with a Test-Time Digital Twin",
+    "link": "https://arxiv.org/abs/2608.14490",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:17:48",
+    "ai_summary": {
+      "title_ja": "未知のゲームをテスト時デジタルツインでプレイする",
+      "summary": "本研究は、Test-time World-model Inference (Twin) システムを提案し、AIエージェントがシミュレーションと相互作用のみから未知のゲームルールと目標を自動的に構築します。従来の手工業的なモデル設計に対し、ツインワールドモデルによる検証を通じてモデルの予測ミスをカウンターエクスンプルとして修正しながら、ARC-AGI-3における183レベル中179レベルをクリアしました。",
+      "insights": [
+        "エージェント自身がコードを書いて世界モデルを構築する自動化メカニズムにより、タスク毎のカスタム設計が不要になり、一般化可能な物理AI開発の新しいパラダイムを示唆している",
+        "デジタルツインを用いた検証と修復ループにより、観測と予測の乖離を即座に特定・改善する強化学習プロセスが実装され、ロボティクスのシミュレータ-リアルギャップ問題への応用可能性が高い",
+        "グリッドゲームに対する強い帰納バイアスを持つシステムが高い成功率を達成したことで、物理・ゲーム環境共通の離散・格子構造への深いプリアが継続学習タスクの鍵となることが示唆される"
+      ]
+    }
+  },
+  {
+    "title": "OBPFR: Outcome-Balanced PPO and Policy-Induced Flow Rectification for Flow-Based VLA Policies",
+    "link": "https://arxiv.org/abs/2611.22878",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "sim2real"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:17:54",
+    "ai_summary": {
+      "title_ja": "OBPFR: フロー型VLAポリシー向けのアウトカム・バランスPPOとポリシー誘発フロー補正",
+      "summary": "本研究は、フロー型ビジョン・言語・アクション（VLA）ポリシーを強化学習で最適化する際の2つの課題（ポリシー更新による速度場の変化と、マルチタスク学習における信号の不均衡）に対処するOBPFRアルゴリズムを提案しています。アウトカム・バランスPPOはタスク成功率に基づいて利得を再重み付けし、ポリシー誘発フロー補正により周期的に速度場を修正します。この手法により、ロボット操作タスクにおける学習効率と汎化性能が向上します。",
+      "insights": [
+        "フロー型ポリシーの訓練において、ポリシー更新と基盤となる速度場のズレを動的に補正する技術は、フィジカルAIの安定性向上に重要",
+        "マルチタスク強化学習での学習信号の不均衡（成功/失敗タスク間）を明示的に処理することで、ロボットの実環境適用性が大幅に改善される可能性",
+        "VLA（マルチモーダル基盤モデル）とRL最適化の組み合わせは、次世代ロボット制御における実用的なアプローチとして産業応用が加速する傾向"
+      ]
+    }
+  },
+  {
+    "title": "Anydev-Auto: A Self-Improving System for AI Inference, from Human-in-the-Loop to Fully Automatic",
+    "link": "https://arxiv.org/abs/2612.10445",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:17:59",
+    "ai_summary": {
+      "title_ja": "Anydev-Auto: AIインフラの自己改善システム - 人間ループから完全自動化へ",
+      "summary": "AIモデル実行のためのPhysical AIインフラを改善するAIエージェント「Anydev-Auto」が提案されており、コーディング作業者エージェント、検証機構、再帰的自己改善ループから構成されている。LingBot-VAおよびNVIDIA Jetson AGX Thorでの実装により、BF16比で3.37倍から10.1倍のスピードアップを実現し、エッジAIデバイスの推論効率を劇的に向上させた。",
+      "insights": [
+        "AI基盤そのものの最適化にAIエージェントを活用する『AI-for-AI基盤』アプローチが産業化段階へ進展し、ロボティクス・エッジAI領域での推論コスト削減が加速する可能性",
+        "検証可能性(Verified Harness)と自動化のバランスにより人間の監督を維持しながら自己改善を実現する設計が、AI安全性とスケーラビリティを両立させるモデルとして業界標準化の候補",
+        "エッジデバイス(Jetson AGX Thor)での10倍以上の性能向上は、ロボットやIoTデバイスの実装可能性を大幅に拡大させ、現場でのリアルタイムAI処理の経済性を革新する可能性"
+      ]
+    }
+  },
+  {
+    "title": "Decentralized Autoregressive Generation",
+    "link": "https://arxiv.org/abs/2601.03184",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:18:05",
+    "ai_summary": {
+      "title_ja": "分散型自己回帰生成",
+      "summary": "本研究は、スケーリングのボトルネック解決として注目される分散型自己回帰生成の理論的正当性を確立しました。確率生成速度レベルでの理論的等価性を証明し、離散フロー・マッチングを離散時間に拡張することで、グローバル速度が独立した専門家速度に分解されることを示しました。多モーダルベンチマーク上での実験により、分散型訓練が中央集約型アーキテクチャと同等の性能を維持することを実証しました。",
+      "insights": [
+        "分散型学習の理論的基盤の構築により、スケーラビリティと性能のトレードオフ問題が解決可能であることが示唆されました",
+        "マルチモーダルAI(VLM)における分散アーキテクチャの実行可能性が証明され、エッジAI・フェデレーション学習への応用可能性が拡大しました",
+        "確率フロー理論の離散化により、言語モデルと画像生成モデルなど異なるモダリティ間での分散型生成メカニズムの統一的理解が実現されました"
+      ]
+    }
+  },
+  {
+    "title": "Sensorimotor World Models: Perception for Action via Inverse Dynamics",
+    "link": "https://arxiv.org/abs/2606.20104",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:18:09",
+    "ai_summary": null
+  },
+  {
+    "title": "MotionPyramid: Decide Slowly, Track Fast with Coarse-to-Fine Humanoid Motion Tokens",
+    "link": "https://arxiv.org/abs/2606.20705",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:18:09",
+    "ai_summary": null
+  },
+  {
+    "title": "BrainWAM: Action-Space Coordination of Semantic Priors and Predictive Dynamics for Autonomous Driving",
+    "link": "https://arxiv.org/abs/2608.12854",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:18:09",
+    "ai_summary": null
+  },
+  {
+    "title": "EMPIRE: Explicit Manipulation Planning as a Learnable Intermediate Representation for Egocentric Hand-Motion Forecasting",
+    "link": "https://arxiv.org/abs/2608.22449",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:18:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Multi-Agent Egocentric World Model with Fine-Grained Embodied Interaction",
+    "link": "https://arxiv.org/abs/2610.12299",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:18:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Gravis: Embodied-Native Pretraining for Generalizable World Action Models",
+    "link": "https://arxiv.org/abs/2611.40617",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:18:09",
+    "ai_summary": null
+  },
+  {
+    "title": "ERIBench: A Comprehensive Benchmark for Embodied Reference Interaction in Human-Robot Scenarios",
+    "link": "https://arxiv.org/abs/2612.08034",
+    "published": "Wed, 09 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-09 05:18:09",
+    "ai_summary": null
+  },
+  {
     "title": "Amazon、階段も上れる配達ロボットの試験運用開始　配達員の「最後の数歩」を支援",
     "link": "https://www.itmedia.co.jp/news/article/2612/08/2000003844/",
     "published": "Tue, 08 Dec 2026 22:01:08 +0900",
