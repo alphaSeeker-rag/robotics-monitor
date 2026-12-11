@@ -1,5 +1,125 @@
 [
   {
+    "title": "How Hai Robotics doubled its contracted robots in three months",
+    "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+    "published": "Thu, 10 Dec 2026 23:49:12 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-11 05:43:41",
+    "ai_summary": {
+      "title_ja": "海韻ロボティクス、3ヶ月で契約ロボット台数を倍増",
+      "summary": "海韻ロボティクス(Hai Robotics)は、HaiPickClimbという簡易型AS/RSシステムを展開し、3ヶ月で契約ロボット台数を倍増させた。同システムは高さ12メートルまでの棚からビンを取り出す、背の高い移動ロボットが狭いアイルを自動航行する。この急速な成長は、自動倉庫ソリューションの市場需要の高さを示している。",
+      "insights": [
+        "簡易型AS/RS(自動収納搬送システム)が従来型システムの導入障壁を低下させ、中堅企業への普及を加速している",
+        "狭いアイル対応の移動ロボット技術が、既存倉庫の省スペース化改造を可能にし、大型投資の障壁を緩和している",
+        "3ヶ月での倍増契約は、ロボティクス業界における垂直自動化ソリューションへの急速な需要シフトを反映している"
+      ]
+    }
+  },
+  {
+    "title": "Black Forest Labs acquires mimic robotics",
+    "link": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+    "published": "Thu, 10 Dec 2026 21:46:09 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-11 05:43:45",
+    "ai_summary": {
+      "title_ja": "Black Forest Labsがmimic roboticsを買収",
+      "summary": "Black Forest Labsがmimic roboticsを買収し、Black Forest Labs Roboticsという専門のロボティクス部門として統合することが発表された。これにより、同社はロボティクス分野への取り組みを強化し、専用チームで事業展開することになる。",
+      "insights": [
+        "AI企業による専門ロボティクス企業の買収は、物理AIの実装化と商用化の加速を示唆している",
+        "Black Forest Labsが独立したロボティクス部門を設立することで、AI生成モデルとロボット制御の統合を強化する戦略的意図が明確化している",
+        "フィジカルAI領域での企業統合の増加傾向は、シミュレーションから実装への転換期が到来していることを反映している"
+      ]
+    }
+  },
+  {
+    "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+    "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+    "published": "Thu, 10 Dec 2026 16:27:27 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-11 05:43:49",
+    "ai_summary": {
+      "title_ja": "テラダイン・ロボティクス、中国Dobotのコボット特許侵害で提訴",
+      "summary": "テラダイン・ロボティクスが、中国のDobot（深圳Dobot）およびその独国子会社Dobot Europe、ならびに複数の流通業者を相手に協働ロボット（コボット）特許侵害訴訟を提起した。訴訟の対象には、Diatom、LW Learningwellsw、Dobotnu等の流通パートナーも含まれている。本件は、急速に成長するコボット市場における知的財産権をめぐる国際的な紛争を示唆している。",
+      "insights": [
+        "コボット市場の拡大に伴い、先進企業による特許防衛戦が激化し、グローバルなIP紛争が増加している",
+        "中国メーカーの国際展開が加速する中で、欧米企業による防衛的な訴訟戦略が一層重要性を増している",
+        "流通パートナーを含めた多層的な提訴は、サプライチェーン全体における特許リスク管理の複雑化を反映している"
+      ]
+    }
+  },
+  {
+    "title": "한국AI·로봇산업협회, 덴마크 오덴세 로보틱스와 업무협약 갱신",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50053",
+    "published": "2026-12-10 18:19:36",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-11 05:43:59",
+    "ai_summary": {
+      "title_ja": "韓国AI・ロボット産業協会、デンマーク・オーデンセ・ロボティクスと業務協約を更新",
+      "summary": "韓国AI・ロボット産業協会はデンマークのオーデンセ・ロボティクスとの業務協約(MoU)を更新し、両国のロボット産業発展と交流促進を強化した。2018年の初回協約から継続される本更新により、韓国とデンマーク間のロボット産業クラスター連携体制が確立される。デンマーク大使館のイノベーションセンターが主管し、戦略的な産業協力が推進される。",
+      "insights": [
+        "韓国がロボティクス産業のグローバル展開を強化する中で、欧州の先進ロボティクス企業との継続的なパートナーシップを重視している",
+        "2018年から継続される協力関係は、産業クラスター間の長期的なエコシステム構築を示唆し、単発的な交流ではなく制度化された連携が進行中",
+        "デンマーク・オーデンセはロボティクス産業の欧州拠点として認識され、韓国の産業協会が対欧州戦略の重要なハブと位置づけている可能性が高い"
+      ]
+    }
+  },
+  {
+    "title": "X-Humanoid's TG-WGI-RSI Tops Robot Foundation Model Track on NVIDIA RoboLab Leaderboard",
+    "link": "https://pandaily.com/x-humanoid-tg-wgi-rsi-nvidia-robolab-robot-foundation-model-track",
+    "published": "Fri, 11 Dec 2026 02:17:17 GMT",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-11 05:44:04",
+    "ai_summary": {
+      "title_ja": "X-HumanoidのTG-WGI-RSIがNVIDIA RoboLabリーダーボードのロボット基盤モデルトラックで首位",
+      "summary": "X-HumanoidのTG-WGI-RSIはNVIDIAのRoboLabリーダーボードのロボット基盤モデルトラックで61.0%のタスク成功率を達成し、2位のFLUX-mimic-x（54.6%）と3位のLakeside（51.0%）を上回り首位を獲得した。この結果は、X-Humanoidが開発したロボット用AI基盤モデルの優位性を示唆している。",
+      "insights": [
+        "ロボット用AI基盤モデルの性能競争が激化しており、61.0%の成功率達成はヒューマノイドロボットの実用化に向けた重要なマイルストーン",
+        "NVIDIAのRoboLabリーダーボードは業界標準のベンチマークとして機能し、ロボティクス企業の技術水準を可視化する役割を担当",
+        "X-Humanoidの手法（TG-WGI-RSI）が他社比で約6.4ポイント上回る成功率を実現していることから、独自のAIアーキテクチャまたは学習手法に差別化要因がある可能性"
+      ]
+    }
+  },
+  {
+    "title": "Open, Standardized Reporting for the EU AI Office’s Harmful Manipulation Evaluations",
+    "link": "https://huggingface.co/blog/evaleval-eu-ai-office",
+    "published": "Thu, 10 Dec 2026 00:00:00 GMT",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "Hugging Face",
+    "flag": "Lab",
+    "detected_at": "2026-12-11 05:44:14",
+    "ai_summary": {
+      "title_ja": "EU AI局の有害な操作評価に関するオープンで標準化されたレポーティング",
+      "summary": "EUはAIシステムによる有害な操作行為を評価・報告するための標準化されたオープンフレームワークの構築を進めている。これにより、AIシステムの透明性と説明責任が向上し、規制当局と企業間での評価基準の統一が実現する。標準化されたレポーティング体制は、EU AI規制法への準拠性評価と継続的なモニタリングを強化する。",
+      "insights": [
+        "EUのAI規制において、有害な操作（harmful manipulation）の検出・評価・報告の標準化は、AIシステムの信頼性確保と市場への悪用防止における重要な基盤となる",
+        "オープンで標準化されたレポーティング体制の導入により、異なるAI企業・製品間での評価の一貫性が確保され、規制当局による効率的な監視が可能になる",
+        "このフレームワークはAI開発企業に対して、設計段階からの倫理的考慮とセーフティエンジニアリングの重要性を強調し、プロアクティブなリスク管理体制の構築を促進する"
+      ]
+    }
+  },
+  {
     "title": "経産省「高市政権はフィジカルAIを一丁目一番地に」　始まる“総力戦”、GENIAC・ノエトラ……最強の「布陣」は？",
     "link": "https://www.itmedia.co.jp/business/articles/2612/10/news088.html",
     "published": "Thu, 10 Dec 2026 17:15:00 +0900",
