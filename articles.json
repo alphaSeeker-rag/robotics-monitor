@@ -1,5 +1,26 @@
 [
   {
+    "title": "The hidden data problem holding back physical AI",
+    "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+    "published": "Fri, 11 Dec 2026 22:37:08 +0000",
+    "keywords": [
+      "robotics",
+      "Physical AI"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-12 05:43:06",
+    "ai_summary": {
+      "title_ja": "フィジカルAIの成長を阻む隠されたデータ問題",
+      "summary": "ロボティクス産業は膨大なデータに溺れている状態にあります。フィジカルAIを支えるインフラが進化しなければ、産業全体のスケーリングは困難です。データの管理と活用が業界の重要な課題となっています。",
+      "insights": [
+        "ロボティクス企業が大量のデータを収集している一方で、それを効果的に処理・活用するインフラが不足している",
+        "フィジカルAI産業のスケーリングには、単なるデータ量の増加ではなく、データ管理基盤の抜本的な改革が必須である",
+        "業界の発展段階において、データインフラの整備が技術革新と同等かそれ以上に重要な課題として認識される必要がある"
+      ]
+    }
+  },
+  {
     "title": "スマートロボティクス市場は2029年に多機能ロボットが最大シェアへ――ガートナー",
     "link": "https://monoist.itmedia.co.jp/mn/articles/2612/11/news076.html",
     "published": "Fri, 11 Dec 2026 14:30:00 +0900",
