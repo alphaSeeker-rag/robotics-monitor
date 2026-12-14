@@ -1,5 +1,486 @@
 [
   {
+    "title": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17",
+    "link": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
+    "published": "Mon, 14 Dec 2026 07:19:15 GMT",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-14 09:18:40",
+    "ai_summary": {
+      "title_ja": "SERESがフィジカルAIブランド「AIROB」を立ち上げ、12月17日に消費者向け四足歩行ロボットを発表予定",
+      "summary": "SERESは自動車エンジニアリング技術を応用したフィジカルAIブランド「AIROB」を立ち上げた。同社は車両制御・認識技術をロボット開発に転用し、12月17日に消費者向けの四足歩行ロボットの発表を予定している。自動車業界からロボティクス市場への技術応用と事業拡大を示唆している。",
+      "insights": [
+        "自動車メーカーが蓄積した制御・認識技術がロボティクスに転用される傾向が加速している",
+        "消費者向け四足歩行ロボットの実用化が進み、市場参入企業の多様化が進展している",
+        "フィジカルAIは従来の自動運転技術やEV開発での知見を生かした新規事業戦略として機能している"
+      ]
+    }
+  },
+  {
+    "title": "DEPTRUM Launches Nova Egocentric Data Capture System for Embodied AI Training",
+    "link": "https://pandaily.com/deptrum-nova-egocentric-data-capture-system-embodied-ai",
+    "published": "Mon, 14 Dec 2026 07:19:12 GMT",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-14 09:18:43",
+    "ai_summary": {
+      "title_ja": "DEPTRUMがエボディドAI訓練用のNova一人称視点データキャプチャシステムを発表",
+      "summary": "DEPTRUMは、ヘッドリング、2つのリストリング、バックパックで構成されるウェアラブル一人称視点データキャプチャシステム「Nova」を発表した。本システムはRGB、深度、頭部・手部軌跡データを同期して出力し、エボディドAI（身体を持つAI）の訓練用データセット生成を実現する。",
+      "insights": [
+        "一人称視点データの同期キャプチャにより、ロボット学習の自然な人間動作パターン取得が可能になり、より実用的なエンボディドAIの開発を加速させる",
+        "ウェアラブルセンサーの複数配置とマルチモーダルデータ出力により、手作業や認知タスクを含む複雑な身体スキルの学習用データセット構築の新たなスタンダードが確立される",
+        "このようなデータキャプチャシステムの商用化は、ロボティクス企業による模倣学習(Learning from Demonstration)の効率化を進め、産業用ロボット・ヒューマノイド開発の競争力強化につながる可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "HiPA: History-Aware Policy Adaptation for the NeurIPS 2026 RoboSynChallenge",
+    "link": "https://arxiv.org/abs/2612.17883",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:18:51",
+    "ai_summary": {
+      "title_ja": "HiPA: NeurIPS 2026 RoboSynChallenge向けの履歴認識型ポリシー適応",
+      "summary": "RoboSynChallengeの10種類のロボット操作タスク向けに、ACTポリシー、LiLa-WAMポリシー、SmolVLAポリシーを組み合わせたタスク固有のポリシースイートを開発した。拡張合成データセット、段階的ファインチューニング、履歴フレーム機能ゲーティングにより、ミキサータスク98%、テーブル再配置98%、組立タスク87%の成功率を達成した。",
+      "insights": [
+        "マルチモーダルなポリシーアーキテクチャ(ACT、LiLa-WAM、SmolVLA)の組み合わせが、異なる操作タスクの特性に応じた柔軟な適応を可能にしている",
+        "履歴フレーム機能ゲーティングなどの履歴認識機構が複雑な組立タスクの成功率向上に効果的であり、時系列依存性が強いロボットタスクへの重要な対応方法",
+        "タスク・実装依存的なデータ拡張とファインチューニングの効果差異は、実環境展開時のカスタマイズの必要性を示唆し、ワンサイズフィットオールアプローチの限界を明示"
+      ]
+    }
+  },
+  {
+    "title": "ProtWorld: An Action-Conditioned World Model of Protein Molecular Dynamics",
+    "link": "https://arxiv.org/abs/2612.18259",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:18:57",
+    "ai_summary": {
+      "title_ja": "ProtWorld: タンパク質分子動力学の行動条件付き世界モデル",
+      "summary": "ProtWorld は、タンパク質の長時間スケール構造変化（メタ安定状態間の遷移）を効率的に予測する行動条件付き動力学世界モデルです。未ラベルMDシミュレーションのみで学習し、離散コードを用いてタンパク質構造の永続的な立体配置パターンを捉え、未知のタンパク質にも一般化します。目標構造の事前指定なしに、物理的時間ラグで将来構造を予測可能にします。",
+      "insights": [
+        "分子動力学シミュレーションの時間ステップ（フェムト秒）の制約を越え、メタ安定状態間の遷移をマクロ的スケールで予測できるため、タンパク質機能研究の計算効率が大幅に向上",
+        "教師あり学習に依存しない自己教師あり学習アプローチにより、ラベリングコストを削減しながら一般化性能を実現し、創薬・材料科学への応用スケーラビリティが増加",
+        "行動条件付きフロー生成モデルの設計により、外部ガイダンスなしに特定の構造遷移を制御可能なため、タンパク質工学や医薬品開発の精密制御が可能になる"
+      ]
+    }
+  },
+  {
+    "title": "ColorGUI Technical Report: A Robust Real-Device Mobile GUI Agent Built on Model-Harness Co-Evolution",
+    "link": "https://arxiv.org/abs/2612.18323",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Data Flywheel"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:01",
+    "ai_summary": {
+      "title_ja": "ColorGUI技術報告書：モデルとハーネスの共進化に基づく堅牢な実機モバイルGUIエージェント",
+      "summary": "ColorGUIは、モデルとハーネス（制御フレームワーク）の共進化により構築された本番環境対応のモバイルGUIエージェントシステムです。知識条件付き計画、段階的アクション生成、非同期メモリ圧縮を調整するハーネスと、モデルパラメータ更新なしに標準操作手順（SOP）を通じて実行を改善する失敗駆動型知識進化により、信頼性の高いGUI自動化を実現します。100以上のアプリケーションから実機軌跡を収集するハーネス対応データフライホイールにより、訓練と本番展開の一貫性を確保しています。",
+      "insights": [
+        "モデルと実行ハーネスの分離により、パラメータ更新なしに適応性を実現する設計は、継続的な環境変化への対応が必要なロボティクス・AI系統における重要なアーキテクチャパラダイム",
+        "失敗駆動型知識進化とSOP検証による段階的改善は、実世界展開における信頼性向上の実践的手法で、安全性が重視される産業応用での採用可能性が高い",
+        "複数アプリケーション（100+）を対象とした実機データフライホイールは、多様な環境への汎化能力とスケーラビリティを備えたマルチドメイン自動化エージェントの開発トレンドを示唆"
+      ]
+    }
+  },
+  {
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+    "link": "https://arxiv.org/abs/2612.18668",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:08",
+    "ai_summary": {
+      "title_ja": "Thinker-RSI：ヒューマノイドロボット向け自己改善型エージェント制御システム",
+      "summary": "Thinker-RSIは、高度な推論能力、スキル統合、リアルタイム制御を統合したヒューマノイドロボット向けの自己改善型エージェント制御システムである。ビジョン言語アクションモデル、世界モデル、幾何学条件付き動作生成、逆運動学を組み合わせた3層アーキテクチャにより、予測的行動レビューと幾何学的動作計画を実現する。デュアルループ再帰自己改善メカニズムを核として、タスク戦略の継続的な改善を実現する。",
+      "insights": [
+        "マルチモーダル推論（VLA）と動作制御の統合により、テーブルトップ操作から全身移動操作まで、単一フレームワークで多様なロボットタスクに対応可能な汎用性が実現された",
+        "デュアルループ自己改善メカニズムにより、ロボットが経験を通じて継続的に学習・適応することで、AIエージェントの実装における実行時の自律性向上が可能になる",
+        "幾何学グラウンディングと予測的アクションレビュープロセスにより、実ロボット環境における計画-実行-フィードバックサイクルの信頼性が向上し、現実世界への展開可能性が増加する"
+      ]
+    }
+  },
+  {
+    "title": "Topology Governs Steerability: Geometry and Causal Control of Physical Variables in V-JEPA 2",
+    "link": "https://arxiv.org/abs/2612.18975",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:12",
+    "ai_summary": {
+      "title_ja": "トポロジーが操舵可能性を決定する：V-JEPA 2における物理変数の幾何学と因果的制御",
+      "summary": "ビデオ世界モデルV-JEPA 2の表現幾何学を調査した研究で、方向・速度・加速度といった物理変数の制御可能性がトポロジー構造によって決定されることを発見した。線形復号化可能性だけでは因果的制御を保証しないが、表現空間の幾何学的構造（速度・加速度は開曲線、方向は閉環）により、どの変数が効果的に制御できるかが決定される。直線編集は表現曲線から外れるため制御が失敗するなど、AIビジョンモデルの実際の操舵能力に関する重要な制限が明らかになった。",
+      "insights": [
+        "線形復号化可能性の高さと実際の因果的制御可能性は異なる概念であり、表現空間のトポロジー構造が制御成功を左右する重要な要因である",
+        "物理変数ごとに異なるトポロジー構造（開曲線vs閉環）を持つため、単一の制御手法ではなく変数固有のアプローチが必要",
+        "V-JEPA 2等の生成型AIモデルをロボット制御や自動運転に応用する際、表現空間の幾何学的制約を考慮した設計が必須である"
+      ]
+    }
+  },
+  {
+    "title": "Fast-MOSAIC: Parallel Skill-Centric Manipulation Planning via Non-Sequential Search",
+    "link": "https://arxiv.org/abs/2612.17692",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:17",
+    "ai_summary": {
+      "title_ja": "Fast-MOSAIC: 非順序探索による並列スキル中心操作計画",
+      "summary": "ロボットが長期的な操作タスクを解決するため、複数のスキルを組み合わせる際の計画コストを削減する手法を提案しています。Fast-MOSAICは、物理シミュレータなどの高精度ワールドモデルによる評価を複数ワーカーに非同期分散させることで、計算効率を大幅に改善します。非順序計画の特性を活用し、スキルチェーンの異なる部分を並列評価可能にすることで、オンライン配置での実用的な計画時間を実現しています。",
+      "insights": [
+        "非順序計画により、従来の逐次的スキル評価の制約を解放し、並列処理による指数関数的な高速化が可能になる",
+        "物理シミュレーション評価のボトルネック(L個スキルでL回評価必須)を並列化で克服することで、ロボット操作計画のリアルタイム化が実現可能",
+        "スキル合成型ロボット計画の実装化障壁を低減することで、工業用マニピュレータやヒューマノイドロボットの複雑タスク自動化が加速する可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "BodyFutures: Predictive Interoception for Preserving Future Action Capacity Under Self-Induced Degradation",
+    "link": "https://arxiv.org/abs/2612.17733",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:22",
+    "ai_summary": {
+      "title_ja": "BodyFutures: 自己劣化下での将来行動能力を保持するための予測的内受容",
+      "summary": "ロボットは動作中にモーター加熱、エネルギー消費、損傷蓄積により物理的な行動能力が低下する。本研究は、ロボットが自身の身体能力の変化を予測する「予測的内受容」を提案し、将来行動能力(FAC)の正規化指標とベンチマークデータセット(BodyFutures-Bench)を導入した。内受容ワールドモデル(IWM)により、ロボットは現在のコマンドが次にできることにどう影響するかを予測できるようになる。",
+      "insights": [
+        "ロボットの動的能力低下を予測的に管理することで、劣化環境下でのタスク計画と安全性が向上する可能性がある",
+        "内受容（身体内部状態の監視）をAIモデルに組み込むことで、長時間運用中の信頼性と自律性が向上する",
+        "使用依存的な身体動力学をシミュレーション環境で学習させることで、実ロボットの予防保全と効率的なエネルギー管理が実現可能になる"
+      ]
+    }
+  },
+  {
+    "title": "ReCaP: Resumable Code as Policy with On-Demand LLM Recovery",
+    "link": "https://arxiv.org/abs/2612.17848",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:26",
+    "ai_summary": {
+      "title_ja": "ReCaP: 復帰可能なコード・アズ・ポリシーとオンデマンドLLM回復",
+      "summary": "本研究は、ロボット操作制御における大規模言語モデル(LLM)の推論コストと堅牢性のトレードオフを解決するハイブリッド制御アーキテクチャReCaPを提案しています。コンパイル済みのCode-as-Policy(CaP)を零トークンコード化モニタ(CaM)で実行し、予期しない障害が発生した時のみLLMベースの回復エージェントをオンデマンドで呼び出すことで、推論コストをタスク繰り返しに比例した線形スケールから環境の障害ダイナミクスに比例したスケールへ転換しています。",
+      "insights": [
+        "LLMベース制御とコンパイル制御のハイブリッド化により、ロボット制御システムのスケーラビリティが大幅に向上し、実装コスト削減と障害耐性を両立可能",
+        "ゼロトークン監視機構により、予測不可能な環境変動に対応しながら通常時の推論オーバーヘッドを完全排除し、ロボティクスAIの実用化加速を実現",
+        "推論コスト構造の根本的変革により、ロボット群展開や長時間タスク実行が経済的に可能となり、産業用ロボットAIの商用化障壁を低減"
+      ]
+    }
+  },
+  {
+    "title": "DashWorld: Benchmarking Visual World Modeling on Dashboards",
+    "link": "https://arxiv.org/abs/2612.17885",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "Practice to Recover, Learn to Practice: Recursive Self-Improvement of Assembly Recovery through Real-to-Sim Practice",
+    "link": "https://arxiv.org/abs/2612.18043",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "Beyond Task Success in Language-Conditioned Robotics",
+    "link": "https://arxiv.org/abs/2612.18169",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "WorldTriage: Typed Evidence Repair for Multimodal World Models",
+    "link": "https://arxiv.org/abs/2612.18338",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+    "link": "https://arxiv.org/abs/2612.18550",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning",
+      "Physical AI",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "DECODE: Decoupling Unpredictable Content from Drift in Self-Distillation for Long Autoregressive Video Generation",
+    "link": "https://arxiv.org/abs/2612.18615",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "PLAMI: Efficient Robot Agents for Long-Horizon Manipulation",
+    "link": "https://arxiv.org/abs/2612.19034",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "Diagnose, Recover, Certify: Task Readiness under Hidden Dynamics Changes",
+    "link": "https://arxiv.org/abs/2609.20304",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "PAIRS: Causal Adaptation of World Model Agents through Test-time Paired Action Attribution",
+    "link": "https://arxiv.org/abs/2612.06903",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "Neural Network Acceleration on MPSoC board: Integrating SLAC's SNL and Auto-SNL",
+    "link": "https://arxiv.org/abs/2508.21739",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "Implicit Neural Representations of Individual Behavior",
+    "link": "https://arxiv.org/abs/2606.12200",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "Leveraging Energy Features for Surface Classification with Deep Learning: A Comparative Analysis Across Three Independent Datasets",
+    "link": "https://arxiv.org/abs/2606.18698",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "ProtoAct: Turning Wet-Lab Protocols into Embodied Robotic Actions",
+    "link": "https://arxiv.org/abs/2608.01690",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "An Irreducible Quantum Advantage in Aligning World Models with Reality",
+    "link": "https://arxiv.org/abs/2608.19779",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "Towards 360$^\\circ$ Embodied UAV Tracking Without Turning",
+    "link": "https://arxiv.org/abs/2611.33934",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "A Survey of Expectation-Maximization Methods for Policy Optimization in Deep Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2612.11873",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "RobotDLSS: Sim-to-Real Rendering from Reference Images",
+    "link": "https://arxiv.org/abs/2612.14021",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "robotics",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "SpatialRT: Over 200x Acceleration for Photorealistic Embodied Simulation",
+    "link": "https://arxiv.org/abs/2612.14607",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "FORM-HOI: A Large-Scale 4D Dataset and Markerless Pipeline for Human-Object Interactions",
+    "link": "https://arxiv.org/abs/2612.15683",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "CodeScaff: From Agent-Written Programs to Zero-Shot Mobile Bimanual Visuomotor Policies",
+    "link": "https://arxiv.org/abs/2612.16912",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "PersistentMem: Continual 3D Memory for Long-Horizon Video World Models",
+    "link": "https://arxiv.org/abs/2612.16990",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
+    "title": "Real-Time VLAs with World Model Foresight",
+    "link": "https://arxiv.org/abs/2612.17132",
+    "published": "Mon, 14 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-14 09:19:32",
+    "ai_summary": null
+  },
+  {
     "title": "美 테라다인 로보틱스, 中 두봇 상대 협동로봇 특허소송 제기",
     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50085",
     "published": "2026-12-14 00:32:11",
