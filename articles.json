@@ -1,5 +1,245 @@
 [
   {
+    "title": "Video Friday: Kangaroo Hit the Beach for Some Fun in the Sun",
+    "link": "https://spectrum.ieee.org/video-friday-pal-robotics-kangaroo",
+    "published": "Fri, 11 Dec 2026 17:30:02 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "IEEE Spectrum",
+    "flag": "US",
+    "detected_at": "2026-12-15 09:57:51",
+    "ai_summary": {
+      "title_ja": "ビデオ・フライデー:カンガルーがビーチで太陽の下で楽しむ",
+      "summary": "IEEE Spectrumのロボティクス・ビデオ週刊シリーズで、PAL Roboticsの二足歩行ロボット「Kangaroo」がバルセロナで実環境テストを実施した。制御された環境ではなく、舗装道路、草地、土、砂などの実地条件で歩行、ジャンピング、ジョギングなどの動作を検証。オープンソース「pal_mjlab」パイプラインを活用し、研究チームがシミュレーションから実運用アプリケーションへの展開を可能にしている。",
+      "insights": [
+        "ハードウェアの堅牢性が重視される傾向:ロボティクス研究は実験室環境から屋外環境での検証へシフトしており、様々な地表面での耐久性が開発の重要指標になっている",
+        "オープンソース化による研究の民主化:pal_mjlabのようなオープンソースツール提供により、複数の研究チームが独立して行動モデルを開発・検証できる環境整備が進んでいる",
+        "シミュレーション・ツー・リアルへの重点:業界トレンドとして、シミュレーション環境での学習から実ロボットへの直接展開(sim-to-real transfer)の実現が重要な課題として認識されている"
+      ]
+    }
+  },
+  {
+    "title": "ヒューマノイドや移動型ロボットに求められる真空ハンドリングを考える",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/15/news019.html",
+    "published": "Tue, 15 Dec 2026 08:00:00 +0900",
+    "keywords": [
+      "ヒューマノイド"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-15 09:57:59",
+    "ai_summary": null
+  },
+  {
+    "title": "富士ソフト室岡社長に聞く、非上場後の構造改革とフィジカルAI市場の勝算",
+    "link": "https://japan.zdnet.com/article/35256228/",
+    "published": "",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ZDNet",
+    "flag": "JP",
+    "detected_at": "2026-12-15 09:58:01",
+    "ai_summary": null
+  },
+  {
+    "title": "PAL로보틱스, 휴머노이드 로봇 '캥거루' 야외 실증…모래사장·잔디밭서 보행",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50118",
+    "published": "2026-12-15 13:56:31",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-15 09:58:01",
+    "ai_summary": {
+      "title_ja": "PALロボティクス、ヒューマノイドロボット『カンガルー』が野外実証…砂地・芝生で歩行",
+      "summary": "スペインのロボット企業PALロボティクスが、ヒューマノイドロボット『カンガルー(KANGAROO)』の野外歩行映像を公開した。バルセロナの舗装道路、芝生、土道、砂場など様々な地面で、特別な設営なしに実際の環境で歩行・走行・ジャンプの性能を実証した。",
+      "insights": [
+        "実験室環境から実世界環境への移行：不整地走破能力の実証により、商用化に向けた実用性の検証が進んでいる",
+        "動的バランス制御技術の進化：砂地や不安定な地面での歩行・ジャンプは高度な動力学制御を必要とし、アクチュエーション技術の成熟度が高まっていることを示唆",
+        "産業用ヒューマノイドロボットの競争激化：テスラ・ボストン・ダイナミクスなど大手との差別化を図り、特定分野（農業・建設・危険区域作業）での活用可能性をアピール"
+      ]
+    }
+  },
+  {
+    "title": "상업용 휴머노이드 로봇 시장, 2030년 70억달러 돌파 전망…연평균 51% 성장",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50113",
+    "published": "2026-12-15 13:01:54",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-15 09:58:06",
+    "ai_summary": {
+      "title_ja": "商用ヒューマノイドロボット市場、2030年70億ドル超へ到達見通し…年平均51%成長",
+      "summary": "グローバルな商用ヒューマノイドロボット市場は2030年に約70億ドル（約9兆3,760億円）規模に成長すると予測されている。ResearchAndMarketsの調査によると、2025年の市場規模は約9億ドル（約1兆1,900億円）から、今後5年間で年平均51%の高い成長率を記録する見込みである。この急速な市場拡大は、エンタープライズ向けロボット導入の加速を示唆している。",
+      "insights": [
+        "年平均成長率51%という驚異的な成長率は、ヒューマノイドロボット技術が実用化段階に入り、産業界での採用が本格化することを意味する",
+        "2025年の9億ドルから2030年の70億ドルへの約7.8倍の市場拡大は、製造業・サービス業・ロジスティクス等、複数産業でのエンタープライズ導入が急速に進むことを示唆している",
+        "日本円換算で約9兆円規模の市場形成は、AI・センサー・駆動システムなど関連産業エコシステムの急速な成熟と商用化パイプラインの充実を反映している"
+      ]
+    }
+  },
+  {
+    "title": "\"中 딥로보틱스, 산업용 4족보행 로봇 세계 2위…체화지능 기술 개발 본격화\"",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50112",
+    "published": "2026-12-15 12:02:37",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-15 09:58:11",
+    "ai_summary": {
+      "title_ja": "中国ディープロボティクス、産業用四足歩行ロボットで世界2位…具体化知能技術の開発が本格化",
+      "summary": "中国のロボット企業ディープロボティクス（DEEP Robotics）が産業用四足歩行ロボット市場で世界2位に上昇し、急速に成長している。消防、電力インフラ点検、石油化学プラント、工場、建設現場など産業用途に特化した戦略が成功を収めており、中国の杭州はフィジカルAI・ハードテック産業の中核地域へと変貌している。",
+      "insights": [
+        "中国企業が産業用ロボット市場で急速にシェア拡大。展示用・エンターテインメント用ではなく実装型産業利用に注力する戦略が市場獲得の鍵",
+        "フィジカルAI・ハードテック分野において中国・杭州がイノベーション拠点化。米国の規制強化に対抗する中国の自立戦略が進行",
+        "具体化知能（エンボディドAI）技術開発が本格化し、実環境での自律作業能力を持つロボットの実用化が加速する段階に突入"
+      ]
+    }
+  },
+  {
+    "title": "한진, GS건설과 손잡고 무인 로봇 배송 시대 연다",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50100",
+    "published": "2026-12-14 17:44:52",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-15 09:58:16",
+    "ai_summary": {
+      "title_ja": "ハンジン、GS建設と協力し無人ロボット配送時代を開く",
+      "summary": "韓国の物流企業ハンジンがGS建設と協力し、AI とロボティクスを融合させた「フィジカルAI」を現場物流に導入する。共同住宅団地向けの次世代スマート物流生態系構築に向け、ロボット配送のデモンストレーションを成功させた。両社は2年以上にわたり、集合住宅内の未来志向的物流システムについて共同研究を進めてきた。",
+      "insights": [
+        "フィジカルAI（Physical AI）の実装段階への移行：従来のAIと実際のロボティクスハードウェアの統合により、物流現場での実践的な自動化が実現段階に入った",
+        "不動産開発と物流企業の連携モデル：建設会社と物流企業の垂直的パートナーシップにより、スマートビルディング市場での競争優位性が確立される可能性",
+        "ラストマイル配送の自動化加速：共同住宅という限定空間でのロボット配送実証により、都市型物流の効率化と入居者サービス向上が同時に実現できるモデルが構築されつつある"
+      ]
+    }
+  },
+  {
+    "title": "Noetix Robotics Launches Full-Body Version of X-Head 1 Bionic Robot",
+    "link": "https://pandaily.com/noetix-robotics-x-head-1-full-body-bionic-robot",
+    "published": "Tue, 15 Dec 2026 07:18:10 GMT",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-15 09:58:21",
+    "ai_summary": {
+      "title_ja": "Noetix Robotics、全身型バイオニックロボット「X-Head 1」を発表",
+      "summary": "Noetix Roboticsが、全身型のバイオニックロボット「X-Head 1」の新バージョンを発表した。頭部と首に30個のアクティブ自由度を備え、音声、表情、視線を統合的に制御できる高度なロボットである。",
+      "insights": [
+        "ヒューマノイドロボットの表現能力が大幅に向上し、人間らしい相互作用（会話・表情・視線の同期）が可能な次世代フィジカルAIの実現へ",
+        "30自由度という高度な制御は産業用途（カスタマーサービス、エンターテインメント、医療支援）での実装の可能性を示唆",
+        "全身型への拡張は、単なるヘッドロボットから統合型ヒューマノイドへの開発トレンドを反映し、市場競争の激化を示唆"
+      ]
+    }
+  },
+  {
+    "title": "Simplexity Robotics Launches iX Wheeled-Arm Embodied Platform With Modular Force-Controlled Arms",
+    "link": "https://pandaily.com/simplexity-robotics-ix-wheeled-arm-embodied-platform",
+    "published": "Tue, 15 Dec 2026 07:18:06 GMT",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-15 09:58:25",
+    "ai_summary": {
+      "title_ja": "Simplexity Robotics、モジュール式力制御アームを搭載した車輪付きアーム型ロボットプラットフォーム「iX」を発表",
+      "summary": "Simplexity Roboticsが24自由度を持つ車輪付きアーム型ロボットプラットフォーム「iX」を発表し、スーパーマーケットの仕分けラインに既に導入されている。モジュール式の力制御アームにより、複雑な操作タスクへの対応性が向上している。物流・小売業における自動化ソリューションの実用化が進展している。",
+      "insights": [
+        "力制御技術により、フラジャイルな物体の扱いが可能になり、一般的な産業ロボットより複雑な仕分けタスクに対応できる",
+        "モジュール設計により、異なる用途別にアームをカスタマイズ可能で、導入時間とコストの削減が期待できる",
+        "スーパーマーケット向け仕分けラインへの実装は、小売・流通業向けロボティクスの実用化フェーズへの移行を示唆している"
+      ]
+    }
+  },
+  {
+    "title": "InSpatio Open-Sources INSPATIO-R2S2R V1.0 Real-to-Sim-to-Real System for Robot Training",
+    "link": "https://pandaily.com/inspatio-r2s2r-open-source-real-to-sim-to-real-robot-training",
+    "published": "Tue, 15 Dec 2026 02:30:40 GMT",
+    "keywords": [
+      "Sim-to-Real"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-15 09:58:30",
+    "ai_summary": {
+      "title_ja": "InSpatio、ロボット訓練用のReal-to-Sim-to-Real システム「INSPATIO-R2S2R V1.0」をオープンソース化",
+      "summary": "InSpatio は、シミュレーションデータのみでロボットの動作ポリシーを訓練する Real-to-Sim-to-Real システム「INSPATIO-R2S2R V1.0」をオープンソース化した。このシステムはピック・アンド・プレースタスクで実ロボットの成功率92%を達成している。sim-to-real ギャップを最小化し、シミュレーション環境での訓練を実ロボットに直結させることで、ロボット開発の効率化を実現している。",
+      "insights": [
+        "Sim-to-Real ギャップ解決：シミュレーション環境での訓練が92%の成功率で実ロボットに転移可能であり、ドメイン適応技術の実用化レベルが大幅に進化している",
+        "開発効率化と低コスト化：シミュレーション中心の訓練により、実ロボット試行の削減が可能となり、ロボット開発・訓練にかかる時間とコストが大幅削減される",
+        "オープンソース化による業界推進：アカデミアおよび商用企業への技術普及加速により、ロボティクス産業全体の成熟度向上と実用化ユースケースの拡大が期待される"
+      ]
+    }
+  },
+  {
+    "title": "Seres launches AIROB robotics brand, with consumer robot dog due December 17",
+    "link": "https://technode.com/2026/12/15/seres-launches-airob-robotics-brand-with-consumer-robot-dog-due-december-17/",
+    "published": "Tue, 15 Dec 2026 09:09:28 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-15 09:58:37",
+    "ai_summary": {
+      "title_ja": "セレス、ロボティクスブランド「AIROB」を立ち上げ、消費者向けロボット犬を12月17日に発売予定",
+      "summary": "中国の自動車メーカーであるセレスが、産業用・サービス・消費者向けアプリケーションをカバーする新しいロボティクスブランド「AIROB」を発表しました。同社の初の消費者向けロボットとして、四足ロボットが2024年12月17日の発売を予定しており、あわせて開発者向けSDKを備えた産業用モバイルプラットフォームの提供も計画しています。セレスはすでにヒューマノイドロボットを自社施設に導入しています。",
+      "insights": [
+        "自動車メーカーが多角化戦略としてロボティクス領域への本格参入を加速しており、消費者向けから産業用まで幅広いポートフォリオの構築を目指している",
+        "オープンプラットフォーム戦略（SDK提供）により、エコシステム構築と開発者コミュニティの形成を通じた市場展開を展望している",
+        "アジアの主要自動車メーカーが既存の製造・供給チェーン能力を活かし、ロボティクス産業での競争力獲得を進めている"
+      ]
+    }
+  },
+  {
+    "title": "BAIR at CDC 2026",
+    "link": "https://bair.berkeley.edu/blog/2026/12/14/bair-at-cdc-2026/",
+    "published": "Mon, 14 Dec 2026 01:00:00 -0800",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-15 09:58:46",
+    "ai_summary": {
+      "title_ja": "2026年IEEE制御・決定会議(CDC)におけるバークレー研究所の研究発表",
+      "summary": "バークレー研究所(BAIR)は2026年12月15〜18日にハワイのホノルルで開催される第65回IEEE制御・決定会議(CDC)に30の論文を発表する。安全な学習、予測制御、ロボティクス、マルチエージェントシステムなど多様な分野における研究成果が展示される。バークレー関連の研究者は28のセッションにおいて、座長役を含めた重要な役割を担当する。",
+      "insights": [
+        "安全な学習と予測制御技術がロボティクス分野における重要な研究領域として確立されている",
+        "マルチエージェントシステムの研究が活発化しており、協調型ロボティクスやスワームロボティクスへの応用が期待される",
+        "バークレー研究所がCDCにおいて学術的リーダーシップを発揮している(セッション座長数の多さから、政策策定や研究方向性への影響力が大きい)"
+      ]
+    }
+  },
+  {
+    "title": "Finite Difference Flow Optimization: RL Post-Training for Flow-Based Image Generators",
+    "link": "https://bair.berkeley.edu/blog/2026/12/13/fdfo/",
+    "published": "Sun, 13 Dec 2026 01:00:00 -0800",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "Berkeley AI (BAIR)",
+    "flag": "Lab",
+    "detected_at": "2026-12-15 09:58:50",
+    "ai_summary": null
+  },
+  {
     "title": "SERES Launches AIROB Physical AI Brand and Plans Consumer Quadruped Robot for December 17",
     "link": "https://pandaily.com/seres-airob-physical-ai-brand-consumer-quadruped-robot",
     "published": "Mon, 14 Dec 2026 07:19:15 GMT",
