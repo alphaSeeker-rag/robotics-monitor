@@ -1,5 +1,198 @@
 [
   {
+    "title": "STATION Ai、製造業向けフィジカルAIの検証拠点を名古屋市に開設",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news077.html",
+    "published": "Wed, 16 Dec 2026 16:00:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-16 09:25:00",
+    "ai_summary": null
+  },
+  {
+    "title": "美 애질리티 로보틱스, 'CES 2027'서 차세대 휴머노이드  로봇 '디짓 5' 공개",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50133",
+    "published": "2026-12-16 11:01:58",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-16 09:25:04",
+    "ai_summary": {
+      "title_ja": "米アジリティ・ロボティクス、CES 2027で次世代ヒューマノイドロボット「Digit 5」を初公開",
+      "summary": "米国のヒューマノイドロボット企業アジリティ・ロボティクスは、2027年1月にラスベガスで開催されるCES 2027で次世代ロボット「Digit 5」を初公開する。Digit 5の複数年受注額は既に3億ドル（約440億円）を超えており、GXO、シェフラー、トヨタ自動車カナダ生産法人、AGCOなど複数の大手企業と契約している。ただし受注額は特定のマイルストーン達成を条件とした契約ベースであり、確定売上ではない。",
+      "insights": [
+        "ヒューマノイドロボット市場の急速な商用化進展：受注金額が3億ドルに達し、実用段階への移行が加速している",
+        "大手企業によるロボット導入：物流（GXO）、自動車部品（シェフラー）、自動車製造（トヨタ）など多業種の採用により、産業用ロボットの汎用化が進行中",
+        "条件付き契約モデルの採用：マイルストーン達成型の契約構造により、ロボット企業と顧客企業の双方がリスク軽減を図っている"
+      ]
+    }
+  },
+  {
+    "title": "알에스오토메이션, 에이전틱 로보틱스 기반  휴머노이드 100대 직무 작업 스킬 구현 추진",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50132",
+    "published": "2026-12-16 10:37:57",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-16 09:25:09",
+    "ai_summary": {
+      "title_ja": "RSオートメーション、エージェンティック・ロボティクス基盤の人型ロボット100タスク職務スキル実装を推進",
+      "summary": "ロボット制御技術企業のRSオートメーションが、UC バークレー大学のケン・ゴールドバーグ教授研究チームとの国際共同研究を基に、エージェンティック・ロボティクス技術を応用した人型ロボットの100個職務スキル開発を世界初として目指している。グローバルな人型ロボット産業は、実際の産業現場での複合作業実行能力の確保へと急速にシフトしており、同社はこの領域で韓国初の「エージェンティック・ロボティクス・イニシアティブ」を推進する計画である。",
+      "insights": [
+        "エージェンティック・ロボティクスは単一タスク対応から複数職務実行への転換を可能にし、産業用人型ロボットの実用化を加速させる次世代技術として位置付けられている",
+        "グローバル人型ロボット産業は理論研究から実装段階へ移行しており、実産業での複合作業能力が市場競争力の決定的要因となりつつある",
+        "モーション制御とエネルギー管理の専門企業が学術機関との連携を通じてAI駆動型のロボティクス・プラットフォーム開発を推進することで、技術と実用性のギャップ解消を図る戦略が展開されている"
+      ]
+    }
+  },
+  {
+    "title": "에이딘로보틱스,  한국항공우주산업과 항공기 날개 표면가공 로봇 자동화로 중기부 장관상(최우수상) 수상",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50128",
+    "published": "2026-12-16 10:33:24",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-16 09:25:14",
+    "ai_summary": {
+      "title_ja": "エイディンロボティクス、韓国航空宇宙産業と協力した航空機翼表面加工ロボット自動化で中小ベンチャー企業部長官賞受賞",
+      "summary": "ロボット感覚知能専門企業のエイディンロボティクスは、韓国航空宇宙産業(KAI)と共同で実施した「AI基盤ロボットを活用した航空機部品ポーリング工程自動化」プロジェクトで、2026年民官協力オープンイノベーション統合競技大会において最優秀賞である中小ベンチャー企業部長官賞を受賞した。本プロジェクトの対象は航空機の翼の前縁部である「リーディングエッジ」のポーリング工程の自動化である。",
+      "insights": [
+        "Force-Aware Robotics（力覚フィードバック搭載ロボット）技術が、航空機製造の高精度表面加工という高度な産業用途で実用化されており、AI×ロボットの融合が次世代製造業の競争力となっている",
+        "韓国の航空防衛産業における自動化ニーズが高く、民官協力を通じたロボット技術導入が推進されている背景が示唆される",
+        "翼のリーディングエッジなど空気力学的に重要な部位の加工精度向上に、センサベースのロボット制御が不可欠であり、このような高度な自動化は国防産業および競争力強化の重要領域である"
+      ]
+    }
+  },
+  {
+    "title": "ST마이크로, PIC어드밴스드 인수...\"실리콘 포토닉스 부문 강화\"",
+    "link": "https://zdnet.co.kr/view/?no=20261216171350",
+    "published": "Wed, 16 Dec 2026 17:13:50 +0900",
+    "keywords": [
+      "Co-Packaged Optics"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-16 09:25:20",
+    "ai_summary": {
+      "title_ja": "STマイクロエレクトロニクス、PICアドバンスドを買収...シリコンフォトニクス部門を強化",
+      "summary": "STマイクロエレクトロニクスがポルトガルの光コネクティビティ企業PICアドバンスドを買収し、2026年末までに統合予定である。本買収により、フォトニック集積回路(PIC)の設計・開発能力を獲得し、AI インフラおよびデータセンター向けの光エンジンソリューション提供体制を強化する。STマイクロは既有のシリコンフォトニクス、BiCMOS、先端パッケージングテクノロジーとPICアドバンスドの設計支援能力を組み合わせ、次世代ネットワーク基盤技術としてのポジションを確立する。",
+      "insights": [
+        "AI インフラの急速な進化に伴い、光コネクティビティの需要が急増しており、シリコンフォトニクスと先端パッケージング技術が次世代ネットワークアーキテクチャの基盤技術として注目されている",
+        "統合型フォトニック・エレクトロニック回路設計から大量生産まで、顧客のエンドツーエンドソリューション提供が競争優位性となり、ファウンドリモデルからASIC ソリューションまでの多層型ツールボックスアプローチが市場ニーズに対応している",
+        "データセンターの光ネットワーク内蔵化(NPO/CPO)やスケールアウト/アップ/イン アーキテクチャへの対応が急務であり、垂直統合型テック企業による買収を通じた能力補強が業界トレンドとなっている"
+      ]
+    }
+  },
+  {
+    "title": "ByteDance Unveils Doubao World Model Seed-World 1.0 Preview for Building Interactive Scenes",
+    "link": "https://pandaily.com/bytedance-doubao-world-model-seed-world-1-0-preview-interactive-scenes",
+    "published": "Wed, 16 Dec 2026 07:01:03 GMT",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-16 09:25:27",
+    "ai_summary": {
+      "title_ja": "バイトダンス、インタラクティブシーン構築向け「Doubao World Model Seed-World 1.0」プレビュー版を発表",
+      "summary": "バイトダンスが「Doubao World Model Seed-World 1.0」プレビュー版を発表し、単一の画像からインタラクティブなシーンを生成する機能を提供している。現在は招待制限定テストの段階にある。この技術は、物理シミュレーションと3D環境構築の自動化を実現する可能性を示唆している。",
+      "insights": [
+        "世界モデル技術の実装進展：単一画像からの3D/インタラクティブシーン生成は、ロボティクスやメタバース応用への基盤技術となる可能性が高い",
+        "中国系テック企業の生成AI競争激化：バイトダンスがOpenAIやGoogleと同等レベルの世界モデル開発に進出し、地政学的な技術覇権競争が加速している",
+        "招待制テスト戦略：段階的な展開により、ユースケース検証とリスク管理を並行し、企業向けソリューション化への準備が進行中と考えられる"
+      ]
+    }
+  },
+  {
+    "title": "Anyverse Dynamics partners with iBen Robotics to deploy embodied AI in factories and warehouses",
+    "link": "https://technode.com/2026/12/16/anyverse-dynamics-partners-with-iben-robotics-to-deploy-embodied-ai-in-factories-and-warehouses/",
+    "published": "Wed, 16 Dec 2026 08:44:55 +0000",
+    "keywords": [
+      "robotics",
+      "embodied AI"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-16 09:25:34",
+    "ai_summary": {
+      "title_ja": "Anyverse Dynamics、iBen Roboticsと提携し、工場・倉庫への具体化AI導入を加速",
+      "summary": "具体化AI開発企業のAnyverse Dynamicsと産業用ロボット企業のiBen Roboticsが、製品開発、産業配備、海外市場展開を対象とした長期提携を発表した。両社は材料搬送、ワークステーション補充、倉庫輸送、品質検査といったタスクに初期段階で注力し、Anyverseのロボティクス開発能力とiBenのシステム統合・現場配備能力を組み合わせる。",
+      "insights": [
+        "具体化AI企業と産業用ロボット統合企業の戦略的提携により、R&D段階から実装段階への移行が加速する可能性が高い",
+        "材料搬送から品質検査まで多様なタスク対応により、スマートファクトリーの総合ソリューション化が進展する見通し",
+        "海外市場への展開を視野に入れた提携構造は、具体化AIの産業用途グローバル化の重要な転機となる可能性"
+      ]
+    }
+  },
+  {
+    "title": "Alibaba upgrades HappyOyster world model with real-time text control",
+    "link": "https://technode.com/2026/12/16/alibaba-upgrades-happyoyster-world-model-with-real-time-text-control/",
+    "published": "Wed, 16 Dec 2026 08:43:15 +0000",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-16 09:25:38",
+    "ai_summary": {
+      "title_ja": "アリババがHappyOysterワールドモデルをリアルタイムテキスト制御で強化",
+      "summary": "アリババがワールドモデル「HappyOyster 1.5」をリリースし、ユーザーがテキスト指示で生成過程を中断せずにインタラクティブ環境を変更できるようにした。キャラクターの指示、行動の変更、シーン変形が1秒以内の応答時間で可能となり、リアルタイムの環境操作が実現した。",
+      "insights": [
+        "生成型AIにおける操作性の進化：テキストコマンドによるリアルタイム制御が1秒以内の応答で実現し、ユーザーエクスペリエンスが大幅に向上",
+        "ワールドモデル技術の実用化：単なる動画生成から双方向インタラクティブ環境へシフトし、ゲーム・シミュレーション・クリエイティブツール分野への応用可能性を拡大",
+        "中国AI企業の競争力強化：アリババによる継続的なアップデートは、生成型AIの実用性向上を通じてOpenAI等の欧米企業との競争を加速させる"
+      ]
+    }
+  },
+  {
+    "title": "ByteDance unveils Seed-World model for interactive virtual environments",
+    "link": "https://technode.com/2026/12/16/bytedance-unveils-seed-world-model-for-interactive-virtual-environments/",
+    "published": "Wed, 16 Dec 2026 08:43:01 +0000",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-16 09:25:43",
+    "ai_summary": {
+      "title_ja": "バイトダンスが対話型仮想環境向けSeek-Worldモデルを発表",
+      "summary": "バイトダンスはVolcano Engine FORCEカンファレンスで、テキスト説明または単一の画像からインタラクティブな環境を生成できるSeek-World 1.0 Previewを発表した。ユーザーはキーボード操作で移動し、シーン内で同期された動画と音声を生成・変更できる。これはDoubaoBランドのワールドモデルとしての公式な取り組みを示している。",
+      "insights": [
+        "生成AIからワールドモデルへの転換：単純なテキスト生成から、ユーザーが探索・操作可能なインタラクティブな3D環境生成への進化は、メタバース・ゲーム産業への応用可能性を示唆する",
+        "マルチモーダル統合の実装：テキスト/画像入力と動画・音声の同期出力により、感覚的に一貫性のある仮想空間生成が実現され、没入感が大幅に向上する",
+        "中国系テック企業のAI主導権競争：バイトダンスがOpenAIなどの海外企業より先行して実用的なワールドモデルを発表することで、ロボティクス・メタバース分野での中国技術の競争力強化が進む"
+      ]
+    }
+  },
+  {
+    "title": "Alibaba’s latest AI release adds to the global race for world models",
+    "link": "https://technode.com/2026/12/16/alibabas-latest-ai-release-adds-to-the-global-race-for-world-models/",
+    "published": "Wed, 16 Dec 2026 07:33:24 +0000",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-16 09:25:48",
+    "ai_summary": {
+      "title_ja": "アリババの最新AI、ワールドモデル競争をグローバルで加速",
+      "summary": "アリババは12月15日、ユーザーがデジタル環境をリアルタイムで生成・インタラクションできるAIワールドモデル「HappyOyster 1.5」を公開した。中米の企業がシミュレーション環境を構築し人間の行動に応答するAIシステムの開発競争を展開しており、中国勢としてのアリババの技術力を示すものとなっている。",
+      "insights": [
+        "ワールドモデルはビデオ生成、ロボティクス、仮想環境シミュレーションの基盤技術となり、産業応用が急速に拡大している",
+        "中国とアメリカ企業によるAI基盤技術の競争が激化しており、地政学的な技術覇権争いが顕著化している",
+        "リアルタイムデジタル環境の生成能力は、メタバース、ロボット制御、自動運転など複数領域での商用化の可能性を高める"
+      ]
+    }
+  },
+  {
     "title": "STATION Ai、製造業向けフィジカルAIの開発・検証拠点を開設",
     "link": "https://japan.zdnet.com/article/35256433/",
     "published": "",
