@@ -1,5 +1,608 @@
 [
   {
+    "title": "The best of times, the worst of times: robotics investing in 2026",
+    "link": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
+    "published": "Wed, 16 Dec 2026 20:37:46 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-16 20:58:11",
+    "ai_summary": {
+      "title_ja": "好況と不況が共存：2026年のロボティクス投資",
+      "summary": "2026年のロボティクス産業は過去最高の60億ドルの投資を記録し、大型ラウンドが相次いでいる。一方で、エグジット機会の不足と弱い公開市場が投資家に大きな課題をもたらしている。投資額の増加と出口戦略の欠如という二律背反的な状況が生まれている。",
+      "insights": [
+        "ロボティクス投資は量的に記録的高水準に達している一方、流動性イベント（IPO・M&A）が不足しており、投資リターンの実現が困難な状況",
+        "公開市場の弱さがダウンサイドリスクとなり、プライベートファンディングに依存する構造的脆弱性が顕在化",
+        "メガラウンドへの資金集中により、成熟段階への企業のエグジット需要が充足されていない可能性が高い"
+      ]
+    }
+  },
+  {
+    "title": "Inside Siemens’ humanoid robot tests with PIA Automation and AGIBOT",
+    "link": "https://www.therobotreport.com/inside-siemens-humanoid-robot-tests-with-pia-automation-and-agibot/",
+    "published": "Wed, 16 Dec 2026 16:00:13 +0000",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-16 20:58:15",
+    "ai_summary": {
+      "title_ja": "シーメンスがPIA AutomationとAGIBOTとヒューマノイドロボット試験を実施",
+      "summary": "シーメンスはPIA AutomationおよびAGIBOTと協力して、ヒューマノイドロボットの実用化テストを進めている。現在、両社はロボットの潜在的なエラー源の低減とプロセス安定性のさらなる改善に取り組んでいる。",
+      "insights": [
+        "大手産業企業シーメンスがヒューマノイドロボット技術の実装テストに投資しており、業界での実用化が加速している",
+        "エラー低減とプロセス安定性の向上が開発の主要焦点であり、産業用途への適用には堅牢性が不可欠",
+        "PIA AutomationとAGIBOTのような企業との協業モデルが、ロボット技術の実装化における主流アプローチとなりつつある"
+      ]
+    }
+  },
+  {
+    "title": "Meet the robots helping FedEx deliver packages through the holidays",
+    "link": "https://www.therobotreport.com/meet-the-robots-helping-fedex-deliver-packages-through-the-holidays/",
+    "published": "Mon, 14 Dec 2026 21:06:41 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-16 20:58:19",
+    "ai_summary": {
+      "title_ja": "FedExが休暇シーズンの配送を支援するロボットたち",
+      "summary": "FedExは休暇シーズンの配送ラッシュに対応するために、最新のロボティクス技術とAI技術を活用している。これらの技術により、急増する配送需要を効率的に処理し、配送スピードと精度の向上を実現している。ロボットとAIの導入は、物流業界における自動化とデジタル変革の進行を示す重要な事例である。",
+      "insights": [
+        "大型物流企業における自動化への投資が加速しており、季節変動への対応能力が企業競争力の重要要素になっている",
+        "ロボティクスとAI技術の実装により、ラストマイル配送の効率化と人手不足対策の同時実現が可能になった",
+        "消費者の需要増加に応じた柔軟な運用体制の構築が、物流業界のビジネスモデル変革を加速させている"
+      ]
+    }
+  },
+  {
+    "title": "The hidden data problem holding back physical AI",
+    "link": "https://www.therobotreport.com/the-hidden-data-problem-holding-back-physical-ai/",
+    "published": "Fri, 11 Dec 2026 22:37:08 +0000",
+    "keywords": [
+      "robotics",
+      "Physical AI"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-16 20:58:23",
+    "ai_summary": {
+      "title_ja": "フィジカルAIの成長を阻む隠されたデータ問題",
+      "summary": "ロボティクス産業は膨大なデータに直面しており、物理的AIが産業規模で発展するには、このデータを支える基盤インフラの進化が必須である。現在、データ管理の課題が業界のスケーリングの主要なボトルネックとなっている。",
+      "insights": [
+        "ロボティクス企業が収集するデータ量の急増に対し、既存のデータインフラが対応できず、スケーラビリティの危機が生じている",
+        "フィジカルAIの実用化には、データの効率的な管理・処理・活用を実現するインフラの根本的な改善が不可欠",
+        "業界のスケーリング阻害要因がハードウェアやアルゴリズムではなく『データインフラ』であることが、産業戦略の重点転換を示唆している"
+      ]
+    }
+  },
+  {
+    "title": "How Hai Robotics doubled its contracted robots in three months",
+    "link": "https://www.therobotreport.com/how-hai-robotics-doubled-its-contracted-robots-in-three-months/",
+    "published": "Thu, 10 Dec 2026 23:49:12 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-16 20:58:27",
+    "ai_summary": {
+      "title_ja": "海淘ロボティクス、3ヶ月で契約ロボット数を2倍に増加",
+      "summary": "海淘ロボティクス（Hai Robotics）は、HaiPickClimbという簡略化された自動倉庫保管システム（ASRS）を展開し、3ヶ月で契約ロボット数を倍増させた。同システムは高さ12メートルまでの狭いアイルを移動する小型モバイルロボットを使用してビンをピッキングする。これはロボティクス企業の急速な事業拡大と市場需要の高さを示している。",
+      "insights": [
+        "簡略化ASRS技術により、導入コストと複雑性を削減し、市場参入障壁を低下させている",
+        "モバイルロボットの狭いアイル対応能力は、既存倉庫施設への適応性を向上させ、導入拡大を加速させている",
+        "急速な契約数増加（3ヶ月で2倍）は、フィジカルAI・ロボティクス分野における強い市場需要と競争激化を反映している"
+      ]
+    }
+  },
+  {
+    "title": "Black Forest Labs acquires mimic robotics",
+    "link": "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/",
+    "published": "Thu, 10 Dec 2026 21:46:09 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-16 20:58:31",
+    "ai_summary": {
+      "title_ja": "Black Forest Labs、mimic roboticsを買収",
+      "summary": "Black Forest Labsがmimic roboticsを買収し、同社の専門ロボティクス部門「Black Forest Labs Robotics」として統合する。この買収により、Black Forest Labsはロボティクス事業を本格化させることになる。",
+      "insights": [
+        "AI企業による専門ロボティクス企業の買収から、AIとロボティクスの統合が加速している傾向が見られる",
+        "Black Forest Labsが独立したロボティクス部門を設立することで、フィジカルAI分野への戦略的コミットメントを示している",
+        "生成AIと実装ロボティクスの組み合わせにより、実世界でのAI応用が進展する可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "Teradyne Robotics sues China’s Dobot over cobot patents",
+    "link": "https://www.therobotreport.com/teradyne-robotics-sues-chinas-dobot-over-cobot-patents/",
+    "published": "Thu, 10 Dec 2026 16:27:27 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-16 20:58:34",
+    "ai_summary": {
+      "title_ja": "テラダイン・ロボティクス、中国Dobotの協働ロボット特許を巡り提訴",
+      "summary": "テラダイン・ロボティクスが、中国のシェンセン・Dobotとその独国子会社Dobot Europe、および流通業者数社に対して協働ロボット関連の特許侵害訴訟を提起した。本訴訟は国際的なコボット市場における特許紛争の激化を示唆している。",
+      "insights": [
+        "米中間のロボティクス産業における知的財産権紛争の顕在化と、特許保護を巡る法的対立の増加傾向",
+        "Dobotの国際的な事業展開（欧州子会社、複数流通パートナー）が訴訟の対象となることで、グローバルなサプライチェーン全体が特許リスクにさらされていることを示唆",
+        "協働ロボット市場の成長に伴う競争激化により、技術力よりも特許ポートフォリオの重要性が増している業界環境"
+      ]
+    }
+  },
+  {
+    "title": "Ping-Pong Robot Is a Breakthrough for Humanoids",
+    "link": "https://spectrum.ieee.org/ping-pong-humanoid-robot",
+    "published": "Wed, 16 Dec 2026 15:00:02 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid",
+      "embodied AI",
+      "autonomous robot",
+      "manipulation"
+    ],
+    "source": "IEEE Spectrum",
+    "flag": "US",
+    "detected_at": "2026-12-16 20:58:39",
+    "ai_summary": {
+      "title_ja": "卓球ロボットは人型ロボットの革新的突破口となる",
+      "summary": "香港大学と中国のエンボディドAI企業Kinetixが開発したSMASH人型ロボットは、搭載カメラのみで卓球をプレーできる世界初のロボットです。従来の卓球ロボットは複雑で高額なモーションキャプチャシステムを必要としていましたが、このロボットはどこでもいつでも自律的にプレー可能です。この技術は人型ロボットの導入コスト削減と、災害地域や倉庫、家庭支援など活用環境の大幅な拡大につながる可能性があります。",
+      "insights": [
+        "オンボードカメラのみでの視覚認識と動作制御により、高額な外部センサーシステムが不要になり、人型ロボットの導入・運用コストが大幅に削減される可能性",
+        "視覚AIと物体追跡技術の進展により、人型ロボットの活用シーンが劇的に拡大し、非構造化環境（災害地、倉庫、一般家庭）での自律動作が現実化",
+        "複雑なスポーツ動作の実現は、精密な身体制御とリアルタイム意思決定能力を持つ人型ロボットの実用化が進展していることを示す、エンボディドAI技術の重要なマイルストーン"
+      ]
+    }
+  },
+  {
+    "title": "줌라이언의 휴머노이드 로봇 Z01 및 RobotOps 플랫폼, 2026 로보컵 아시아퍼시픽 창사 초청대회에 지원",
+    "link": "https://zdnet.co.kr/view/?no=20261216221013",
+    "published": "Wed, 16 Dec 2026 22:10:13 +0900",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-16 20:58:53",
+    "ai_summary": {
+      "title_ja": "ズームライオンの人型ロボット「Z01」と「RobotOps」プラットフォームが2026ロボカップアジア太平洋長沙招待大会に採用",
+      "summary": "中国の重機大手ズームライオンが、自社開発の人型ロボット「Z01」と組み込み型AI基本OS「RobotOps」を2026年12月に長沙で開催されるロボカップアジア太平洋大会の公式プラットフォームとして提供する。5カ国から12チームが参加し、自律型ロボット축球、個人技、産業・家庭用途など4種目で、Z01を共通ハードウェア・ソフトウェアプラットフォームとして活用する。",
+      "insights": [
+        "ズームライオンが国際ロボティクス大会の公式プラットフォーム提供者となることで、企業の人型ロボット技術の国際的信用性と市場導入力が大幅に強化される",
+        "RobotOpsという独自OSの採用により、ソフトウェアエコシステム構築における競争優位性を確立し、将来の産業・家庭用ロボット市場での基本プラットフォーム化を狙っている",
+        "ロボット축球などの実戦環境でのテスト機会を通じて、開発チームの技術検証と改善サイクルを加速させると同時に、グローバルなロボットエンジニア人材育成への貢献が可能になる"
+      ]
+    }
+  },
+  {
+    "title": "SkillRefiner: Offline Skill Refinement from Historical Agent Traces",
+    "link": "https://arxiv.org/abs/2612.22969",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:04",
+    "ai_summary": {
+      "title_ja": "SkillRefiner: 履歴エージェント軌跡からのオフラインスキル改善",
+      "summary": "SkillRefinerは、デプロイ済みエージェントの過去の実行トレースと観測結果から、新たなロールアウトなしでスキルを改善するオフライン学習手法です。長い軌跡を要約し、反復的な行動と失敗モードをクラスタリングして、各クラスタから標的化された編集を導出します。成功クラスタは効果的な行動を強化し、失敗クラスタはガードレールと手続き的修正を生成します。",
+      "insights": [
+        "環境が再実行不可能またはデプロイ後に監督が到着する場合のスキル改善に対応する実用的なソリューション",
+        "履歴データからの学習により、ロボティクスやAIシステムの実運用コストを削減し、デプロイ後の安全な改善が可能",
+        "表計算操作、数学推論、プルリクエストレビューなど多様なタスクへの適用可能性があり、汎用的なスキル最適化フレームワークとして期待"
+      ]
+    }
+  },
+  {
+    "title": "Semi-Privileged Critics for Real-World RL",
+    "link": "https://arxiv.org/abs/2612.23433",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Automated Auditing: Expanding Independent Oversight of Frontier AI Companies",
+    "link": "https://arxiv.org/abs/2612.23541",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Action as anchor: Constructing global structure through closed loops from the inside-out",
+    "link": "https://arxiv.org/abs/2612.24276",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Orderbench: A Unified Benchmark for Temporal and Causal Reasoning Across Multimodal, World-Model, and Embodied AI Systems",
+    "link": "https://arxiv.org/abs/2612.24283",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "World Model",
+      "embodied AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Done or Gone Wrong, at a Glance: An Online Judge for Closed-Loop Embodied Agents",
+    "link": "https://arxiv.org/abs/2612.24607",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure",
+    "link": "https://arxiv.org/abs/2612.23083",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "AGCCD: Agentic Gripper and Controller Co-Design with Causal Failure Tracing",
+    "link": "https://arxiv.org/abs/2612.23116",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation",
+      "actuator"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "CapabilityBench: A Persistent-Life Benchmark for Embodied Agent Capabilities",
+    "link": "https://arxiv.org/abs/2612.23203",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Saturn: the frontier time-series foundation model for physical systems",
+    "link": "https://arxiv.org/abs/2612.23735",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "DeCaF: Decoder-Calibrated Flow Matching Preserves Stimulus Information in Synthetic Visual EEG",
+    "link": "https://arxiv.org/abs/2612.23737",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Lumo-2-PT: Post-Training Lumo-2 for Fine-Grained Language Control",
+    "link": "https://arxiv.org/abs/2612.23741",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "INVAR: Randomization-Invariant Visual Representations for Zero-Shot Sim-to-Real",
+    "link": "https://arxiv.org/abs/2612.23888",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Towards Continually Adaptable and Physically Grounded Motion Agents for Extended Reality",
+    "link": "https://arxiv.org/abs/2612.24210",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "ARISE: Rehearsing Robot Actions with a Self-Evolving Stage-Structured Skill Tree",
+    "link": "https://arxiv.org/abs/2612.24235",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Internalizing Sensorimotor Foresight Without Goal Images: Brain-Inspired Goal-Free Predictive JEPA Approaches Calibrated Visual Subgoal Ceilings",
+    "link": "https://arxiv.org/abs/2612.24257",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "AstroWM: Recursive World Modeling for Astronomical Transient Forecasting",
+    "link": "https://arxiv.org/abs/2612.24370",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+    "link": "https://arxiv.org/abs/2612.24820",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Plann3r: Predicting Planning Costs Grounded in 3D",
+    "link": "https://arxiv.org/abs/2612.24826",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "FIWARE-Based Internet of Robotic Things (IoRT) Platform for Secure, Scalable, and Remote Clinical Monitoring of Neurodegenerative Patients",
+    "link": "https://arxiv.org/abs/2612.24852",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
+    "link": "https://arxiv.org/abs/2612.25122",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "PokeBot: Physics-Ready Digital Twins from a Phone and a Poke",
+    "link": "https://arxiv.org/abs/2612.25144",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "sim2real",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "RHyVE: Competence-Aware Verification and Phase-Aware Deployment for LLM-Generated Reward Hypotheses",
+    "link": "https://arxiv.org/abs/2604.28056",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "AI for Games in the Foundation Model Era",
+    "link": "https://arxiv.org/abs/2609.16679",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+    "link": "https://arxiv.org/abs/2612.18668",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "I-HWM: Identifiable Phase Space for Hamiltonian World Models",
+    "link": "https://arxiv.org/abs/2612.22529",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Code2World: A GUI World Model via Renderable Code Generation",
+    "link": "https://arxiv.org/abs/2602.09856",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "VLAAD: Learning Collision-Aware Representations from Driving Failures for Closed-Loop Autonomous Driving",
+    "link": "https://arxiv.org/abs/2603.25946",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Beyond APIs: Probing the Limits of MLLMs in Physical Tool Use",
+    "link": "https://arxiv.org/abs/2606.10803",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "AEGIS: Assay-Aware Protocol Validation and Runtime Monitoring for Open-Source Liquid Handling Robots",
+    "link": "https://arxiv.org/abs/2607.15620",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Deletion Tuning for JEPA World Models: Subtractive Adaptation for Robot Control",
+    "link": "https://arxiv.org/abs/2612.20225",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning Where to Learn: Scenario Evolution for Multi-Agent Pathfinding",
+    "link": "https://arxiv.org/abs/2612.20811",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
+    "title": "Uni-MapX: Metric Point Clouds as Shared State for Robot-Use Agents",
+    "link": "https://arxiv.org/abs/2612.22483",
+    "published": "Wed, 16 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-16 20:59:09",
+    "ai_summary": null
+  },
+  {
     "title": "STATION Ai、製造業向けフィジカルAIの検証拠点を名古屋市に開設",
     "link": "https://monoist.itmedia.co.jp/mn/articles/2612/16/news077.html",
     "published": "Wed, 16 Dec 2026 16:00:00 +0900",
