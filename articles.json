@@ -1,5 +1,37 @@
 [
   {
+    "title": "STATION Ai、製造業向けフィジカルAIの開発・検証拠点を開設",
+    "link": "https://japan.zdnet.com/article/35256433/",
+    "published": "",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ZDNet",
+    "flag": "JP",
+    "detected_at": "2026-12-16 05:50:40",
+    "ai_summary": null
+  },
+  {
+    "title": "Alibaba Releases HappyOyster 1.5 World Model With Real-Time Text Control and 720p Generation",
+    "link": "https://pandaily.com/alibaba-happyoyster-1-5-world-model-real-time-text-control",
+    "published": "Wed, 16 Dec 2026 02:02:19 GMT",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-16 05:50:41",
+    "ai_summary": {
+      "title_ja": "アリババがHappyOyster 1.5をリリース：リアルタイムテキスト制御と720p生成対応のワールドモデル",
+      "summary": "アリババがリアルタイムビデオワールドモデル「HappyOyster 1.5」をリリースしました。本モデルはテキスト指示による制御機能を搭載し、約1秒の応答時間で720p解像度の3分以上のビデオ生成を実現しています。",
+      "insights": [
+        "ワールドモデルの実用化段階への進展：従来の数秒レベルの遅延から1秒程度のリアルタイム応答を実現し、インタラクティブなビデオ生成の実用可能性が高まった",
+        "マルチモーダル制御の統合：テキスト指示による直感的な制御と高解像度出力の組み合わせにより、ロボティクスやシミュレーション領域での応用可能性が拡大",
+        "解像度と時間的連続性の向上：720p・3分以上の長尺生成により、実環境シミュレーションやコンテンツ生成での実用的なユースケース創出が可能になった"
+      ]
+    }
+  },
+  {
     "title": "How TARSBOT Is Moving Embodied AI From Demonstrations to Factory Floors",
     "link": "https://spectrum.ieee.org/tarsbot-embodied-ai-factory-robots",
     "published": "Tue, 15 Dec 2026 09:00:02 +0000",
