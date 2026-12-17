@@ -1,5 +1,47 @@
 [
   {
+    "title": "Agility Robotics expects $183M in expenses in 2026, with “negligible” revenue",
+    "link": "https://www.therobotreport.com/agility-robotics-expects-183m-in-expenses-in-2026-with-negligible-revenue/",
+    "published": "Wed, 16 Dec 2026 23:35:43 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-17 01:41:04",
+    "ai_summary": {
+      "title_ja": "Agility Robotics、2026年の支出は1億8,300万ドルで収益は「ほぼゼロ」と予想",
+      "summary": "Agility Roboticsは2026年に8件の新規顧客施設展開契約を獲得し、うち5件は10月のインベスターデイ以降に成約した。同社は2026年の支出を1億8,300万ドルと予想しているものの、収益はほぼ無視できるレベルにとどまると見込んでいる。これはロボット製造企業が商用展開段階にあり、まだ本格的な売上化には至っていない現状を示している。",
+      "insights": [
+        "Agility Roboticsは複数の顧客施設への展開を進めており、企業向けロボット導入の市場形成が進行中であることを示している",
+        "支出が大きく収益が最小限という状況は、ロボティクス企業の典型的なグロース段階であり、スケーリング前の投資期にあることを示唆している",
+        "インベスターデイ後の受注加速は、投資家や顧客の関心の高まりと製品の実用性評価が進んでいることを反映している"
+      ]
+    }
+  },
+  {
+    "title": "Pudu Robotics, CES 2027서 북미 최초 휴머노이드•세미 휴머노이드 로봇 공개",
+    "link": "https://zdnet.co.kr/view/?no=20261217101013",
+    "published": "Thu, 17 Dec 2026 10:10:13 +0900",
+    "keywords": [
+      "robotics",
+      "embodied AI",
+      "manipulation"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-17 01:41:14",
+    "ai_summary": {
+      "title_ja": "プドゥ・ロボティクス、CES 2027で北米初のヒューマノイド・セミヒューマノイドロボットを公開",
+      "summary": "中国のプドゥ・ロボティクスがCES 2027参加を発表し、PUDU D9ヒューマノイドロボットとPUDU D7セミヒューマノイドロボットを北米で初公開する。同社は6つのロボット製品群（配送・清掃・産業用・消費者用など）と実装型AI技術により、室内から屋外、家庭用まで事業領域を拡大している。「1つの脳による複数の具現化」をテーマに、商用サービス領域から産業・消費者市場への進出を加速させる。",
+      "insights": [
+        "ヒューマノイド・セミヒューマノイド技術の商用化進展：北米市場への展開により、東アジア発のヒューマノイドロボット技術が西側先進国市場で本格的に競争する局面に突入",
+        "実装型AI（Embodied AI）による統一プラットフォーム戦略：異なるロボットボディ形態を同一のAIシステムで制御する「マルチエンボディメント」アプローチにより、スケーラビリティと開発効率化を実現",
+        "ロボティクス市場の垂直統合化：配送・清掃・産業・消費者用など6製品群展開により、特定ニッチから総合ロボットプラットフォーム企業への転換を図る戦略的ポジショニング"
+      ]
+    }
+  },
+  {
     "title": "The best of times, the worst of times: robotics investing in 2026",
     "link": "https://www.therobotreport.com/the-best-of-times-the-worst-of-times-robotics-investing-in-2026/",
     "published": "Wed, 16 Dec 2026 20:37:46 +0000",
