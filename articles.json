@@ -1,5 +1,49 @@
 [
   {
+    "title": "JEITA、2030年デジタル市場12.1兆ドル予測も　AI投資は「5年スパンで注視」",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news057.html",
+    "published": "Fri, 18 Dec 2026 08:30:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ITmedia AI+",
+    "flag": "JP",
+    "detected_at": "2026-12-18 00:09:19",
+    "ai_summary": null
+  },
+  {
+    "title": "富士通のフィジカルAI向けOSが始動──ロボット協調制御を支える4つの強みを公開",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news062.html",
+    "published": "Fri, 18 Dec 2026 06:30:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-18 00:09:20",
+    "ai_summary": null
+  },
+  {
+    "title": "오픈AI '스카이다이브', 로봇 제어에 활용한다",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50169",
+    "published": "2026-12-17 17:06:36",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-18 00:09:23",
+    "ai_summary": {
+      "title_ja": "OpenAIの『スカイダイブ』がロボット制御に活用される",
+      "summary": "OpenAIのコンピュータ操作型AIエージェント『スカイダイブ』がロボット制御分野での応用可能性を示している。画面認識とマウス・キーボード操作機能をロボット制御インターフェースに連携させ、複数のロボット開発チームが物体操作や家庭用ロボット制御などの実験を進めている。ChatGPTデスクトップアプリケーション上で動作するこの技術は、ロボティクス産業における新たなAI統合の道を開いている。",
+      "insights": [
+        "AIエージェントのクロスドメイン適用：コンピュータ操作タスクで訓練されたAIが、異なるドメイン（ロボット制御）への転用可能性を実証",
+        "視覚言語モデルの実装進化：画面認識能力がロボットビジョンシステムのインターフェースとなり、汎用性の高いロボット制御プラットフォーム構築を加速",
+        "市場への急速な応用展開：複数の開発チームによる並行実験から、産業界がジェネラルAIのロボット応用を積極的に検証している段階への移行を示唆"
+      ]
+    }
+  },
+  {
     "title": "로브로스, 'CES 2027'에서  휴머노이드 전신 원격조작·피지컬 AI 데이터 수집 시연",
     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50164",
     "published": "2026-12-17 14:53:21",
