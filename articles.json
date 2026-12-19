@@ -1,5 +1,108 @@
 [
   {
+    "title": "해커원 \"AI와 세계 최대 보안커뮤티 결합 강점\"",
+    "link": "https://zdnet.co.kr/view/?no=20261219153725",
+    "published": "Sat, 19 Dec 2026 15:37:25 +0900",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-19 16:53:46",
+    "ai_summary": {
+      "title_ja": "HackerOne「AIと世界最大規模のセキュリティコミュニティの結合が最大の差別化要因」",
+      "summary": "セキュリティ脅威露出管理(CTEM)分野のグローバルリーダーであるHackerOneは、AIと世界最大級の倫理的ハッカーコミュニティを組み合わせることを最大の競争優位性と位置づけている。同社は韓国を重要市場として認識し、AI導入とデジタル変革に伴う新たなセキュリティ脅威に対応するため、企業が継続的なセキュリティ検証体系へ移行することを支援している。HackerOneは2013年設立、サンフランシスコ本社で約500名の従業員を擁し、韓国ではUNET Systemsと協力している。",
+      "insights": [
+        "AIと大規模セキュリティ研究コミュニティの融合がセキュリティソリューションの新しいスタンダードになりつつあり、従来の定期診断型から継続的検証型へのパラダイムシフトが進行中",
+        "デジタル変革とAI導入に伴い、新たなセキュリティ脅威が増加しており、企業のサイバーセキュリティ優先課題が急速に変化",
+        "グローバルセキュリティ企業が地域別の事業展開を強化していることから、アジア太平洋地域(特に韓国・日本)がセキュリティ市場の重要な成長拠点として認識されている"
+      ]
+    }
+  },
+  {
+    "title": "X-Humanoid Unveils Wheeled Humanoid Robot for Industrial Work and Three Core Embodied AI Models",
+    "link": "https://pandaily.com/x-humanoid-unveils-wheeled-humanoid-robot-embodied-ai-stack",
+    "published": "Sat, 19 Dec 2026 06:44:14 GMT",
+    "keywords": [
+      "humanoid",
+      "embodied AI"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-19 16:53:51",
+    "ai_summary": {
+      "title_ja": "X-Humanoid、産業用車輪型ヒューマノイドロボットと3つのコア具体化AI モデルを発表",
+      "summary": "X-Humanoidが北京で第3世代の量産型車輪ヒューマノイドロボットを発表し、同時にPelican-VL 3.0、TG-WGI、Pelican-Unify 2.0という3つのコア具体化AIモデルを公開した。産業用途での実用化を視野に、複数の最新AI技術プラットフォームを統合したソリューションを提供する。",
+      "insights": [
+        "車輪駆動型ヒューマノイドは製造・物流などの産業用途で機動性と効率性を重視した実用的アプローチを示している",
+        "複数の具体化AIモデル（Pelican-VL 3.0のビジョン・言語統合、TG-WGIの作業指令処理、Pelican-Unify 2.0の統合プラットフォーム）の開発により、産業ロボットの知能化レベルが大幅に向上している",
+        "量産型への昇格と複数モデルの同時発表から、企業レベルでの産業用ロボットの実装段階への移行が進んでいることを示唆している"
+      ]
+    }
+  },
+  {
+    "title": "Physis Unveils PhysisSilicon World Model Framework Cutting Simulated SGT Chip Resistance 51.7%",
+    "link": "https://pandaily.com/physis-launches-physissilicon-world-model-power-chip-design",
+    "published": "Sat, 19 Dec 2026 06:44:01 GMT",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-19 16:53:56",
+    "ai_summary": {
+      "title_ja": "Physisが「PhysisSilicon World Model Framework」を発表、シミュレーション型SGTチップの抵抗値を51.7%削減",
+      "summary": "ワールドモデル企業のPhysisが、United Nova TechnologyおよびSineSemiと共同で「PhysisSilicon」を発表した。この新フレームワークにより、30V SGT（Schottky Gated Transistor）パワーデバイスのシミュレーション上のオン抵抗を51.7%削減することに成功した。",
+      "insights": [
+        "PhysisSiliconは物理シミュレーションベースのワールドモデル技術を半導体設計に応用し、パワーデバイスの性能予測精度を大幅に向上させる革新的アプローチを実現している",
+        "SGTパワーデバイスの抵抗値削減により、電力変換効率の向上と発熱低減が可能になり、EV・再生可能エネルギー分野での応用が期待される",
+        "複数企業の協業モデルにより、ワールドモデル技術が半導体産業のデジタル化・最適化における実用的なソリューションとして確立しつつある"
+      ]
+    }
+  },
+  {
+    "title": "Unitree Open-Sources 300-Hour UnifoLM-WBT-Dataset V3.0 for Humanoid Manipulation",
+    "link": "https://pandaily.com/unitree-open-sources-unifolm-wbt-dataset-v3-humanoid-manipulation",
+    "published": "Sat, 19 Dec 2026 02:06:28 GMT",
+    "keywords": [
+      "Teleoperation",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-19 16:54:00",
+    "ai_summary": {
+      "title_ja": "Unitreeが300時間のUnifoLM-WBT-Dataset V3.0をオープンソース化、ヒューマノイド操作用",
+      "summary": "Unitreeは、ヒューマノイド ロボットG1の遠隔操作データセット「UnifoLM-WBT-Dataset V3.0」をHugging Faceでオープンソース化した。300時間以上、25,760エピソードのデータを213タスク分収録し、LeRobot v3.0フォーマットで提供している。このデータセットは、ヒューマノイド ロボットの操作学習と研究の加速を目指すものである。",
+      "insights": [
+        "大規模な遠隔操作データセットのオープンソース化により、ヒューマノイド ロボット研究の民主化が進展し、業界全体の開発速度が加速する可能性が高い",
+        "300時間超のマルチタスク学習データは、ロボット操作の汎用AI基盤モデル（Foundation Model）構築に必要な質と量を備えており、次世代ロボット制御技術の標準化につながる可能性がある",
+        "LeRobot v3.0との互換性確保により、既存ロボティクス研究コミュニティとの連携が強化され、オープンエコシステムの形成が加速する"
+      ]
+    }
+  },
+  {
+    "title": "Moxin Technology's MoWorld 4D World Model Tops TriWorldBench at 73.89",
+    "link": "https://pandaily.com/moxin-technology-moworld-4d-world-model-tops-triworldbench-huawei-ascend",
+    "published": "Sat, 19 Dec 2026 02:06:20 GMT",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-19 16:54:05",
+    "ai_summary": {
+      "title_ja": "モキシンテクノロジーの4D世界モデル「MoWorld」がTriWorldBenchで73.89スコアで首位獲得",
+      "summary": "モキシンテクノロジーが開発したAscendネイティブの4D世界モデル「MoWorld」は、TriWorldBenchの評価において6つのマルチビュー評価次元全体で73.89というスコアを達成し、総合1位にランクされた。このベンチマークでの首位獲得は、同社の4D環境シミュレーション技術の優位性を示している。",
+      "insights": [
+        "4D世界モデルは自動運転やロボティクス、メタバースなどの産業における環境認識・シミュレーション能力の重要な指標となり、MoWorldの高スコアはこれら応用分野での競争力を意味する",
+        "Ascendチップネイティブ最適化により、ハードウェアレベルでの性能効率化が実現され、エッジデバイスでの4D処理の実用化が加速する可能性がある",
+        "マルチビュー評価の複数次元での優位性は、異なる視点・条件下での世界モデルの汎用性と堅牢性が高いことを示唆し、実運用環境への適用可能性が高い"
+      ]
+    }
+  },
+  {
     "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
     "link": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
     "published": "Thu, 17 Dec 2026 16:27:38 +0000",
