@@ -1,5 +1,46 @@
 [
   {
+    "title": "Intel’s VP of robotics on how physical AI can move from demos to deployments",
+    "link": "https://www.therobotreport.com/intel-on-physical-ai-interview-with-nagesh-puppala/",
+    "published": "Thu, 17 Dec 2026 16:27:38 +0000",
+    "keywords": [
+      "robotics",
+      "Physical AI"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-19 00:04:37",
+    "ai_summary": {
+      "title_ja": "インテルのロボティクス担当VP：フィジカルAIがデモから実装へ移行する方法",
+      "summary": "インテルのナゲーシュ・プッパラ副社長が、ロボティクス開発コミュニティへのインテルのサポート状況について最新情報を提供している。フィジカルAIが概念実証段階から実際の産業展開への移行を実現するための取り組みが紹介されている。",
+      "insights": [
+        "フィジカルAIの実装化には、デモンストレーションから本番環境への技術的ギャップを埋める必要があり、プロセッサメーカーの支援が重要である",
+        "インテルがロボティクス開発エコシステムに対して積極的にリソースを投入していることは、業界全体への動員と標準化の推進を示唆している",
+        "ロボティクスコミュニティへのハードウェア・ソフトウェア統合サポートが、フィジカルAIの実用化加速の鍵となっている"
+      ]
+    }
+  },
+  {
+    "title": "How to win your first customers in robotics",
+    "link": "https://www.therobotreport.com/how-to-win-your-first-customers-in-robotics/",
+    "published": "Thu, 17 Dec 2026 15:55:53 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-19 00:04:41",
+    "ai_summary": {
+      "title_ja": "ロボティクス業界で初めての顧客を獲得する方法",
+      "summary": "Chef Roboticsが、ロボティクススタートアップが初期顧客を獲得し、プロダクト・マーケット・フィット（PMF）を検証するための戦略を解説している。パイロット段階の泥沼（パイロット・パーガトリー）を避けながら、ビジネスリスクを低減させるアプローチが紹介されている。",
+      "insights": [
+        "ロボティクススタートアップにとって、初期顧客獲得時に『パイロット・パーガトリー』（延々と実験段階が続く状態）に陥るリスクが存在し、戦略的な顧客選定が重要である",
+        "プロダクト・マーケット・フィット検証と実装リスク管理を並行して進めることで、スケーラブルなビジネスモデルの構築が可能になる",
+        "ハードウェア企業である以上、実際の運用環境での検証が必須であり、パイロット段階の設計・契約構造が商用化の成否を大きく左右する"
+      ]
+    }
+  },
+  {
     "title": "日本とトヨタのモノづくりを変革した工作機械／富士通のフィジカルAI向けOS",
     "link": "https://monoist.itmedia.co.jp/mn/articles/2612/18/news067.html",
     "published": "Fri, 18 Dec 2026 10:30:00 +0900",
