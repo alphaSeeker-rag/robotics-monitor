@@ -1,5 +1,709 @@
 [
   {
+    "title": "The 2026 robotics year in review",
+    "link": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
+    "published": "Mon, 21 Dec 2026 17:32:40 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-21 20:59:20",
+    "ai_summary": {
+      "title_ja": "2026年ロボティクス業界レビュー",
+      "summary": "2026年のロボティクス産業における注目すべきストーリーを総括した年間レビューです。業界全体と編集部の関心を集めた様々なトピックスを取り上げ、業界内での議論と興味関心の焦点を整理しています。",
+      "insights": [
+        "2026年は業界内で複数の重要なテーマが同時進行で議論されており、ロボティクス技術の多角的な進化が進んでいる時期である",
+        "業界メディアと企業の関心事項にズレが生じており、どのトピックが重要視されているかの把握が市場理解に不可欠",
+        "年間を通じた各種ロボティクスストーリーの集約により、当該年の産業トレンド・課題・機会の全体像が形成される"
+      ]
+    }
+  },
+  {
+    "title": "Video Friday: All Terrain Quadruped Rocks Arms",
+    "link": "https://spectrum.ieee.org/video-friday-quadruped-robot-arms",
+    "published": "Fri, 18 Dec 2026 17:30:01 +0000",
+    "keywords": [
+      "Sim-to-Real",
+      "Data Flywheel",
+      "robotics",
+      "humanoid",
+      "Physical AI",
+      "manipulation",
+      "actuator"
+    ],
+    "source": "IEEE Spectrum",
+    "flag": "US",
+    "detected_at": "2026-12-21 20:59:24",
+    "ai_summary": {
+      "title_ja": "ビデオ・フライデー：全地形対応四脚ロボットがアームを搭載",
+      "summary": "IEEE Spectrumが毎週厳選したロボティクス動画を紹介する企画。イタリア工科大学(IIT)の人間中心メカトロニクス研究室が開発した、2つのアーム装備の汎用四脚ロボット「Kyon」は、緊急事態対応や困難な環境での作業を想定した研究プラットフォーム。MiniPupper4やGENE.01など複数のロボット製品が商用化・クラウドファンディングの段階に進んでいる。",
+      "insights": [
+        "モジュラー設計による多機能四脚ロボットが実用研究プラットフォームとして展開され、災害対応などの実世界応用が重視されている",
+        "小型家庭用ロボット(MiniPupperシリーズ)がクラウドファンディングで市場化されており、ロボティクスが消費者向け製品へと移行している",
+        "ハードウェア・ソフトウェア一体開発による大学発ロボット技術が、商用化・製品化パイプラインに組み込まれている"
+      ]
+    }
+  },
+  {
+    "title": "NoetraがフィジカルAI見据えた国産大規模言語モデル2種を開発",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/21/news075.html",
+    "published": "Mon, 21 Dec 2026 17:00:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-21 20:59:32",
+    "ai_summary": null
+  },
+  {
+    "title": "㈜유엔디로보틱스·경북대학교 부트캠프사업단, ‘학교 밖 현장캠퍼스’ 운영 MOU 체결",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50214",
+    "published": "2026-12-21 14:33:35",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-21 20:59:35",
+    "ai_summary": {
+      "title_ja": "㈜ユーエンディロボティクス・慶北大学校ブートキャンプ事業団、『学校外現場キャンパス』運営MOU締結",
+      "summary": "大邱地域のロボット専門企業ユーエンディロボティクスが慶北大学校と協力し、次世代フィジカルAIロボット専門人材の育成に着手する。教育部と韓国産業技術振興院(KIAT)が支援する『先端産業人材養成ブートキャンプ(ロボット分野)』事業と連携し、ユーエンディロボティクス本社(大邱水城アルファシティ所在)の3階を現場学習キャンパスとして運営するMOUを締結した。",
+      "insights": [
+        "フィジカルAI領域での産学連携モデルが実装段階に入り、実務的な人材育成インフラが構築されている",
+        "韓国政府の先端産業人材養成政策がロボット分野に集中投資されており、産業実需と教育の接続が強化されている",
+        "企業施設を現場キャンパスとして活用する『学校外現場キャンパス』は、実践的技術習得とインターンシップの一体化モデルであり、雇用へのパイプライン構造が構築されている"
+      ]
+    }
+  },
+  {
+    "title": "에이딘로보틱스, 英 UCL과 지능형 산업현장 점검 로봇 국제공동연구",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50189",
+    "published": "2026-12-21 09:18:03",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-21 20:59:39",
+    "ai_summary": {
+      "title_ja": "エイディンロボティクス、英UCLと知能型産業現場点検ロボットの国際共同研究を開始",
+      "summary": "ロボット感覚知能（Force-Aware Robotics）専門企業のエイディンロボティクスが、韓国産業通商部とKIATの「グローバル産業技術協力センター（GITCC）」事業の主管機関として、英国のUCL（ロンドン大学ユニバーシティ・カレッジ）と知能型産業現場点検ロボットの共同開発を進めている。GITCC事業は、海外優秀研究機関と国内企業のR&D協力を支援し、現在フラウンホーファー（ドイツ）やMIT、ジョージア工科大学など複数の国際機関が参加している。",
+      "insights": [
+        "Force-Aware Robotics（力覚認識ロボット）技術が産業用点検ロボットの核となり、より安全で精密な現場作業の自動化が実現される",
+        "韓国政府の国際共同研究支援制度により、アジア発の先端ロボット企業が欧米の一流大学と連携し、グローバルな競争力を強化している",
+        "産業現場の自動化・知能化ニーズの高まりに対応した、実用的なロボットソリューション開発の加速が業界全体のトレンドとなっている"
+      ]
+    }
+  },
+  {
+    "title": "中 유니트리, 올해 3분기 누적 휴머노이드 1만1200대 출하…글로벌 시장 선두",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50210",
+    "published": "2026-12-21 09:17:19",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-21 20:59:44",
+    "ai_summary": {
+      "title_ja": "ユニトリー、2023年第3四半期累計で人型ロボット1万1200台出荷…グローバル市場でトップシェア獲得",
+      "summary": "中国のユニトリー・ロボティクスが2023年第1～3四半期にグローバル二足歩行人型ロボット出荷量で首位を獲得し、全体の約30.5%にあたる1万1200台を出荷した。これにより中国のAGIBOTを抑えて市場をリードしている。ABI Researchの調査報告書により、ユニトリーの競争優位性が確認されたことを示している。",
+      "insights": [
+        "ユニトリーが全グローバル二足歩行人型ロボット市場の30%以上を占めており、産業集中度が高く、単一企業による市場支配が進行している",
+        "中国企業（ユニトリー、AGIBOT）が人型ロボット産業の出荷量トップを占有しており、この分野での中国勢の技術的・製造的優位性が明確である",
+        "年間1万台超の出荷実績は、人型ロボットがニッチ市場から量産段階への転換を示唆しており、今後の市場成長と産業化の加速が予想される"
+      ]
+    }
+  },
+  {
+    "title": "UBTECH Unveils Thinker-RSI Self-Improving Framework for Humanoid Robot Control",
+    "link": "https://pandaily.com/ubtech-thinker-rsi-self-improving-humanoid-robot-framework",
+    "published": "Mon, 21 Dec 2026 01:45:12 GMT",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-21 20:59:51",
+    "ai_summary": {
+      "title_ja": "UBTECHが人型ロボット制御用の自己改善フレームワーク「Thinker-RSI」を発表",
+      "summary": "UBTECHは世界モデル予測とマルチモーダルメモリを活用した人型ロボット向けの自己改善フレームワーク「Thinker-RSI」を発表した。Walker C1のピック・アンド・プレース成功率は6%から44%へ大幅に向上し、ロボットの学習能力と実行精度が飛躍的に改善された。",
+      "insights": [
+        "世界モデル予測技術がロボットの意思決定精度を向上させ、実作業での成功率が7倍以上に改善される実績を示した",
+        "マルチモーダル情報統合による自己改善メカニズムが、ロボットの汎用性と適応性向上の鍵となる可能性がある",
+        "人型ロボットの実用化における課題であった物体操作精度の突破口が開かれ、産業応用の現実化に向けた重要なマイルストーンとなった"
+      ]
+    }
+  },
+  {
+    "title": "Chery Fulwin T9L to Be First Mass-Production SUV With Horizon Starry 6P and KKClaw Agent OS",
+    "link": "https://pandaily.com/chery-fulwin-t9l-horizon-starry-6p-kkclaw-whole-vehicle-agent-os",
+    "published": "Mon, 21 Dec 2026 01:45:11 GMT",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-21 20:59:55",
+    "ai_summary": {
+      "title_ja": "Chery Fulwin T9Lが初の量産SUVに、Horizon Starry 6PとKKClaw Agent OSを搭載",
+      "summary": "Horizonロボティクスとチェリーが、新型Fulwin T9Lがコックピット・ドライビング融合チップ「Starry 6P」とKKClaw全車両エージェントOSを搭載する初の量産車両であることを発表した。この統合により、自動運転とコネクテッド機能の融合が実現される。",
+      "insights": [
+        "Starry 6Pチップは「コックピット-ドライビング融合」アーキテクチャを実現し、単一チップでインフォテインメントと自動運転機能を統合する設計的転換を示唆している",
+        "KKClaw Agent OSは全車両エージェント向けのOSであり、エッジAIを活用した複数のタスク自動化が可能な次世代車載OS標準の確立を意味する",
+        "中国EV大手チェリーとホライゾンの提携は、AI駆動型フィジカルロボット(自動車)プラットフォームの商用化加速を示す重要な業界転換点である"
+      ]
+    }
+  },
+  {
+    "title": "Harnessing Frontier Models for Closed-Loop Driving",
+    "link": "https://arxiv.org/abs/2612.30158",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:03",
+    "ai_summary": {
+      "title_ja": "フロンティアモデルを活用した閉ループ走行制御",
+      "summary": "シミュレーション内で自動運転ポリシーの失敗を引き起こすエッジケースに対し、強化学習や人間アノテーションの代わりに、マルチモーダル基盤モデルの世界知識と推論能力を活用する手法を提案する。DriveTutorというフレームワークにより、フロンティアモデルに汎用的な運転スキルを装備させ、困難な状況の推論と閉ループシミュレーション内での軌跡実行を実現する。",
+      "insights": [
+        "エッジケース対応における基盤モデルの活用により、強化学習の高コスト計算や人間アノテーションのスケーラビリティ課題を解決する新しいパラダイム",
+        "マルチモーダル基盤モデルの世界知識を自動運転の意思決定に統合することで、シミュレーション-実世界ギャップの縮小を実現",
+        "エージェント型フレームワークにより基盤モデルを自動運転システムのコントローラとして機能させることで、複雑なシナリオ対応の効率化と汎化性能の向上が期待される"
+      ]
+    }
+  },
+  {
+    "title": "FlyAudit: Joint Auditing of E-commerce Images with a Decoy-Aware Data Flywheel",
+    "link": "https://arxiv.org/abs/2612.30512",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Data Flywheel"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:08",
+    "ai_summary": {
+      "title_ja": "FlyAudit: デコイ認識型データフライホイールを用いたE-コマース画像の統合監査",
+      "summary": "E-コマースプラットフォームにおいて、商品画像が複数の視覚ルールに対して効率的に検証されるべき課題に対し、FlyAuditは1回の構造化呼び出しで全ルールを監査する。疑わしい違反を検出して視覚的証拠で検証し、固定キーのJSONで出力する一方、良性の疑いを検証・クリアすることに対してデコイ報酬を付与する。これにより推論コストと過検出の問題を同時に解決する。",
+      "insights": [
+        "マルチタスク推論の効率化：複数ルール検証を単一呼び出しで実現することで、従来の1ルール1推論による計算コスト増加とワンショット推論による過検出を両立解決する手法",
+        "デコイ報酬メカニズム：良性な画像を正しくクリアすることに報酬を与えることで、単なる違反検出ではなく正確な判定を促進する教師あり学習の新しいアプローチ",
+        "不均衡な監督信号への対応：アノテータが失敗ルールのみをラベル付けする現実的な制約下で、一行一行の監督から統合的な監査決定への変換を実現する実運用対応設計"
+      ]
+    }
+  },
+  {
+    "title": "Do World-Action Models Need Dense World Context? Progressive Sparse Forcing for Action DiTs",
+    "link": "https://arxiv.org/abs/2612.30683",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:14",
+    "ai_summary": {
+      "title_ja": "ワールド・アクション・モデルは密集したワールドコンテキストが必要か？アクションDiTsの段階的スパース強制",
+      "summary": "拡散トランスフォーマー(DiT)に基づくワールド・アクション・モデル(WAM)は、視覚的世界状態に条件付けされたアクショントークンをノイズ除去して行動を生成する具現化制御フレームワークである。本研究では、既存のWAMが使用する密集的な行動・世界間注意が、タスク無関連領域に偏り、行動に関連する物理的手がかりを見落とす問題を指摘し、段階的スパース強制(PSF)を提案して視覚的グラウンディングを適応的にする。",
+      "insights": [
+        "密集的な視覚条件付けは深さとタスク段階全体で均質化する傾向があり、効率性と精度の向上には選択的なスパース注意メカニズムが必要",
+        "行動予測では全ての視覚トークンが等しく重要ではなく、物理的に行動関連な領域への段階的な注意シフトが制御性能を大幅に改善",
+        "段階的スパース強制は一般的なフレームワークとして複数の視覚条件レイアウトに適用可能で、具現化AI・ロボット制御の実用的スケーラビリティを向上させる可能性"
+      ]
+    }
+  },
+  {
+    "title": "A scalable architecture for learning economic world models",
+    "link": "https://arxiv.org/abs/2612.31123",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Designing JEPAs for Control: Spectral Geometry and Controllable Affine Dynamics",
+    "link": "https://arxiv.org/abs/2612.31136",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Phase-Frame-Object: Pre-Execution Screening for One-Shot Imitation Learning in Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2612.29549",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Measuring the Model, Not the Drive: How Well Do Open-Loop Metrics Predict Closed-Loop Driving Robustness under Visual Degradations?",
+    "link": "https://arxiv.org/abs/2612.29585",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "SAM-FoundationX: An Open-Source, End-to-End Perception Pipeline for Millimetre-Accurate Zero-Shot 6-DoF Pose Estimation",
+    "link": "https://arxiv.org/abs/2612.29622",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "JEPath: a world model for first-person navigation",
+    "link": "https://arxiv.org/abs/2612.29746",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "EventVLA: Where Actions Meet the World",
+    "link": "https://arxiv.org/abs/2612.29910",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Imitation Learning",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Masked Video-Action Prediction",
+    "link": "https://arxiv.org/abs/2612.29977",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "RoLT: Robot Learning with Text",
+    "link": "https://arxiv.org/abs/2612.30082",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "R$^2$-VLA: From Post-training to Representation Repair for Driving VLAs",
+    "link": "https://arxiv.org/abs/2612.30211",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "UniHand2Rob: Contact-Guided Cross-Morphology Latent Space for Unified Hand-to-Robot Dexterous Manipulation",
+    "link": "https://arxiv.org/abs/2612.30212",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Code as Policies via Geometry-Conditioned Branching and Evolution",
+    "link": "https://arxiv.org/abs/2612.30258",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+    "link": "https://arxiv.org/abs/2612.30271",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "embodied AI",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Robot Design-and-Use Agent: Towards Autonomous Embodied Morphology-Control Co-Design for Modular Manipulators",
+    "link": "https://arxiv.org/abs/2612.30328",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Factored Q-Chunking",
+    "link": "https://arxiv.org/abs/2612.30343",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning from Last-Mile Failures in Fine-Grained Robotic Manipulation",
+    "link": "https://arxiv.org/abs/2612.30370",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Executable but Not Composable: Diagnosing Compositional Generalization Failures in Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.30380",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Compositional Generalization",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "SynForge: Agentic AI-assisted Secured High-Level Synthesis for Integrated Circuits",
+    "link": "https://arxiv.org/abs/2612.30548",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Chiplet"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "MiND-SLAM: A Microcontroller-deployable Neural Dense SLAM",
+    "link": "https://arxiv.org/abs/2612.30703",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "ManiCycle: Closing the Loop on Policy Self-Improvement with Weight Editing",
+    "link": "https://arxiv.org/abs/2612.30834",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "ExecWorld: Sim-Ready World Modeling from Embodied Videos via Task-Execution Feedback",
+    "link": "https://arxiv.org/abs/2612.31059",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Physiological world models need an explicit model of observation",
+    "link": "https://arxiv.org/abs/2612.31082",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions",
+    "link": "https://arxiv.org/abs/2612.31328",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning",
+    "link": "https://arxiv.org/abs/2612.31345",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Faster-WAM: Do World Action Models Need Deep Action Modules?",
+    "link": "https://arxiv.org/abs/2608.02365",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Motor compound fault diagnosis using an attention-based cross-talk architecture",
+    "link": "https://arxiv.org/abs/2610.25893",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "TACT-Bench: Testing Adaptive Conversational Threats against Tool-Use Agents",
+    "link": "https://arxiv.org/abs/2611.31756",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Solving Partially Observable Safety Games via Symbolic Memory Abstractions",
+    "link": "https://arxiv.org/abs/2611.36583",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "NebulaGuard: A Unified Content-Safety and Action-Risk Guardrail for Mobile GUI Agents",
+    "link": "https://arxiv.org/abs/2612.27884",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Data Flywheel"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "ATHENA: A Task-agnostic Harness for Embodied Navigation Agents",
+    "link": "https://arxiv.org/abs/2612.27944",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "CanvasAgent: Enabling Complex Image Creation and Editing via Visual Tool Orchestration",
+    "link": "https://arxiv.org/abs/2607.05465",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "QQWorld: Quantile-Quantile Matching for World Model Regularization",
+    "link": "https://arxiv.org/abs/2607.28415",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Latency-Tolerant Cloud-Edge Collaborative Vision-Language-Action Models via Emergent Representational Specialization",
+    "link": "https://arxiv.org/abs/2608.00569",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Your Model Already Knows Don't Teach It, Learn to Ask It: Soft Prompting for Few-Shot Adaptation of Vision-Language Models",
+    "link": "https://arxiv.org/abs/2609.11310",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Learn the Task, Not the Schedule: Reducing Spurious Cross-Arm Coupling in Bimanual Imitation Learning",
+    "link": "https://arxiv.org/abs/2610.26507",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Diagnosis-Guided Adaptive Recovery for Robot-Use Agents",
+    "link": "https://arxiv.org/abs/2611.04226",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Act on the Low Frequencies: Prefix Execution of Vision-Language-Action Chunks",
+    "link": "https://arxiv.org/abs/2611.41170",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "PhysSelf: Robots Recursively Refine Their Physical Self-Knowledge Through Self-World Reasoning",
+    "link": "https://arxiv.org/abs/2612.14455",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Generative Artificial Intelligence",
+    "link": "https://arxiv.org/abs/2612.26960",
+    "published": "Mon, 21 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-21 21:00:20",
+    "ai_summary": null
+  },
+  {
     "title": "フィジカルAIとセキュリティで社会インフラに貢献　日立が誇る「剣と盾」とは何か",
     "link": "https://monoist.itmedia.co.jp/mn/articles/2612/21/news044.html",
     "published": "Mon, 21 Dec 2026 08:30:00 +0900",
