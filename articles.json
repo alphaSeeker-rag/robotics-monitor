@@ -1,5 +1,61 @@
 [
   {
+    "title": "Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も",
+    "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
+    "published": "Tue, 22 Dec 2026 09:05:35 +0900",
+    "keywords": [
+      "遠隔操作"
+    ],
+    "source": "ITmedia AI+",
+    "flag": "JP",
+    "detected_at": "2026-12-22 02:31:57",
+    "ai_summary": null
+  },
+  {
+    "title": "鶏肉手渡し、半導体後工程、生成AI、ヒューマノイド……　FA記事年間トップ10",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/22/news049.html",
+    "published": "Tue, 22 Dec 2026 10:00:00 +0900",
+    "keywords": [
+      "ヒューマノイド"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-22 02:31:58",
+    "ai_summary": null
+  },
+  {
+    "title": "AIエージェント時代のSaaSとMESはどうあるべきか、2027年に迫るプロセス変革",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/22/news053.html",
+    "published": "Tue, 22 Dec 2026 08:30:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-22 02:31:58",
+    "ai_summary": null
+  },
+  {
+    "title": "Meituan LongCat and Fudan University Release WBench-Long Benchmark for Hour-Long World Models",
+    "link": "https://pandaily.com/meituan-longcat-fudan-wbench-long-interactive-world-model-benchmark",
+    "published": "Tue, 22 Dec 2026 02:02:06 GMT",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-22 02:32:01",
+    "ai_summary": {
+      "title_ja": "美団LongCatと復旦大学がWBench-Longベンチマークを公開：1時間単位のワールドモデル評価",
+      "summary": "美団LongCatと復旦大学は、インタラクティブなワールドモデルを1時間単位の長期セッションで評価するベンチマーク「WBench-Long」を公開した。120シーンと17のオープンウェイトモデルを対象に、ロボティクス・フィジカルAIの実用的性能を測定する。長時間の環境理解と予測能力が今後のAI評価の重要な指標となることを示唆している。",
+      "insights": [
+        "1時間単位の長期ベンチマークは、実運用環境での累積エラーやドリフトを検証する新しい標準となり、短期評価の限界を克服する",
+        "120シーンと複数モデルの組み合わせにより、ワールドモデルの汎化能力と信頼性を業界横断的に比較・評価できるエコシステムが形成される",
+        "配送ロボットなど実務的なロボティクス応用では長時間予測精度が必須であり、このベンチマークは商用AIシステムの品質保証手段として産業的価値が高い"
+      ]
+    }
+  },
+  {
     "title": "The 2026 robotics year in review",
     "link": "https://www.therobotreport.com/the-2026-robotics-year-in-review/",
     "published": "Mon, 21 Dec 2026 17:32:40 +0000",
