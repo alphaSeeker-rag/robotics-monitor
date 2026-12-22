@@ -1,5 +1,1227 @@
 [
   {
+    "title": "日 니시마쓰건설, 휴머노이드 로봇에 굴착기 운전 맡긴다",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50236",
+    "published": "2026-12-22 21:03:34",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-22 19:06:19",
+    "ai_summary": {
+      "title_ja": "日本の西松建設、ヒューマノイドロボットに建設機械の運転を任せる",
+      "summary": "日本の建設企業である西松建設がヒューマノイドロボット開発企業のドーナツロボティクスと資本および業務提携契約を締結しました。両社は西松建設の施工技術と建設現場データにドーナツロボティクスのヒューマノイドロボットとAI技術を融合させ、建設機械操作、施設点検、現場巡回などの多様な作業を実行するロボットの共同開発を計画しています。",
+      "insights": [
+        "建設業界における労働力不足と危険作業の課題解決に向けて、ヒューマノイドロボットとフィジカルAI技術の実装が急速に進展している",
+        "建設企業と専門ロボット開発企業の戦略的提携により、現場データとAI技術の融合による実用的なロボットソリューションの開発が加速する可能性が高い",
+        "ヒューマノイドロボットが単純な自動化ではなく、複雑な建設機械操作や点検業務など、より高度な認知・判断能力を必要とする領域に応用され始めており、ロボティクス産業の実装フェーズへの移行を示している"
+      ]
+    }
+  },
+  {
+    "title": "아마존, 가정용 휴머노이드 시장 진출...파우나 '스프라우트' 상용화 속도낸다",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50223",
+    "published": "2026-12-22 08:10:09",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-22 19:06:23",
+    "ai_summary": {
+      "title_ja": "アマゾン、家庭用ヒューマノイドロボット市場に参入...Fauna Roboticsの『Sprout』商用化を加速",
+      "summary": "アマゾンが買収した米ロボット企業Fauna Roboticsが、家庭用ヒューマノイドロボット『Sprout』の商用化を加速させており、現在は開発者と研究機関を中心に数百台を供給している。エヌビディア、ディズニー、スタンフォード大学、MIT、カーネギーメロン大学などに提供されている。一般家庭への普及には、価格低減と機能の安定化が課題となっている。",
+      "insights": [
+        "Amazon傘下のFauna Roboticsは、企業・研究機関向けB2B戦略で市場検証を行い、実装フィードバックを通じた段階的な商用化を推進している",
+        "エッジAIプレイヤー（Nvidia）やコンテンツ企業（Disney）との連携により、ロボティクス産業のエコシステム融合が加速している",
+        "家庭用ヒューマノイドの市場化には、コスト構造の抜本的改革と24/7安定稼働の実現が、採用の可否を決定する重要要因となる"
+      ]
+    }
+  },
+  {
+    "title": "Learning Action-Conditioned World Model through Point Trajectory Forecasting",
+    "link": "https://arxiv.org/abs/2612.31674",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:06:35",
+    "ai_summary": {
+      "title_ja": "ポイント軌跡予測を通じたアクション条件付き世界モデルの学習",
+      "summary": "本研究は、ロボット操作に応答する動的世界の進化を予測するため、外部視点と手首装着カメラの視点からの将来の視覚観測と3D軌跡を共同予測するアクション条件付きマルチビュー世界モデルを提案している。手首カメラの継続的な視点変化による幾何学的ドリフトとビューの不一致問題を解決し、3D構造を明示的にモデル化することで、幾何学的に一貫性のある精密な操作予測を実現している。",
+      "insights": [
+        "手首装着カメラの視点変動に対応した3D構造の明示的モデリングにより、既存手法の幾何学的ドリフトと視点間不一致の問題を根本的に解決する新しいアプローチ",
+        "マルチビュー世界モデルにおける軌跡予測の統合により、細粒度操作（fine-grained manipulation）タスクの精度を向上させ、ロボット政策学習の信頼性を向上",
+        "動的視点と固定視点の併用予測は、実ロボット応用における複雑な操作タスク（把持、組立など）の汎用化に向けた重要な基盤技術となる可能性"
+      ]
+    }
+  },
+  {
+    "title": "Preserving Plasticity in Continual Robot Learning from Pixels with Stiefel-Constrained Optimization",
+    "link": "https://arxiv.org/abs/2612.31800",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:06:40",
+    "ai_summary": {
+      "title_ja": "Stiefel制約最適化によるピクセルベースの継続的ロボット学習における可塑性の保持",
+      "summary": "ロボットがピクセル入力から継続的に新しいタスクを学習する際、深いニューラルネットワークの可塑性（新しい情報への適応能力）を維持することが課題である。本研究は、パラメータ正則化に基づく従来手法より、Skewon最適化器を採用することで、ニューラルネットワークのパラメータ行列をStiefel多様体に制約し、より効果的に可塑性低下を緩和できることを示した。この手法により、1億フレーム規模のロボット移動タスクでの継続学習が実現された。",
+      "insights": [
+        "正則化ベースのアプローチから制約最適化への転換：ハードな制約（Stiefel多様体）を導入することで、従来のソフト正則化より堅牢な可塑性維持が可能",
+        "視覚制御における大規模継続学習の実現：1億フレーム規模のスケールでの実証は、実用的なロボット学習システムの実現に向けた重要なマイルストーン",
+        "直交性制約の強制による効果：パラメータの直交性を強制することが、継続学習時の破滅的忘却（Catastrophic Forgetting）軽減に有効な新しいアプローチとなる可能性"
+      ]
+    }
+  },
+  {
+    "title": "Tesseract Mindflow: Synthaesthetic Robotic Painting via Shared Autonomy to Restore Creative Agency for Diverse Abilities",
+    "link": "https://arxiv.org/abs/2612.31897",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "embodied AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:06:45",
+    "ai_summary": {
+      "title_ja": "テッセラクト・マインドフロー：共有自律性を介したシンセスティック・ロボット絵画による多様な能力への創造的エージェンシーの復元",
+      "summary": "本研究は脳-ロボット・インターフェース(BRI)の帯域幅制限の課題を、軽量EEGセンシング、共有自律ロボティクス、生成AIを統合したシンセスティックBCIフレームワークで解決する。重度の運動障害者向けに、実用的な4チャネルEEGベースのMuse 2アーキテクチャを採用し、高精度な神経信号デコーディングではなく実用的なアプローチで創造的表現を実現する。ロボティクスアート研究の複数年の成果に基づき、神経・生理学的相互作用を通じた芸術的実行を可能にする。",
+      "insights": [
+        "低帯域幅EEG信号の制限を共有自律性によって補完する設計哲学は、非侵襲型BCIの実装可能性を大幅に向上させる",
+        "生成AIとロボット実行を統合することで、ユーザーの意図を高次元ロボット制御空間にマッピングする新たなパラダイムを創出",
+        "身体能力の多様性に対応する創造的エージェンシーの復元は、BCIの医療応用から自己表現・QOL向上への応用転換を示唆"
+      ]
+    }
+  },
+  {
+    "title": "STAGE: Scaling Task-Specific LoRA Generation from Few-Shot Examples",
+    "link": "https://arxiv.org/abs/2612.32024",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:06:51",
+    "ai_summary": {
+      "title_ja": "STAGE: 少数例からのタスク固有LoRA生成のスケーリング",
+      "summary": "本研究は、事前学習済みモデルの適応コストを削減するパラメータ効率的ファインチューニングにおいて、以前最適化されたタスクアダプターから少数例を用いて新しいアダプターを直接生成する手法STAGEを提案している。Flow Matchingを用いたこの条件付きフレームワークは、デプロイ時にモデルの勾配計算を不要とし、SVD因子分解により元のLoRA因子の曖昧性を低減させる。画像分類タスクで最大100,000個のアダプターを構築し、スケーラビリティを実証している。",
+      "insights": [
+        "少数例からのアダプター生成により、タスクごとの勾配ベース最適化プロセスを不要にでき、推論時の計算コスト削減が実現可能",
+        "SVD因子分解によるLoRA表現の改善は、条件付き生成モデルの学習安定性と精度向上に貢献する可能性",
+        "大規模なアダプターデータセット（100,000+）の構築により、機械学習モデルの汎用化と急速なタスク適応が産業応用（エッジデバイス、マルチテナントシステム）で実現可能になる"
+      ]
+    }
+  },
+  {
+    "title": "Code2Anything: Agent Harness and World Model Co-Evolution",
+    "link": "https://arxiv.org/abs/2612.32888",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:06:56",
+    "ai_summary": {
+      "title_ja": "Code2Anything: エージェント・ハーネスと世界モデルの共進化",
+      "summary": "本研究は、実行可能なコードで世界モデルを表現し、エージェント・ハーネス（観測・行動制御システム）との相互作用を通じて両者が段階的に進化する仕組みを検討しています。観測と予測の乖離が生じた際に、世界モデルと行動手続きのどちらを修正すべきかを判断し、実行可能コード、学習パラメータ、外部メモリに変更を保持することで、継続的な改善を実現します。",
+      "insights": [
+        "エージェントの信念と行動を明示的に分離し、両者の修正プロセスを独立して管理することで、ロボットの学習効率と解釈可能性を向上させる新しいアーキテクチャ",
+        "実行可能な世界モデルにより、シミュレーション環境の生成から状態遷移予測まで統一的に扱え、sim-to-realギャップの閉鎖に応用可能",
+        "機械学習と記号的推論を融合させ、コード修正履歴という外部メモリを活用することで、物理的AIシステムの長期的な適応と説明責任の実現を推進"
+      ]
+    }
+  },
+  {
+    "title": "Can Human-Human and Human-Robot Conversation Share a Brain Encoding Model?",
+    "link": "https://arxiv.org/abs/2612.34518",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:01",
+    "ai_summary": {
+      "title_ja": "人間同士と人間ロボット間の会話は共通の脳エンコーディングモデルを共有できるか?",
+      "summary": "本研究は、脳画像計測(fMRI)を用いて人間同士の会話と人間ロボット間の会話時の脳活動パターンを比較し、TRIBE型マルチモーダル脳エンコーディングモデルがどちらのシナリオに適用可能かを検証した。70名の参加者を対象に、スクリプト型ロボットと自然な動作を伴うテレオペレーションロボット(Furhatプラットフォーム)の2条件で実験を実施し、エンコーディングモデルの転移可能性を評価した。これにより、HRI研究において従来の主観的・行動的測定に代わる客観的な神経科学的指標の活用が示唆された。",
+      "insights": [
+        "脳エンコーディングモデルはHRI評価の客観的手法として機能し、ユーザー体験の連続的な神経学的シグナルを捉えることで、従来の主観評価の限界を補完できる可能性がある",
+        "ロボットの動作自然性(スクリプト型vs.テレオペレーション型)は脳活動パターンに差異をもたらす可能性があり、ロボット設計の認知的影響を定量化できる神経科学的基盤が構築される",
+        "マルチモーダル入力(音声・映像・身体動作)の脳エンコーディングが確立されれば、より自然で効果的なHRI設計原則の開発と、ロボット相互作用の個人差の神経的基礎の解明が加速する可能性がある"
+      ]
+    }
+  },
+  {
+    "title": "Formal Theorem Proving with Lean World Models",
+    "link": "https://arxiv.org/abs/2612.34760",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:08",
+    "ai_summary": {
+      "title_ja": "Leanワールドモデルを用いた形式定理証明",
+      "summary": "本研究は、神経定理証明器がLeanの目標状態とエラーメッセージを予測する「Leanワールドモデル」を提案し、大規模言語モデルの教示ではなくLeanのフィードバックから直接推論を学習する手法を開発した。エラー予測機能により証明内での自己修復が可能になり、4Bおよび8BのQwen3モデルを教師あり微調整と強化学習(GRPO)で訓練して標準的な証明器と比較した。",
+      "insights": [
+        "オープンループ型証明器の限界克服：中間的なLeanの状態観測を組み込むことで、証誤的な仮定による失敗を回避し、ループ内での段階的な検証が可能になる",
+        "LLM蒸留からの独立性：外部の大規模モデルに依存せず、Leanの実フィードバックから直接形式的推論を学習することで、証明システムとの密結合度が向上し、スケーラビリティが改善される",
+        "自己修復メカニズムの実装：エラー予測と診断を同一の応答内で行う設計により、定理証明タスクにおける人間のような試行錯誤型問題解決プロセスをAIに実装できる可能性を示唆している"
+      ]
+    }
+  },
+  {
+    "title": "NetPilot: A Tool-Augmented LLM Agent for Gate-Level Netlist Analysis and Transformation",
+    "link": "https://arxiv.org/abs/2612.35246",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:13",
+    "ai_summary": {
+      "title_ja": "NetPilot: ゲートレベルネットリスト解析・変換のためのツール拡張LLMエージェント",
+      "summary": "本研究は、大規模言語モデル(LLM)を電子設計自動化(EDA)タスクに適用するため、インテント認識ツールルーティング、適応的なタスク計画、構造化エビデンス管理を統合したエージェントフレームワークを提案しています。このアプローチにより、自然言語指令をゲートレベルネットリストの解析・変換操作に変換し、LLMの推論能力と決定論的な回路解析・合成ツールを組み合わせることを実現しています。",
+      "insights": [
+        "LLMベースのエージェントがEDA領域に本格展開可能となり、複雑な回路設計タスクの自動化が加速する可能性",
+        "マルチステップの複雑な指令実行とツール間の依存関係管理が、ロボティクス・フィジカルAIと同様の課題であり、LLMの実装可能性を示唆",
+        "自然言語インターフェースによるEDA操作の民主化により、設計者の生産性向上と設計サイクル短縮が期待される"
+      ]
+    }
+  },
+  {
+    "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+    "link": "https://arxiv.org/abs/2612.35255",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "LoopSync: Kinematics-Aligned Retrieval and Zero-Leakage KV Attention for Persistent Video World Models",
+    "link": "https://arxiv.org/abs/2612.35269",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Do World Models Simulate Time Internally?",
+    "link": "https://arxiv.org/abs/2612.35304",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "ADP: Activation-Driven Neuron Pruning",
+    "link": "https://arxiv.org/abs/2612.35343",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "You Only Dream Once: Checking Where Imagination Errors Differ in World-Model Planning",
+    "link": "https://arxiv.org/abs/2612.35444",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Scaling Embodiments for Robot Manipulation",
+    "link": "https://arxiv.org/abs/2612.31577",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "FLaME: Grounding Large Language Models for Embodied Reasoning of Spatial Processes",
+    "link": "https://arxiv.org/abs/2612.31692",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "EgoChem: Egocentric Video Dataset and Benchmark for Real-World Chemical Experiment Understanding",
+    "link": "https://arxiv.org/abs/2612.32243",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "CLV-ID: Cross-Lingual Verification for Detecting AI-Generated Text Forgeries in Multilingual Identity Documents",
+    "link": "https://arxiv.org/abs/2612.32357",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Anomaly detection using a lite PatchCore for mobile robotic industrial application",
+    "link": "https://arxiv.org/abs/2612.32391",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "autonomous robot"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Caladan: Multimodal 3D World Generation",
+    "link": "https://arxiv.org/abs/2612.32502",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Counterfactual Recoverability of Frozen Vision-Language-Action Policies under Delayed Language Instructions",
+    "link": "https://arxiv.org/abs/2612.32650",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "WBC-Agent: Scaling Self-Improving Agents for Humanoid Whole-Body Control",
+    "link": "https://arxiv.org/abs/2612.32725",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "How World Models Misjudge Actions: A Case Study of LeWM",
+    "link": "https://arxiv.org/abs/2612.32755",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "WhereNext: A Benchmark for Question-Guided 6-DoF Viewpoint Prediction",
+    "link": "https://arxiv.org/abs/2612.32770",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Mind the Space: Benchmarking Spatial State Evolution in Video World Models",
+    "link": "https://arxiv.org/abs/2612.32905",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Free-RUA: Training-Free Robotic Manipulation via Action-Conditioned 3D Grounding",
+    "link": "https://arxiv.org/abs/2612.32974",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Colluding Under Peer Pressure: Corrupting and Admonishing Influence in Small Multi-Agent LLM Swarms",
+    "link": "https://arxiv.org/abs/2612.33157",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Multiplexer: Shaping Web Agents as Standing Information Needs Evolve",
+    "link": "https://arxiv.org/abs/2612.33723",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Scaling Robotic Problem Solving Agents through RL in Programmable Physical Worlds",
+    "link": "https://arxiv.org/abs/2612.33800",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "The Geometry of Identity: Geometry-Anchored Instance Segmentation for Every Gaussian",
+    "link": "https://arxiv.org/abs/2612.33904",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+    "link": "https://arxiv.org/abs/2612.33998",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Data Flywheel"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "VS-Code Bench: Evaluating Coding Agents as General-Purpose Visual Problem Solvers",
+    "link": "https://arxiv.org/abs/2612.34255",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "StateVLA: Persistent 3D State Learning for Geometry-Grounded Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.34336",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Moonwalk: Recursive Backward Suffix Grafting in a Frozen Visual World Model",
+    "link": "https://arxiv.org/abs/2612.34362",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Bidirectional Latent World Models",
+    "link": "https://arxiv.org/abs/2612.34388",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Unisis: AI Agent for Embodied Intelligence that Enables Simulation, Rendering, Synthesis, Learning, Validation, and Deployment",
+    "link": "https://arxiv.org/abs/2612.34431",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "When Does Looking Help? Measuring Visuomotor Policies Against a Blind Floor",
+    "link": "https://arxiv.org/abs/2612.34519",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "UDA: Universal Dynamics Alignment for Humanoid Loco-Manipulation",
+    "link": "https://arxiv.org/abs/2612.34636",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Do World Models Help Vision Language Models Anticipate Driving Risks",
+    "link": "https://arxiv.org/abs/2612.34715",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "LiveRUA: Towards Real-Time, Physically Interactive Robot-Use Agents",
+    "link": "https://arxiv.org/abs/2612.34811",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "PILOT: Parallel Domain Critics for Efficient Online Multitask Reinforcement Learning across Robots",
+    "link": "https://arxiv.org/abs/2612.34892",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Observing and Steering Affordance in VLA Hidden States for Spatial Robustness",
+    "link": "https://arxiv.org/abs/2612.35018",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Closer is not always better: evaluating latent predictions for video world models",
+    "link": "https://arxiv.org/abs/2612.35131",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "SafeRobo: Real-World Data for Training Generalist Robots in Safe Manipulation",
+    "link": "https://arxiv.org/abs/2612.35137",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "A Cross-Embodiment Agent for Humanoid Loco-Manipulation",
+    "link": "https://arxiv.org/abs/2612.35138",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Autonomous Agentic Learning of Manipulation Skills from a Single Teleoperation Demonstration",
+    "link": "https://arxiv.org/abs/2612.35284",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Language-Reasoning JEPA: A Latent World Model for Planning over Language",
+    "link": "https://arxiv.org/abs/2612.35332",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "DexWLA: Scaling Embodied Foundation Models for Agentic Dexterous Manipulation",
+    "link": "https://arxiv.org/abs/2612.35449",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "robotics",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Atlas: Persistent Spatial Memory for Map-Grounded World Generation",
+    "link": "https://arxiv.org/abs/2612.35528",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "RoboSafe: Safeguarding Embodied Agents via Executable Safety Logic",
+    "link": "https://arxiv.org/abs/2512.21220",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Shepherd: Enabling Programmable Meta-Agents via Reversible Agentic Execution Traces",
+    "link": "https://arxiv.org/abs/2605.10913",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "GAUGE: A Measurement-Grounded Benchmark for Physical Fidelity in Simulation Engines and Video World Models",
+    "link": "https://arxiv.org/abs/2608.05948",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "World Modeling in Transformers",
+    "link": "https://arxiv.org/abs/2609.21748",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Beyond Scripted Search: Sample-Efficient Reward Discovery via Agentic Black-box Optimization",
+    "link": "https://arxiv.org/abs/2609.32394",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "WorldAgent: Toward Executable and Event-Driven Interactive Worlds",
+    "link": "https://arxiv.org/abs/2609.32692",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "$\\Psi$-0.6: Adaptive Streams of Thought in a Unified Vision-Language World Model",
+    "link": "https://arxiv.org/abs/2610.32177",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Advances in Neural Optimal Transport",
+    "link": "https://arxiv.org/abs/2612.12713",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Thinker-RSI: A Self-Improving Agentic Harness for Humanoid Robot",
+    "link": "https://arxiv.org/abs/2612.18668",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Toy Challenge: How Well Have Visual Agents Mastered Basic Action Abilities?",
+    "link": "https://arxiv.org/abs/2612.26079",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "MosaicPFN: Behavioral Operator Tables for Agent World Modeling",
+    "link": "https://arxiv.org/abs/2612.28765",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "ContextVLA: Vision-Language-Action Model with Amortized Multi-Frame Context",
+    "link": "https://arxiv.org/abs/2510.04246",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Toward Autonomous Soft Robotic Endovascular Navigation via Imitation Learning",
+    "link": "https://arxiv.org/abs/2510.09497",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "MatterDoor: Sampling Zero-shot Spatio-semantic Priors using Generative Models",
+    "link": "https://arxiv.org/abs/2510.11014",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "autonomous robot"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Spectral Representation-based Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2512.15036",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "When Dynamics Shift, Robust Task Inference Wins: Offline Imitation Learning with Behavior Foundation Models Revisited",
+    "link": "https://arxiv.org/abs/2605.17017",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Recursive Flow Matching",
+    "link": "https://arxiv.org/abs/2605.26535",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "RobotValues: Evaluating Household Robots When Human Values Conflict",
+    "link": "https://arxiv.org/abs/2606.03312",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "MagicSim: A Path to Infinite Data for Embodied AI",
+    "link": "https://arxiv.org/abs/2606.17511",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "embodied AI",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Taming Generative Control Policies for Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2607.10369",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning Simple Test-Time Environments for LLM Web Agents",
+    "link": "https://arxiv.org/abs/2608.29305",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Compositional Generalization"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Aligning Multi-Trajectory Supervision with Policy Optimization for VLA Driving",
+    "link": "https://arxiv.org/abs/2608.30122",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "FLARE: Flow Matching with Local Axis-Angle Representations for Stochastic Micromagnetic Evolution",
+    "link": "https://arxiv.org/abs/2609.34070",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "GroundingPI: A Grounding Foundation Model towards Physical Intelligence with Visual Primitives",
+    "link": "https://arxiv.org/abs/2609.39601",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "EigenDEXplore: Structured Exploration for Dexterous Manipulation with Human Priors",
+    "link": "https://arxiv.org/abs/2610.07681",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Higher-Order Action Supervision Makes A Strong Policy Class",
+    "link": "https://arxiv.org/abs/2610.11175",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning",
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "AffectWorld: Benchmarking Emotion-Driven Future World Prediction",
+    "link": "https://arxiv.org/abs/2610.18305",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "In-Context Adapter Generation for Compositional Generalization in Large Audio Language Models",
+    "link": "https://arxiv.org/abs/2610.34413",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Compositional Generalization"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Learning Quality-Controllable Robot Policies with Iterative Hindsight Relabeling",
+    "link": "https://arxiv.org/abs/2610.37393",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "How Many Exposures Does a World Model Need? Learning Mechanics in Unseen Games at Test Time",
+    "link": "https://arxiv.org/abs/2611.12324",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Curie's Jarvis: Autonomous Robotic Chemistry Experiments from Printed Protocols",
+    "link": "https://arxiv.org/abs/2611.13251",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "autonomous robot"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Testing World Models on Actions They Have Never Seen: Evidence from Stores, a Clinic and Carts",
+    "link": "https://arxiv.org/abs/2611.22537",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Less Fusion, Same Action: Revisiting Redundant Connectivity in Mixture-of-Transformer based Robot Policy Models",
+    "link": "https://arxiv.org/abs/2611.37247",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "STRING: A Schema-Thinking Robot Agent That Learns from Embodied Experience in a Multiphysics World",
+    "link": "https://arxiv.org/abs/2611.39251",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Teleoperation",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Adapting Vision-Language-Action Policies to Moving Objects with Kinematic Residuals",
+    "link": "https://arxiv.org/abs/2611.41679",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "FastCWM: Streaming Code World Models That Learn from Their Own Renders",
+    "link": "https://arxiv.org/abs/2612.01144",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "AtomHarness: Atomic-Level Harnessing for Efficient Robot-Use Agents",
+    "link": "https://arxiv.org/abs/2612.22959",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "FleetAlign: Aligning Embodied Multi-Agent Systems against Compounding Gray Failure",
+    "link": "https://arxiv.org/abs/2612.23083",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Smoke Before Fire: Sequential VLA Failure Detection for Timely Robot-Use Agent Intervention",
+    "link": "https://arxiv.org/abs/2612.24820",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Nambu World Model with Volume Preservation",
+    "link": "https://arxiv.org/abs/2612.28314",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "RoPlay: Scaling Imitation Learning Creates Human-Like Agents in Multiplayer 3D Environments",
+    "link": "https://arxiv.org/abs/2612.29176",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
+    "title": "Factored Q-Chunking",
+    "link": "https://arxiv.org/abs/2612.30343",
+    "published": "Tue, 22 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-22 19:07:18",
+    "ai_summary": null
+  },
+  {
     "title": "Googleの「Antigravity」にスマホ版登場　クラウドでエージェント実行、ローカルマシンの遠隔操作も",
     "link": "https://www.itmedia.co.jp/aiplus/article/2612/22/2000004270/",
     "published": "Tue, 22 Dec 2026 09:05:35 +0900",
