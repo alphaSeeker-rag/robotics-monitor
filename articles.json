@@ -1,5 +1,135 @@
 [
   {
+    "title": "The Top 5 Robotics Stories of 2026",
+    "link": "https://spectrum.ieee.org/top-robots-stories-2026",
+    "published": "Wed, 23 Dec 2026 15:00:02 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "IEEE Spectrum",
+    "flag": "US",
+    "detected_at": "2026-12-23 18:55:23",
+    "ai_summary": {
+      "title_ja": "2026年ロボティクス業界トップ5ニュース",
+      "summary": "2026年のロボティクス産業は、2024-2025年の過度な誇大広告への反動として、より現実的で実用的なアプローチへシフトした。ヒューマノイドロボットが万能ソリューションになるという楽観的な予測から、ターゲット化された具体的応用へと焦点が移行している。今後は、ロボティクス企業に対してより厳密な検証と現実的な成果が求められる傾向が強まると予想される。",
+      "insights": [
+        "市場の成熟化：過度な期待値の調整により、ロボティクス企業は不適切な用途への無理な応用から撤退し、真に適した分野への集中が進む可能性",
+        "ハイプサイクルからの脱却：2024-2025年の過度な投機的資金流入から一転、より慎重で検証的な投資姿勢が定着しつつある",
+        "実用性重視への転換：汎用ロボット実現の遠い未来より、特定タスク向けの実装可能なソリューション開発に産業資源がシフト"
+      ]
+    }
+  },
+  {
+    "title": "みずほも「iOS 18未満」の対応終了へ　不正送金対策、3メガそろって「iOS更新」求める",
+    "link": "https://www.itmedia.co.jp/news/article/2612/23/2000004331/",
+    "published": "Wed, 23 Dec 2026 14:16:15 +0900",
+    "keywords": [
+      "遠隔操作"
+    ],
+    "source": "ITmedia NEWS",
+    "flag": "JP",
+    "detected_at": "2026-12-23 18:55:29",
+    "ai_summary": null
+  },
+  {
+    "title": "実用化が進む船舶のクルーズコントロール／DNPとアトムが国産ヒューマノイドで協業",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/23/news058.html",
+    "published": "Wed, 23 Dec 2026 10:30:00 +0900",
+    "keywords": [
+      "ヒューマノイド"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-23 18:55:30",
+    "ai_summary": null
+  },
+  {
+    "title": "1枚の画像から3D世界を生成するAI「Martel」が登場、動画ではなく立方体の集まりとして世界を表現",
+    "link": "https://gigazine.net/news/20261223-martel/",
+    "published": "Wed, 23 Dec 2026 15:51:00 +0900",
+    "keywords": [
+      "世界モデル"
+    ],
+    "source": "GIGAZINE",
+    "flag": "JP",
+    "detected_at": "2026-12-23 18:55:31",
+    "ai_summary": null
+  },
+  {
+    "title": "ソフトバンクと大和ハウス、建設業界特化フィジカルAIで協業",
+    "link": "https://japan.zdnet.com/article/35256863/",
+    "published": "",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ZDNet",
+    "flag": "JP",
+    "detected_at": "2026-12-23 18:55:32",
+    "ai_summary": null
+  },
+  {
+    "title": "中 AI2로보틱스, HKC와 1000억 규모 공급 계약 체결",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50251",
+    "published": "2026-12-24 01:59:44",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-23 18:55:32",
+    "ai_summary": {
+      "title_ja": "AI2ロボティクス、HKCと100億円規模の供給契約を締結",
+      "summary": "中国の人型ロボット企業AI2ロボティクスが、ディスプレイ大手HKCと3年間で1000台を供給する約100億円規模の大型契約を締結した。この受注は米モルガン・スタンレーから「世界的な生産性ロボット受注の最大規模」と評価されている。AI2ロボティクスは標準化されたシステムを複数のディスプレイ企業に展開する計画である。",
+      "insights": [
+        "ディスプレイ製造業界での産業用ロボット導入が急速に加速しており、単一案件で1000台規模の大型受注が成立する市場成熟度に達している",
+        "中国の人型ロボット企業が標準化されたソリューションにより複数顧客への展開を実現でき、スケーラビリティの高いビジネスモデルが確立されている",
+        "生産性ロボット市場において、特定産業向けの垂直統合型アプローチが大型受注獲得の鍵となり、今後の企業戦略トレンドを示唆している"
+      ]
+    }
+  },
+  {
+    "title": "Booster Robotics Opens Presale for BOOSTER 1 Home Companion Humanoid Robot",
+    "link": "https://pandaily.com/booster-robotics-booster-1-home-companion-humanoid-robot-presale",
+    "published": "Wed, 23 Dec 2026 06:58:04 GMT",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-23 18:55:37",
+    "ai_summary": {
+      "title_ja": "Booster Robotics、BOOSTER 1ホームコンパニオン型ヒューマノイドロボットのプレセール開始",
+      "summary": "Booster Roboticsは、身長95cm・重量15kg、23自由度を備えたホームコンパニオン型ヒューマノイドロボット「BOOSTER 1」のプレセールを開始しました。99人民元のデポジットで4,099人民元相当となり、正式な販売価格はまだ発表されていません。",
+      "insights": [
+        "軽量・コンパクト設計(15kg)により、家庭環境への設置・操作が容易で、消費者向けロボット市場への参入戦略が明確",
+        "23自由度の関節構成により、日常生活のタスク(物の把持、身体動作など)を実行可能な実用性を備えた設計",
+        "プレセール方式による資金調達と市場検証を通じて、正式販売前に需要喚起と顧客フィードバック収集を実施"
+      ]
+    }
+  },
+  {
+    "title": "Tencent launches Hy World 3 to turn images into editable 3D worlds",
+    "link": "https://technode.com/2026/12/23/tencent-launches-hy-world-3-to-turn-images-into-editable-3d-worlds/",
+    "published": "Wed, 23 Dec 2026 08:25:14 +0000",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-23 18:55:43",
+    "ai_summary": {
+      "title_ja": "テンセント、画像を編集可能な3D世界に変換する「Hy World 3」を発表",
+      "summary": "テンセントが発表した「Hy World 3」は、テキスト、単一画像、複数参照画像、またはパノラマ写真から探索・編集可能な3D環境を生成するAI世界モデルである。AIエージェントがシーンを個別コンポーネントに分解し、3Dアセットを置換することで、ユーザーが生成された環境を直感的に操作できる。このモデルは3Dコンテンツ生成の自動化と民主化を実現する次世代のAIツールとして位置づけられている。",
+      "insights": [
+        "生成型AIが2D画像から3D環境への変換を自動化することで、3Dコンテンツ制作の敷居が低下し、メタバース・ゲーム・建築可視化産業における制作効率が大幅に向上する可能性がある",
+        "AIエージェントによるシーン分解と資産操作機能により、ユーザーが専門的な3D編集スキルなしに複雑な3D世界をカスタマイズできる点が、プロシューマー向けのツール市場を創出する",
+        "テンセント等の大手テック企業による世界モデル開発競争が加速し、フィジカルAI・ロボティクス分野でのシミュレーション環境構築やトレーニングデータ生成への応用が期待される"
+      ]
+    }
+  },
+  {
     "title": "なぜ印刷のDNPが国産ヒューマノイドに　出版／車載のノウハウはどこで生きるか",
     "link": "https://monoist.itmedia.co.jp/mn/articles/2612/23/news011.html",
     "published": "Wed, 23 Dec 2026 06:00:00 +0900",
