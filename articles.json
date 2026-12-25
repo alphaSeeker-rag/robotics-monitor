@@ -1,5 +1,45 @@
 [
   {
+    "title": "Light Origins Unveils LightManip-0, a Generalist Manipulation Model for Cross-Embodiment Robots",
+    "link": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
+    "published": "Fri, 25 Dec 2026 06:54:11 GMT",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-25 18:38:03",
+    "ai_summary": {
+      "title_ja": "Light Origins、クロスエンボディメント対応ロボット向け汎用操作モデル「LightManip-0」を発表",
+      "summary": "Light Originsが、推論と離散的アクションを単一の自己回帰ストリーム内で結合する汎用操作モデル「LightManip-0」を発表しました。このモデルは複数のロボット形態（エンボディメント）に対応し、異なるロボットプラットフォーム間での操作スキルの転移を実現します。",
+      "insights": [
+        "複数のロボット形態に対応する汎用モデルの実現により、ロボット開発の標準化と効率化が進展する可能性",
+        "推論と行動を統一した自己回帰アーキテクチャにより、ロボットの意思決定と操作の一貫性が向上",
+        "クロスエンボディメント対応により、異なるハードウェアプラットフォーム間での学習データの流用性が高まり、AI学習コストの削減に貢献"
+      ]
+    }
+  },
+  {
+    "title": "HPC-AI Tech's Colossal-AI Completes End-to-End World Model Training Pipeline on Huawei Ascend",
+    "link": "https://pandaily.com/hpc-ai-tech-colossal-ai-world-model-training-pipeline-huawei-ascend",
+    "published": "Fri, 25 Dec 2026 01:52:11 GMT",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-25 18:38:06",
+    "ai_summary": {
+      "title_ja": "HPC-AI Tech、Huawei Ascendで世界モデルの学習パイプライン完成を発表",
+      "summary": "HPC-AI TechとHuaweiが、Ascend Atlas 800T A2クラスタ上で動作する、オープンソースの世界モデル学習・評価パイプライン「Colossal-AI」を共同開発した。このパイプラインは1.48倍の効率向上を実現し、物理AIと大規模言語モデルの統合を加速させる。",
+      "insights": [
+        "Huawei Ascendなど非NVIDIA系チップでの大規模AI学習の実現可能性が実証され、AIチップの多極化が進展",
+        "世界モデル（環境シミュレーション）のエンドツーエンド学習パイプラインの提供により、ロボティクスAIの開発効率が大幅に向上",
+        "オープンソース化による業界標準化と、地政学的リスク軽減を背景とした中国のAI基盤整備戦略の一環"
+      ]
+    }
+  },
+  {
     "title": "“半導体ハーモニー”を東京でも　東北大と三井不動産が都心に共用試作拠点",
     "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news057.html",
     "published": "Fri, 25 Dec 2026 07:30:00 +0900",
