@@ -1,5 +1,353 @@
 [
   {
+    "title": "“半導体ハーモニー”を東京でも　東北大と三井不動産が都心に共用試作拠点",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news057.html",
+    "published": "Fri, 25 Dec 2026 07:30:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-25 01:01:38",
+    "ai_summary": null
+  },
+  {
+    "title": "ドローンも治具も衣装も、用途で広がる3Dプリンタの可能性",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/25/news049.html",
+    "published": "Fri, 25 Dec 2026 06:00:00 +0900",
+    "keywords": [
+      "ロボティクス"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-25 01:01:38",
+    "ai_summary": null
+  },
+  {
+    "title": "KDA: Kernel Design Agents",
+    "link": "https://arxiv.org/abs/2612.38337",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:01:47",
+    "ai_summary": {
+      "title_ja": "KDA：カーネル設計エージェント",
+      "summary": "Kernel Design Agents (KDA)は、コーディングAIエージェントがGPUカーネルを自動最適化する再帰的改善ループを実現するシステムです。実際のワークロードを実行可能なタスク契約に変換し、共有GPUスケジューラと隔離された評価システムを通じて効率化します。ハードウェア知識と自動化されたPythonワークフローにより、エンジニアが重要な意思決定に集中できる環境を構築しています。",
+      "insights": [
+        "AIエージェント自身が推論を加速するGPUカーネルを最適化する自己改善ループにより、トークン生成速度とコンピュート効率の相乗効果が実現可能",
+        "実装よりも仕様定義と評価が重要という生産環境の知見に基づき、実行可能なタスク契約と隔離された検証システムにより品質と安全性を確保",
+        "ハードウェア専門知識とプロファイリングスキルがAIコーディングエージェントの複雑カーネル最適化能力を向上させ、GPU世代間での転移が可能であることを示唆"
+      ]
+    }
+  },
+  {
+    "title": "Trust Region Q-Adjoint Matching on Product Manifolds for Genarative Reinforcement Learning",
+    "link": "https://arxiv.org/abs/2612.38580",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:01:51",
+    "ai_summary": {
+      "title_ja": "生成強化学習のための積多様体上の信頼領域Q随伴マッチング",
+      "summary": "本研究は、ビジョン言語行動ポリシーが回転群上でエンドエフェクタの回転を直接学習できるRiemannianフロー マッチングを、強化学習によって改善する手法を提案しています。ユークリッド空間と3次元回転群の積に対して信頼領域Q随伴マッチングを拡張し、Lieブラケットを通じてフレーム運動を考慮した調整されたアジョイント法を導出しました。この手法により、ロボット制御における複雑な回転動作の学習と最適化が可能になります。",
+      "insights": [
+        "ロボットの回転制御をRiemannian多様体上で直接学習することで、ジンバルロック問題を回避し、より堅牢な3D姿勢制御が実現可能",
+        "信頼領域Q学習と幾何学的な随伴法の融合により、強化学習の収束性を保証しながらロボット政策の最適化が達成可能",
+        "積多様体上での確率経路設計（ガウス分布と熱核パスの結合）により、訓練時と推論時のギャップを削減し、実ロボット適用の安定性が向上"
+      ]
+    }
+  },
+  {
+    "title": "ERP-JEPA: A Latent World Model for Planning in Enterprise Software",
+    "link": "https://arxiv.org/abs/2612.38630",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:01:56",
+    "ai_summary": {
+      "title_ja": "ERP-JEPA: エンタープライズソフトウェア計画のための潜在世界モデル",
+      "summary": "エンタープライズリソースプランニング(ERP)ソフトウェアの隠れた状態を予測する行動条件付き結合埋め込み世界モデル「ERP-JEPA」を提案。ERPNextから218,509個のトランジションを含む初の公開データセット「ERP-200k」をリリースし、GUIアクションと隠れた業務状態を対応させた。テキスト生成なしでページと数据库の潜在変数を予測することで、エンタープライズシステムの計画タスクに対応。",
+      "insights": [
+        "エンタープライズシステムにおける視覚的状態と隠れた業務状態の二重予測は、フィジカルAIの世界モデル設計における重要な課題であり、実務システムの複雑性を示唆している",
+        "テキスト生成を排除した潜在空間での予測アプローチは、エンタープライズシステムのようなドメイン固有タスクにおいて効率的な計画を実現する可能性を示唆している",
+        "業務データベースとGUIアクションのペアリングされた大規模データセット公開は、エンタープライズAIの学術研究と実装の促進に向けた基盤を提供している"
+      ]
+    }
+  },
+  {
+    "title": "Multivac-RSI: Enabling General Recursive Self-Improvement with a Unified Loop and Gate",
+    "link": "https://arxiv.org/abs/2612.39353",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:01",
+    "ai_summary": {
+      "title_ja": "Multivac-RSI: 統一ループとゲートを用いた汎用再帰的自己改善の実現",
+      "summary": "Multivac-RSIは、任意のオブジェクトを多様な目標へ進化させるための汎用再帰的自己改善プラットフォームである。統一ループにより進化アルゴリズムの柔軟な構成と動的書き換えが可能であり、エージェントが自身の改善方法を反復的に改善できる。統一ゲートはCPU、GPU、KVM、コンテナ、3Dシミュレータなどの異種デバイス間での安全な実行と信頼性の高い評価を実現する。",
+      "insights": [
+        "再帰的自己改善ループの実装により、AIシステムが自身のアルゴリズムを継続的に最適化できる自律進化型アーキテクチャが実現可能",
+        "マルチモーダル（テキスト・画像・動画・音声）および異種ハードウェア環境への対応により、ロボティクス・フィジカルAIの実装における汎用プラットフォームとしての応用価値が高い",
+        "統一ゲートによる標準化インターフェースは、安全性と信頼性を担保しながら多様なAIシステムの実験・評価を効率化する基盤技術として産業展開が期待される"
+      ]
+    }
+  },
+  {
+    "title": "Safety and KV Compression Do Not Couple: Harmfulness-Refusal-Guided Token Deletion against Jailbreaks",
+    "link": "https://arxiv.org/abs/2612.37759",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:05",
+    "ai_summary": {
+      "title_ja": "安全性とKV圧縮は相関しない：有害性-拒否誘導トークン削除によるジェイルブレイク対策",
+      "summary": "KV-キャッシュ圧縮をジェイルブレイク防御に応用する既存手法は、注意メカニズムの重要度ランキングと鍵空間の幾何学的性質が安全決定に貢献できるという前提に基づいている。本研究は、テスト対象モデルにおいて安全性とKV圧縮が相関しないことを実証し、注意度ベースのトークン重要度は有害性や拒否と無相関であり、鍵投影空間に拒否を媒介する因果的方向が存在しないことを示した。モデルは有害なリクエストを識別してから拒否応答を生成する「有害性-拒否軌跡」が存在することを発見した。",
+      "insights": [
+        "既存のKV圧縮ベース防御手法（RobustKV、AnchorKV）は理論的前提が妥当でなく、注意メカニズムの重要度ランキングと有害性判定が独立していることが明らかになった",
+        "言語モデルの安全性決定メカニズムは単一の埋め込み空間の幾何学的特性では説明できず、より複雑な多層的な信号処理プロセスが関与していることが示唆される",
+        "ジェイルブレイク防御の実装には、トークン削除ではなく有害性シグナルと拒否シグナルの時間的・論理的関係を考慮した設計が必要であることが示唆される"
+      ]
+    }
+  },
+  {
+    "title": "Emergence of a minimal world model in model-free agents -- shaped by the body it helps regulate",
+    "link": "https://arxiv.org/abs/2612.37772",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:10",
+    "ai_summary": {
+      "title_ja": "モデルフリーエージェントにおける最小限の世界モデルの出現――それが調節するボディによって形成される",
+      "summary": "本研究では、ホメオスタシス報酬下で部分観測マルチエージェント環境で訓練されたモデルフリー強化学習エージェントが、自発的に身体状態、位置、経路、資源位置を統合した内部表現を発達させることを実証した。ニューラルネットワーク状態の編集実験により、エージェントが記号的な世界モデル（水源の記憶など）と身体信号（渇き）を組み合わせて行動制御していることを明らかにした。",
+      "insights": [
+        "モデルフリーRL環境でも、エージェントは自発的に外界モデルと内部状態統合表現を獲得する――従来のモデルベース学習の前提を覆す発見",
+        "身体制約（homeostatic regulation）が世界モデル形成の主要ドライバー――ロボティクスにおける生体模倣型制御アーキテクチャ設計の新視点",
+        "ニューラル回路の プローブ・編集手法がAIの解釈可能性向上に有効――エージェント内部の因果的役割分析により、安全性検証やデバッグが可能に"
+      ]
+    }
+  },
+  {
+    "title": "2CWAIL: Disentangling Suboptimality from Dynamics Mismatch in Cross-Domain Imitation Learning",
+    "link": "https://arxiv.org/abs/2612.38318",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:15",
+    "ai_summary": {
+      "title_ja": "2CWAIL: クロスドメイン模倣学習における準最適性とダイナミクスミスマッチの分離",
+      "summary": "本研究は、非最適で行動ラベルなしの異なるドメイン由来のデモンストレーションから学習する模倣学習問題に対処している。提案手法2CWAILは、サイクル一貫性を持つ潜在空間アライメント、信頼度重み付け、ターゲット互換性シグナルの3つの要素を組み合わせ、ドメイン間のダイナミクス差異と準最適性を同時に分離できる統一フレームワークを実現している。",
+      "insights": [
+        "既存の信頼度ベース手法は情報源品質のみに依存するが、2CWAILはターゲット互換性シグナルを追加することでドメイン適応性を向上させている",
+        "ペアデータなしでサイクル一貫性を利用した潜在空間アライメントにより、実世界ロボティクス応用での高コストなペアリング作業を削減可能",
+        "準最適デモと動力学ミスマッチを明示的に分離することで、より複雑な現実世界のシナリオ(異なるロボット・環境間の知識転移)への適用が可能になる"
+      ]
+    }
+  },
+  {
+    "title": "Context-induced functional states configure flexible computation in large language models",
+    "link": "https://arxiv.org/abs/2612.38319",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:20",
+    "ai_summary": {
+      "title_ja": "文脈に誘発される機能的状態が大規模言語モデルにおける柔軟な計算を構成する",
+      "summary": "本研究は、大規模言語モデル(LLM)が文脈情報から動的に機能的な内部状態を形成し、後続の処理をガイドする仕組みを調査しています。人間の認知に見られる柔軟な行動と同様に、LLMは処理の中間段階で文脈に誘発された機能的に有効な内部状態を出現させ、この状態が計算の柔軟性を実現していることを明らかにしています。",
+      "insights": [
+        "LLMは人間と同様に、文脈から抽象的なタスク情報を推論し、それを動的に計算構造に組織化することで柔軟な応答を実現している可能性がある",
+        "LLMの内部状態を解析することで、人間の認知における柔軟性と文脈依存性の計算原理を理解できる新しいアプローチが開拓される",
+        "処理中間段階での機能的状態の形成と組織化メカニズムの理解は、より解釈可能で制御可能なAIシステムの開発に向けた基礎理論を提供する"
+      ]
+    }
+  },
+  {
+    "title": "RISE: Reconstructing Interactive 3D Scene from a Single Image",
+    "link": "https://arxiv.org/abs/2612.38588",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:24",
+    "ai_summary": {
+      "title_ja": "RISE: 単一画像からのインタラクティブ3Dシーンの再構成",
+      "summary": "本研究は、単一の画像からインタラクティブな3Dシーンを直接再構成する新しいタスクを提案しています。部品レベルの関節構造を持つオブジェクトモデリングと全体的なシーンレイアウトを統合することで、シミュレーション対応の環境を効率的に生成し、実世界の観察からインタラクティブなデジタルワールドの大規模生成を可能にします。エンボディドAI、デジタルツイン、メタバースなどの応用に向けた基盤技術となります。",
+      "insights": [
+        "エンボディドAIやロボティクス向けに、単一画像から物理インタラクション可能な3Dシーンを自動生成する技術は、シミュレーション環境構築の効率化に革新的な影響を与える可能性がある",
+        "部品レベルの関節構造（articulated structures）の自動認識と再構成は、ロボット操作タスクの学習や検証に不可欠な要素であり、今後のロボティクス開発の加速につながる",
+        "限定的な監視信号からの詳細なインタラクティブプロパティの復元技術は、デジタルツインやメタバースプラットフォームにおける現実世界モデリングのスケーラビリティを大幅に改善する"
+      ]
+    }
+  },
+  {
+    "title": "LLaVA-OneVision-2.5: Towards Codec-Native Full-Frame-Rate Streaming Intelligence",
+    "link": "https://arxiv.org/abs/2612.38897",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics",
+      "embodied AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:28",
+    "ai_summary": {
+      "title_ja": "LLaVA-OneVision-2.5：コーデックネイティブなフルフレームレート・ストリーミング知能に向けて",
+      "summary": "LLaVA-OneVision-2.5は、4Bおよび9Bのマルチモーダルモデルで、オフラインとストリーミング動画理解を統合し、コーデックベースのトークン化により最大30fpsのフルフレームレートストリーミングに対応します。Adaptive Peak-Canvas（APC）は動画ビットストリームのコーディングコストを活用して、各フレームで最も活動的なブロックを選択し、固定されたビジュアルトークン予算内で完全な空間カバレッジを実現します。ストリーミング推論時にはfork-and-commitデュプレックス推論を採用し、エンボディドAIやコンピュータ利用エージェントの高フレームレート視覚認識を効率的に実現します。",
+      "insights": [
+        "コーデックネイティブな設計により、動画圧縮プロセスから直接トークン化を行うことで、推論効率を大幅に向上させ、リアルタイム処理が可能になる",
+        "Adaptive Peak-Canvasのような適応的空間選択技術は、限定されたトークン予算内で動画の重要な領域を優先的に処理し、エンボディドAIの効率的な認識を実現する",
+        "オフラインとストリーミング理解を統一モデルで対応することで、開発効率が向上し、異なるユースケース間での重み共有により、モデルの汎用性と実用性が大幅に高まる"
+      ]
+    }
+  },
+  {
+    "title": "SunyaWM: Dissolving Platonic Forms into Co-Arising State-Action Flow",
+    "link": "https://arxiv.org/abs/2612.38982",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "SkillFM: Generating Skills for LLM Agents via Latent Flow Matching",
+    "link": "https://arxiv.org/abs/2609.39382",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "Knowing When to Stop: Risk-Controlled Internal Stopping for Vision-Language-Action Policies",
+    "link": "https://arxiv.org/abs/2612.19947",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "Mitigating Societal Cognitive Overload in the Age of AI: Challenges and Directions",
+    "link": "https://arxiv.org/abs/2504.19990",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "CoMPAS3D: A Dataset and Benchmark for Interactive Dance",
+    "link": "https://arxiv.org/abs/2507.19684",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "Offline Reinforcement Learning with Generative Trajectory Policies",
+    "link": "https://arxiv.org/abs/2510.11499",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "Flexible Flows for Biological Sequence Design",
+    "link": "https://arxiv.org/abs/2606.10543",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "RFM-Editing 2: Text-Guided Audio Editing with Rectified Flow Matching and Coarse-to-Fine Diffusion Transformers",
+    "link": "https://arxiv.org/abs/2606.20101",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "StateCraft: Augmenting Video World Models with Abstract-State Reasoning",
+    "link": "https://arxiv.org/abs/2610.19795",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
+    "title": "FieldForge: A Pretraining and Post-Training Framework for Flow-Based Crystal Generation",
+    "link": "https://arxiv.org/abs/2612.26436",
+    "published": "Thu, 24 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Flow Matching"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-25 01:02:33",
+    "ai_summary": null
+  },
+  {
     "title": "Humanoid Robots Take a Step Back From Legs",
     "link": "https://spectrum.ieee.org/wheeled-humanoid-robot",
     "published": "Thu, 24 Dec 2026 14:00:03 +0000",
