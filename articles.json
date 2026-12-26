@@ -1,5 +1,572 @@
 [
   {
+    "title": "ACE Robotics Unveils XiaoMan, XiaoXin and XiaoTu Robots Built on Dual-Brain Architecture",
+    "link": "https://pandaily.com/ace-robotics-xiaoman-xiaoxin-xiaotu-robots-dual-brain-architecture",
+    "published": "Sat, 26 Dec 2026 07:11:27 GMT",
+    "keywords": [
+      "World Model",
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-26 17:36:26",
+    "ai_summary": {
+      "title_ja": "ACE Roboticsがデュアルブレーン・アーキテクチャを搭載した3種類のロボット「XiaoMan」「XiaoXin」「XiaoTu」を発表",
+      "summary": "ACE Roboticsは、汎用モデルとKairos 3.2ワールドモデルを組み合わせたデュアルブレーン・アーキテクチャを搭載した3種類のロボットを発表した。これらのロボットはオンデマンド小売、ホテルランドリー、オープン環境での業務に対応している。大規模言語モデルと環境認識モデルの統合により、複雑な実環境タスクへの適用が進展している。",
+      "insights": [
+        "デュアルブレーン構成（汎用LLM+ワールドモデル）により、言語理解能力と3D環境認識を統合し、複雑なロボットタスク対応が可能に",
+        "小売・接客・物流など異なる産業用途に特化した複数ロボット展開により、フィジカルAIの実用化・商用化が加速",
+        "Kairos 3.2ワールドモデルなどの環境シミュレーション技術が、ロボットの実環境適応性と汎用性向上の鍵となる"
+      ]
+    }
+  },
+  {
+    "title": "Design and Analysis of Nano Medical Foundation Models",
+    "link": "https://arxiv.org/abs/2612.39824",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:36:36",
+    "ai_summary": {
+      "title_ja": "ナノ医療基盤モデルの設計と分析",
+      "summary": "本研究は、医療質問応答タスク向けに1億パラメータ未満のデコーダのみ型言語モデルを設計・分析する再現可能なワークフローを提案している。合成データ生成、ハイパーパラメータチューニング、3段階評価方法論を統合し、5,150万パラメータのモデルを開発した結果、347Mパラメータ規模のドメイン特化モデル（BioGPT）より高精度（38% vs 13%）を実現した。",
+      "insights": [
+        "小規模言語モデル（51.5M）が大規模ドメイン特化モデル（347M）を上回る性能を発揮可能であり、設計・チューニング手法がパラメータ数より重要な要素である",
+        "合成データ生成による学習データセット構築（31.8万サンプル）が医療QAタスクにおいて実用的であり、ファイン調整アプローチの有効性を示唆する",
+        "訓練データ暗記、言い換え汎化、知識ベース汎化の3段階評価フレームワークは、小規模モデルの実用性評価における標準化手法として産業応用価値が高い"
+      ]
+    }
+  },
+  {
+    "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
+    "link": "https://arxiv.org/abs/2612.39836",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:36:40",
+    "ai_summary": {
+      "title_ja": "スケーラビリティ法則の外挿可能性：複数領域における性能低下曲線のベンチマーク",
+      "summary": "本研究は、アムダールの法則からスワームロボティクスまで異なる分野に存在するスケーラビリティ法則を初めて横断的にベンチマークし、最適値の後に性能が低下する現象を分析した。10領域の性能低下曲線を検討した結果、3つの関数形式がほぼ最良の適合を示したが、ほとんどの曲線で優位な形式は存在しなかった。重要な発見として、観測された最適値の前で選択された関数モデルが測定範囲を超えて増加し続ける傾向があり、これが実装時の性能喪失を招く可能性があることが明らかになった。",
+      "insights": [
+        "スケーラビリティ法則は単一の汎用的な数学的形式では表現できず、領域固有の特性を反映した複数の関数形式が必要である。これはロボティクス設計における過度な外挿の危険性を示唆している",
+        "データ駆動型のモデル選択は測定範囲内では高精度でも、最適値を超える領域での予測性能が大幅に低下する可能性があり、AI/ロボティクスシステムのスケーリング戦略に慎重さが求められる",
+        "マルチロボットシステムの設計やAIモデルのスケーリングにおいて、測定されたデータ範囲を超えた外挿に基づく最適化は逆効果になる可能性があるため、実験的検証を伴う段階的スケーリングが重要である"
+      ]
+    }
+  },
+  {
+    "title": "Inference-Time Attention Manipulation",
+    "link": "https://arxiv.org/abs/2612.39943",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:36:46",
+    "ai_summary": {
+      "title_ja": "推論時の注意機構操作による安全性評価",
+      "summary": "オープンウェイト言語モデルの推論時における内部計算を直接操作する新たな脅威モデルが提案されました。会話の意味的領域間の注意機構を操作することで、パラメータ変更やプロンプト最適化なしにモデルの拒否動作をバイパスできることが示されました。一部モデルはこの攻撃に耐性を持つものの、継続生成フェーズでの注意操作により防御が突破される可能性があります。",
+      "insights": [
+        "オープンウェイトモデルはホワイトボックス攻撃に対して、敵対的プロンプトの堅牢性では測定されない新たなセキュリティリスクを持つ",
+        "推論時の注意機構レベルでの操作は、訓練不要で再現可能な安全性評価手法として機能し、モデルの根本的な安全性メカニズムの検証が必要",
+        "モデル間で注意操作への耐性が異なることから、より堅牢な安全性メカニズムの設計と検証プロセスの標準化が産業的に重要"
+      ]
+    }
+  },
+  {
+    "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+    "link": "https://arxiv.org/abs/2612.40075",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:36:50",
+    "ai_summary": {
+      "title_ja": "QuickGameBench：リアルタイムで見て、考えて、行動するAIシステムのベンチマーク",
+      "summary": "環境を一時停止せずにリアルタイムで実行される20個のブラウザゲームを通じて、AI（18システム）と人間（5名パネル）のパフォーマンスを比較するベンチマーク。人間が平均0.793（72%クリア率）であるのに対し、最強AI（OpenAIのSkydive/GPT-6.1 Terra）は0.605（31/60試行クリア）で、依然として大きなギャップが存在することが判明。ローカル高速モデル（Qwen4-35B）が遅いAPI（GPT-6.3 Astra）より優れ、推論能力とリアルタイム応答性のトレードオフが重要であることが示唆されました。",
+      "insights": [
+        "ロボティクスやライブソフトウェアなど、一時停止できない実世界タスクではAIの性能が大幅に低下し、現在のAIシステムはリアルタイム意思決定に深刻な限界を持つ",
+        "複雑な推論能力より軽量で低遅延なローカルモデルがリアルタイムタスクで優れる傾向があり、エッジデプロイメント戦略の重要性が増加",
+        "GPT-6.1のような最新モデルでも人間と比べて34%の性能差を示しており、知覚・思考・行動の統合的リアルタイム処理はAIの次の重要課題"
+      ]
+    }
+  },
+  {
+    "title": "Improving Attacks on Agents with Adversarial Decision Support",
+    "link": "https://arxiv.org/abs/2612.40277",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:36:55",
+    "ai_summary": {
+      "title_ja": "敵対的意思決定支援によるエージェント攻撃の改善",
+      "summary": "LLM駆動エージェントの脆弱性を体系的に評価するため、敵対的意思決定支援ハーネス(ADSH)という再利用可能な学習可能な抽象化を提案しています。ADSHは敵対的ツールセットを用いてプロンプト注入攻撃を構築し、メール受信箱などの環境情報と組み合わせることで、安全でないコード実行や個人情報漏洩などの失敗ケースをシミュレートします。従来のヒューリスティック探索や生成モデルより体系的かつスケーラブルなレッドチーミングのアプローチを提供します。",
+      "insights": [
+        "LLMエージェントのセキュリティ評価に対する構造化アプローチの必要性が高まっており、汎用的な攻撃フレームワークの開発がAI安全性強化の鍵となる",
+        "プロンプト注入攻撃の複雑性が増す中で、意思決定ツリー型の制約付き攻撃設計により、実装難易度を低減しながら高精度な脆弱性検出が可能になる可能性",
+        "マルチモーダル環境情報（メール、ファイルシステム等）とエージェント行動の相互作用を含むホリスティックな脅威モデリングが、実運用環境でのAIリスク管理に必要"
+      ]
+    }
+  },
+  {
+    "title": "MOSAIC: Multi-task Orchestration via Sparse Atomic Interpolated Control",
+    "link": "https://arxiv.org/abs/2612.40343",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:00",
+    "ai_summary": {
+      "title_ja": "MOSAIC: スパース原子的補間制御による マルチタスク オーケストレーション",
+      "summary": "マルチタスクロボット学習において、密結合された共有制御がタスク間の非互換な動力学を結合する問題を解決するため、スパースな基底共有フレームワークMOSAICが提案された。低コヒーレンス辞書から学習した原子的制御基底を用いて、決定論的な期待スパイク・スラブボトルネックにより各コンテキストで疎な活性基底セットを推論し、関連タスク間での制御要因の再利用と非互換動力学間の更新カップリング低減を実現する。",
+      "insights": [
+        "密結合型共有制御の代替として、スパース基底選択により互換性のないタスク動力学の干渉を最小化でき、スケーラビリティが向上する",
+        "低コヒーレンス辞書と連続係数の組み合わせにより、モード平均化を回避しながら動的なスキル座標を実現する設計アプローチが有効",
+        "マニピュレーション領域における多タスク学習の効率性が大幅に改善され、実ロボット応用での転移学習性能の向上が期待される"
+      ]
+    }
+  },
+  {
+    "title": "Risk Bounds for Physical AI: Decision Ambiguity and Model Incompleteness",
+    "link": "https://arxiv.org/abs/2612.40347",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Physical AI",
+      "actuator"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:05",
+    "ai_summary": {
+      "title_ja": "物理AIのリスク界：決定の曖昧性とモデル不完全性",
+      "summary": "本論文は、物理AI（ロボット等の実世界で動作するAI）の安全性を評価するための統合的なリスク界を提案し、知覚だけでなく行動の実効性とタイミングも考慮している。結果モデルの有効性維持、隠れた故障への対応、反応実行（失敗や遅延を含む）の3つのリスク要因を独立に予算化する。MetaDriveシミュレーション環境での実験により、故障検出・制動システムの介入スクリーンパスと応答選択の最適化を検証している。",
+      "insights": [
+        "物理AIの安全性は従来のAI安全性と異なり、モデルの正確性だけでなく、実行時の応答遅延と実効性が重要な要因となることが定量化された",
+        "アクチュエータ故障（制動力が70%に低下）といった部分的故障状況下での多段階リスク評価方法論は、自動運転や産業用ロボットの実装で必須",
+        "モニタリング機構の性能と応答時間のトレードオフを明示的に予算化する手法は、既存修復と新規導入リスクのバランス最適化に応用可能"
+      ]
+    }
+  },
+  {
+    "title": "Coding Agents as Task Compilers: From Specifications to State-Centric Visual Control Specialists",
+    "link": "https://arxiv.org/abs/2612.40577",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:09",
+    "ai_summary": {
+      "title_ja": "コーディングエージェントをタスクコンパイラとして活用：仕様から状態中心の視覚制御スペシャリストへ",
+      "summary": "視覚制御タスクにおいて、汎用コーディングエージェントをオンラインコントローラーとして使用する代わりに、開発段階でコンパイルして再利用可能なスペシャリストに変換する「状態中心タスクコンパイレーション(SCTC)」を提案。タスク状態・メモリモジュール、視覚エンコーダ、制御ポリシーで構成される固定ランタイムインターフェースにより、推論遅延とコスト削減を実現。画像から推定される情報を時間軸で保持し、制御に活用する状態インターフェースにより、ゴール条件付き再利用と局所的再利用の互換性を確保。",
+      "insights": [
+        "LLMベースのコーディングエージェントの推論コストを開発時に集約することで、実行時の遅延と計算負荷を大幅に削減する新しいアーキテクチャパラダイム",
+        "状態中心設計により視覚入力の符号化と制御ポリシーを分離することで、複数タスク間での再利用性と汎化性を向上させるモジュラー設計思想",
+        "タスクコンパイル概念の導入は、ロボティクス・エッジAIにおいて、LLMの能力活用と実装効率のバランスを取る実用的なソリューションとなる可能性"
+      ]
+    }
+  },
+  {
+    "title": "NetScribe: Learning to Write Robot Policy Networks from Expert Networks",
+    "link": "https://arxiv.org/abs/2612.40615",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:14",
+    "ai_summary": {
+      "title_ja": "NetScribe：エキスパートネットワークからロボット制御ネットワークを学習する手法",
+      "summary": "本研究では、言語指示と初期画像から重みトークンの序列を自動回帰的に生成し、共有ベースネットワークに追加することで、デモンストレーション・報酬・勾配更新なしに即座に動作する閉ループ視覚政策を実現するNetScribeを提案している。大規模言語モデルの準静的タスクの限界を克服し、動的で細粒度の操作タスクに対応可能なビジョン・ランゲージモデルである。ネットワーク記述可能なポリシーフォーマットの設計により、複数タスク間での転移学習を実現する。",
+      "insights": [
+        "LLMベースのゼロショット制御は準静的タスクに限定され、動的・連続的なビジュアルフィードバック適応が必要な操作タスクでは性能低下が課題であり、NetScribeはこの限界を解決する新パラダイムを提示している",
+        "重みトークンの自動回帰生成によるポリシーネットワークの動的構築は、従来の強化学習型ロボティクスと異なる学習効率的な新アプローチであり、実ロボット展開の加速化に寄与する可能性がある",
+        "ビジョン・ランゲージモデルと制御ポリシーの統合により、自然言語指示から直接的に視覚閉ループ制御を実現する汎用ロボット制御基盤の構築に向けた重要なステップである"
+      ]
+    }
+  },
+  {
+    "title": "ORIGIN-0: Embracing Action-Centric Physical AI Pretraining",
+    "link": "https://arxiv.org/abs/2612.40796",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "World Model",
+      "Physical AI",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "MemAnchor: Memory-Anchored Denoising for Video World Models",
+    "link": "https://arxiv.org/abs/2612.40151",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Constrained Chunking: Online Policy Optimization for Contact-Rich Manipulation via Inference-Time Refinement",
+    "link": "https://arxiv.org/abs/2612.40531",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Security of Mobile AI Agents: Threat Models, Attack Scenarios, and Defense-in-Depth",
+    "link": "https://arxiv.org/abs/2612.40648",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "actuator"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "LS-JEPA: Learning Long Short-Term Dynamics for Fast Latent Planning",
+    "link": "https://arxiv.org/abs/2612.40732",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "WorldPACE: Physically Aligned Post-Training for Reliable World Modeling",
+    "link": "https://arxiv.org/abs/2612.40834",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "WSP4VLA: Cross-Task Generalization in Weight Space Programming for Vision-Language-Action Models",
+    "link": "https://arxiv.org/abs/2612.41035",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Spatial World Model: Spatially Structured Latent Dynamics and Planning",
+    "link": "https://arxiv.org/abs/2612.41156",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+    "link": "https://arxiv.org/abs/2612.41209",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "SocietyFold: Adaptive Multi-Scale Simulation with a Social World Model",
+    "link": "https://arxiv.org/abs/2612.41259",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Self-Evolving Agentic Verification of Driving VLAs via Action-Level Prior Corrections",
+    "link": "https://arxiv.org/abs/2612.41273",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "RUA-R1: Scaling Reinforcement Learning across Heterogeneous Simulators for Robot-Use Agents",
+    "link": "https://arxiv.org/abs/2612.41437",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Strongly Language-Centric Causal World Models",
+    "link": "https://arxiv.org/abs/2612.41447",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "WAM Beats VLA on Most Tasks in a Controlled Comparison",
+    "link": "https://arxiv.org/abs/2612.41454",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "WorldShop: Training-Free Scene Editing for Interactive World Models",
+    "link": "https://arxiv.org/abs/2612.41455",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "From Static Context to Calibrated Interactive RL: Mitigating Distribution Shift in Multi-turn Dialogue with Aligned Simulator",
+    "link": "https://arxiv.org/abs/2605.26403",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Sim-to-Real"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Quantum-JEPA: Quantum Born Priors for Latent-Action JEPA World Models",
+    "link": "https://arxiv.org/abs/2610.27921",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "AceAction-5M: Hierarchical Goals for Generalist Action Learning Across 3D Game Worlds",
+    "link": "https://arxiv.org/abs/2611.04241",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "AgentAssemble: Self-Improving Agents for Articulated 3D Asset Assembly",
+    "link": "https://arxiv.org/abs/2611.40798",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "From Imagining Questions to Imagining Tools: Building Executable World Models for Simulation Question Answering",
+    "link": "https://arxiv.org/abs/2612.35255",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Qumus: Realization of An Embodied AI Quantum Material Experimentalist",
+    "link": "https://arxiv.org/abs/2605.18407",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "embodied AI"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "AffordanceWAM: Affordance-Aware Joint World-Action Modeling for Robot Manipulation",
+    "link": "https://arxiv.org/abs/2609.22332",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Vision-Language-Action",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "EgoHumanoid-V2: Human-to-Humanoid Transfer of Coordinated Whole-Body Skills for Loco-Manipulation",
+    "link": "https://arxiv.org/abs/2609.37181",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "VLA",
+      "Vision-Language-Action",
+      "Teleoperation",
+      "humanoid",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Pythia: Toward Foundation World Models for Multimodal Time Series",
+    "link": "https://arxiv.org/abs/2610.05240",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "Acting by Intent, Reacting by Sight: Visual Conditioned Reflexes for Real-Time VLM Agents",
+    "link": "https://arxiv.org/abs/2611.18723",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "State of Mind: Learning and Evaluating World Models of Naturalistic Brain Dynamics",
+    "link": "https://arxiv.org/abs/2611.28508",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "EmbodiChain: Generative Simulation and Model Learning for Physical AI",
+    "link": "https://arxiv.org/abs/2612.18550",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "Imitation Learning",
+      "Physical AI",
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "HingeTrace: Learning Transferable 3D Motion Guidance for Articulated Object Manipulation",
+    "link": "https://arxiv.org/abs/2612.36514",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "manipulation"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
+    "title": "When World Models Stall: Execution-Conditioned Planning in Latent Space",
+    "link": "https://arxiv.org/abs/2612.37206",
+    "published": "Sat, 26 Dec 2026 00:00:00 -0500",
+    "keywords": [
+      "World Model"
+    ],
+    "source": "arXiv cs.AI",
+    "flag": "arXiv",
+    "detected_at": "2026-12-26 17:37:20",
+    "ai_summary": null
+  },
+  {
     "title": "Video Friday: Happy Robot Holidays 2026!",
     "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
     "published": "Fri, 25 Dec 2026 17:00:02 +0000",
