@@ -1,5 +1,40 @@
 [
   {
+    "title": "Video Friday: Happy Robot Holidays 2026!",
+    "link": "https://spectrum.ieee.org/video-friday-christmas-robot-2026",
+    "published": "Fri, 25 Dec 2026 17:00:02 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid",
+      "autonomous robot",
+      "manipulation"
+    ],
+    "source": "IEEE Spectrum",
+    "flag": "US",
+    "detected_at": "2026-12-26 00:51:14",
+    "ai_summary": {
+      "title_ja": "ビデオフライデー：ロボットたちのハッピーホリデー2026！",
+      "summary": "IEEE Spectrumのロボティクス部門が配信する週刊動画コンテンツ「ビデオフライデー」の特集。ロボット犬Spotがクリスマスプレゼントの大きさに不満を示し、ヒューマノイドロボットや自律走行ローダーなどの複数ロボットが協力してサプライズを実現するホリデー企画動画を紹介。ロボット技術の実用的な応用と、異なるロボットプラットフォーム間の協働可能性を面白おかしく展示している。",
+      "insights": [
+        "複数ロボット間の協調動作が、娯楽・マーケティング領域で実践的に活用される段階に進展している",
+        "産業用ロボット（自律ローダー）とペットロボット（Spot）といった異なるスケール・用途のロボットの統合利用が可能になりつつある",
+        "ロボティクス技術の認知度向上と親近感醸成のため、エンターテインメント性を持たせた動画コンテンツの発信が重要な戦略となっている"
+      ]
+    }
+  },
+  {
+    "title": "NEC社長に聞く「フィジカルAI」の勝算　「AI・DX事業で1兆円」への手応えと課題は？",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/26/news007.html",
+    "published": "Sat, 26 Dec 2026 07:00:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ITmedia AI+",
+    "flag": "JP",
+    "detected_at": "2026-12-26 00:51:21",
+    "ai_summary": null
+  },
+  {
     "title": "Light Origins Unveils LightManip-0, a Generalist Manipulation Model for Cross-Embodiment Robots",
     "link": "https://pandaily.com/light-origins-lightmanip-0-generalist-robot-manipulation-model",
     "published": "Fri, 25 Dec 2026 06:54:11 GMT",
