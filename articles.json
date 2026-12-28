@@ -1,5 +1,208 @@
 [
   {
+    "title": "10 most popular robotics stories of 2026",
+    "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
+    "published": "Mon, 28 Dec 2026 20:03:10 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-28 22:16:51",
+    "ai_summary": {
+      "title_ja": "2026年のロボティクス業界で最も注目されたトップ10ストーリー",
+      "summary": "2026年はロボティクス業界において大型買収と人型ロボットの技術進展が主要なニュースとなった。The Robot Reportで最も読まれた10のストーリーが発表され、業界の成長トレンドを反映している。",
+      "insights": [
+        "M&A活動の活発化：ロボティクス業界における大型買収が重要なニュースドライバーとなり、業界の再編と資本集約化が進行中",
+        "人型ロボット技術の成熟：ヒューマノイドロボットの技術的進展が主流メディアの注目を集め、実用化段階への移行を示唆",
+        "業界の成長認識：複数の主要ニュースが高いエンゲージメントを獲得していることから、ロボティクス分野への社会的関心と投資期待が高まっている"
+      ]
+    }
+  },
+  {
+    "title": "Why scaling robotics in 2027 requires more than AI",
+    "link": "https://www.therobotreport.com/why-scaling-robotics-in-2027-requires-more-than-ai/",
+    "published": "Tue, 22 Dec 2026 19:00:23 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-28 22:16:55",
+    "ai_summary": {
+      "title_ja": "2027年のロボティクススケーリングにはAI以上が必要な理由",
+      "summary": "Locus Roboticsは、2027年のロボット導入拡大には、AIだけでなく艦隊の信頼性、運用効率、安全性、投資対効果(ROI)が重要であると指摘している。単なる技術革新ではなく、実装レベルでの総合的な運用体系の確立が業界スケーリングの鍵となる。",
+      "insights": [
+        "AIは必要条件だが十分条件ではなく、ロボット導入の成功には艦隊全体の信頼性と運用効率の最適化が不可欠",
+        "安全性とROIが企業のロボット投資判断の重要な決定要因であり、技術性能よりも実ビジネス価値の実現が優先される",
+        "2027年のロボティクス産業成長は、ハードウェア・ソフトウェア統合、オペレーション最適化、継続的な保守体系など「システムレベルの成熟度」に依存"
+      ]
+    }
+  },
+  {
+    "title": "Five Pillars of Successful Robotics Adoption",
+    "link": "https://www.therobotreport.com/five-pillars-of-successful-robotics-adoption/",
+    "published": "Tue, 22 Dec 2026 18:21:20 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-28 22:16:59",
+    "ai_summary": {
+      "title_ja": "ロボティクス導入成功の5つの柱",
+      "summary": "ロボットが特定のタスクを実行できることの実証と、製造シフト全体で複数のタスクを確実に実行するよう設計することは全く異なる複雑な課題である。Intelの産業・ロボティクス部門の責任者Ricky Wattsは、自動車顧客向けのロボティクスメーカーの事例を通じて、実運用環境でのロボット導入の課題について述べている。",
+      "insights": [
+        "ロボットの実証可能性と実運用での信頼性は大きく異なり、製造環境での複数タスク実行には高度な設計が必要",
+        "業界リーダー企業は、ロボティクス導入における実践的な課題と解決策に関する具体的な事例を共有している",
+        "自動車産業など要求水準の高い業界顧客のニーズが、ロボティクス技術の実装標準を高めている"
+      ]
+    }
+  },
+  {
+    "title": "JT子会社が展開する瞬間リラックス製品とは／フィジカルAIの社会実装の鍵",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news050.html",
+    "published": "Mon, 28 Dec 2026 10:30:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-28 22:17:05",
+    "ai_summary": null
+  },
+  {
+    "title": "ヒューマノイド時代に向けた、真空吸着の制御と知能化",
+    "link": "https://monoist.itmedia.co.jp/mn/articles/2612/28/news018.html",
+    "published": "Mon, 28 Dec 2026 10:00:00 +0900",
+    "keywords": [
+      "ヒューマノイド"
+    ],
+    "source": "MONOist",
+    "flag": "JP",
+    "detected_at": "2026-12-28 22:17:05",
+    "ai_summary": null
+  },
+  {
+    "title": "川崎重工の橋本社長が汎用ロボットは特化型ハードウェアに及ばず人型ロボット開発競争を「ほぼ無意味」と指摘",
+    "link": "https://gigazine.net/news/20261228-kawasaki-ceo-humanoids/",
+    "published": "Mon, 28 Dec 2026 19:40:00 +0900",
+    "keywords": [
+      "ヒューマノイド",
+      "humanoid"
+    ],
+    "source": "GIGAZINE",
+    "flag": "JP",
+    "detected_at": "2026-12-28 22:17:05",
+    "ai_summary": null
+  },
+  {
+    "title": "中国の人型ロボット産業にバブルの兆候、過去2年間で30社近くが廃業",
+    "link": "https://gigazine.net/news/20261228-china-humanoid-robot-bubble/",
+    "published": "Mon, 28 Dec 2026 17:38:00 +0900",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "GIGAZINE",
+    "flag": "JP",
+    "detected_at": "2026-12-28 22:17:05",
+    "ai_summary": null
+  },
+  {
+    "title": "わずか0.5MBでWebRTCを使ってブラウザからPCを最大120fpsで遠隔操作できる無料ソフト「TailRemote」",
+    "link": "https://gigazine.net/news/20261228-tailremote-webrtc-remote-desktop/",
+    "published": "Mon, 28 Dec 2026 16:35:00 +0900",
+    "keywords": [
+      "遠隔操作"
+    ],
+    "source": "GIGAZINE",
+    "flag": "JP",
+    "detected_at": "2026-12-28 22:17:05",
+    "ai_summary": null
+  },
+  {
+    "title": "코윈로보틱스, 피지컬 AI로 보폭 넓힌다",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50314",
+    "published": "2026-12-29 01:45:56",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-28 22:17:08",
+    "ai_summary": {
+      "title_ja": "コウィンロボティクス、フィジカルAIで事業領域を拡大",
+      "summary": "フルスタックロボット専門企業のコウィンロボティクスが、3D画像認識技術とAIベースのロボットシミュレーション技術を活用して事業領域を拡大している。製造業界では単純な自動化から認知・判断能力を備えたロボットによる運営効率化へシフトしており、同社はこの需要拡大に基づいてフィジカルAI事業への進出を進めている。",
+      "insights": [
+        "製造現場のロボット需要が、単純自動化から認知型ロボットへの高度化へ転換しており、3D画像認識とAI判断能力が競争優位性の鍵",
+        "仮想空間での製造シミュレーション技術により、実装前の最適化が可能になり、導入企業の効率性向上を実現",
+        "フィジカルAIは知覚と行動を統合するロボティクスの次世代トレンドであり、製造業における大規模な市場機会が拡大中"
+      ]
+    }
+  },
+  {
+    "title": "中 즈핑팡 \"제조·리테일 현장서 휴머노이드 상용화 추진\"",
+    "link": "https://zdnet.co.kr/view/?no=20261228163543",
+    "published": "Mon, 28 Dec 2026 17:11:11 +0900",
+    "keywords": [
+      "VLA"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-28 22:17:11",
+    "ai_summary": {
+      "title_ja": "中国のズーピンパン「製造・小売現場でのヒューマノイド商用化を推進」",
+      "summary": "中国のロボット企業ズーピンパンは、AIモデルとモバイルヒューマノイドを結合し、製造・サービス現場での商用化を推進している。同社は「NeuroVLA」という脳模倣型ファウンデーションモデルを開発し、視覚情報と指示命令を統合処理することで、人間のように働くロボットの実現を目指している。ロボット産業は技術検証から実装段階へ移行し、価格が電気自動車並みに低下して日常生活に普及すると予想されている。",
+      "insights": [
+        "ロボットの評価基準は外見ではなく「人間のように働けるか」という機能性に重点シフト",
+        "脳構造に着想した神経形態学的アーキテクチャにより、低エネルギーで経験学習が可能な新世代AIモデルが実現",
+        "反射神経的即応システムと進化する記憶システムの統合により、ロボットの信頼性と自律性が大幅向上"
+      ]
+    }
+  },
+  {
+    "title": "China accounts for over 90% of global humanoid robot shipments",
+    "link": "https://technode.com/2026/12/28/china-accounts-for-over-90-of-global-humanoid-robot-shipments/",
+    "published": "Mon, 28 Dec 2026 08:09:21 +0000",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-28 22:17:19",
+    "ai_summary": {
+      "title_ja": "中国が世界のヒューマノイドロボット出荷の90%以上を占める",
+      "summary": "中国情報産業開発センター(CCID)によると、2026年の中国のヒューマノイドロボット出荷数は世界全体の90%以上を占めており、年間出荷数は100,000台を超えると予想されている。2026年上半期には400種以上のモデルが存在し、既に40,000台以上が生産されている。",
+      "insights": [
+        "中国がヒューマノイドロボット産業で圧倒的な支配力を確立。技術開発と製造能力において他国との差が顕著に拡大",
+        "短期間での急速な生産拡大（上半期40,000台→年間100,000台超）は産業チェーンの統合と政策支援の成果を反映",
+        "400種以上のモデル存在により、市場の多様化と競争激化が進行中。用途別・機能別の標準化が今後の課題"
+      ]
+    }
+  },
+  {
+    "title": "BYD plans to increase stake in Horizon Robotics with investment of up to $100 million",
+    "link": "https://technode.com/2026/12/28/byd-plans-to-increase-stake-in-horizon-robotics-with-investment-of-up-to-100-million/",
+    "published": "Mon, 28 Dec 2026 08:08:28 +0000",
+    "keywords": [
+      "robotics",
+      "embodied AI"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-28 22:17:22",
+    "ai_summary": {
+      "title_ja": "BYDが自動運転チップメーカー・Horizon Roboticsへの出資を最大1億ドルに増額予定",
+      "summary": "BYDは自動運転チップメーカーのHorizon Roboticsに対して最大7億8,000万香港ドル(1億ドル)の投資を計画しており、両社は自動車インテリジェンスと具現化AI分野での提携を強化する。この契約下でBYDは約1億1,340万株のクラスB普通株を1株あたり3.439香港ドルで引き受け、初期投資額は約3億9,000万香港ドルとなる。",
+      "insights": [
+        "BYDの大型出資により、中国における自動運転チップ開発の国産化推進と自動車メーカーのサプライチェーン統合が加速する可能性が高い",
+        "具現化AI(Embodied AI)への投資は、自動運転だけでなくロボタクシーやロボティクス応用への事業拡大を示唆している",
+        "BYDのような大手自動車メーカーによるチップ企業への大規模出資は、業界の垂直統合トレンドを反映し、競争力強化と技術的自立を目指す戦略である"
+      ]
+    }
+  },
+  {
     "title": "日立はなぜSakana AIと組んだのか？　フィジカルAIの「停止リスク」に備えるセキュリティ戦略",
     "link": "https://www.itmedia.co.jp/enterprise/articles/2612/24/news105.html",
     "published": "Mon, 28 Dec 2026 08:00:00 +0900",
