@@ -1,5 +1,149 @@
 [
   {
+    "title": "두산로보틱스, 엔비디아와 협업한 AI 에이전트 기반 샌딩 솔루션 CES 2027서 공개",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50340",
+    "published": "2026-12-30 00:34:25",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-29 19:50:44",
+    "ai_summary": {
+      "title_ja": "두산로보틱스、エヌビディアと協業したAIエージェント型サンディングソリューション、CES 2027で公開",
+      "summary": "韓国の두산로보틱스がエヌビディアとのフィジカルAI技術協業により、2027年1月のCES 2027でAIエージェント型ロボットソリューション「エージェンティック・サンディング」を初公開する。このソリューションは作業対象物認識から工程条件分析、サンディング作業までの一連のプロセスを自動化し、産業用ロボットの作業知能の高度化を実現する。",
+      "insights": [
+        "フィジカルAI技術がロボティクスの実応用段階に進み、複雑な製造工程（サンディング）の完全自動化が可能になりつつある",
+        "エヌビディアのAIプラットフォームと産業用ロボット企業の戦略的協業が、エッジAI処理による自律型製造ソリューションの開発を加速させている",
+        "CES 2027での公開により、AIエージェント型ロボットが主流産業用途への展開期に入る可能性を示唆している"
+      ]
+    }
+  },
+  {
+    "title": "전 피규어AI 수석 엔지니어 '카일 에델버그', 아마존 로봇 최고책임자로 합류",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50330",
+    "published": "2026-12-29 12:45:46",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-29 19:50:48",
+    "ai_summary": {
+      "title_ja": "Figure AI前シニアエンジニア『カイル・エデルバーグ』、アマゾンのロボット最高責任者に就任",
+      "summary": "米国のヒューマノイドロボット企業Figure AIの前シニアエンジニア、カイル・エデルバーグがAmazonのChief Robotics Officer（ロボット最高責任者）に就任した。エデルバーグはFigure AIで約3年間勤務し、ヒューマノイドロボット開発を担当するエンジニアリング組織の構築・運営を主導してきた。この人事異動は、Amazon がロボティクス分野への投資を加速させ、業界の優秀人材を確保する戦略を反映している。",
+      "insights": [
+        "Big Tech企業（Amazon）がAI/ロボティクス企業の人材を獲得し、戦略的な組織体制整備を進めている。ロボティクス分野でのリーダーシップポジション新設の動きが活発化している",
+        "Figure AIのような専門スピンオフ企業で培われたヒューマノイドロボット技術が、大手企業のエコシステム統合段階に移行しつつある。産業応用への加速が予想される",
+        "エンタープライズロボティクス市場において、エンジニアリング組織の構築経験を持つ人材への需要が高まっており、ヒューマノイドロボット実装化への企業投資が本格化している兆候"
+      ]
+    }
+  },
+  {
+    "title": "이모티브-도넛 로보틱스, 'CES 2027'서  뇌파로 움직이는 휴머노이드 로봇 시연",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50327",
+    "published": "2026-12-29 11:48:06",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-29 19:50:52",
+    "ai_summary": {
+      "title_ja": "イモーティブとドーナツロボティクス、CES 2027で脳波制御ヒューマノイドロボットをデモンストレーション",
+      "summary": "米国の神経技術企業イモーティブと日本のヒューマノイドロボット企業ドーナツロボティクスが、脳-コンピュータインターフェース(BCI)技術を活用した協力関係を発表しました。2027年1月のラスベガスのCES 2027で、音声コマンドやジョイスティックなしに脳波のみでロボットを操作するヒューマノイドロボット「シナモン2」をデモンストレーションします。",
+      "insights": [
+        "BCI技術がロボティクスに統合され、従来の操作インターフェース(音声・ジョイスティック)を不要にする革新的なヒューマン-ロボット相互作用の実現",
+        "日米企業の連携により、脳波測定技術と実用的なロボット製造の双方の強みを統合し、商用化への加速が期待される",
+        "CES 2027という大規模展示会での公開によって、BCIベースのロボット制御が次世代AIロボティクスのメインストリームになる可能性を示唆"
+      ]
+    }
+  },
+  {
+    "title": "이스라엘군, 로봇·AI 전담 사령부 창설…2028년까지 드론 100만대 확보 추진",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50322",
+    "published": "2026-12-29 10:57:02",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-29 19:50:57",
+    "ai_summary": {
+      "title_ja": "イスラエル軍、ロボット・AI専門の第4軍組織を創設…2028年までにドローン100万台確保を推進",
+      "summary": "イスラエル軍(IDF)がロボットと人工知能を専門とする新組織「ロボット・自律性・縦深作戦司令部」を公式発足させた。2028年までにドローン100万台、地上ロボット1万台、自律無人艦船1,000隻の確保を目指し、将来的には完全自律戦闘部隊の運用を推進する方針。これにより現代戦争におけるAI・ロボティクスの重要性が最高軍事レベルで認識されている。",
+      "insights": [
+        "防衛領域での自律化加速：独立した任務遂行能力を持つ自律戦闘部隊の運用は、戦術・戦略の抜本的転換を意味する",
+        "軍事ロボティクスの大規模展開：ドローン100万台という目標数は、既存の軍事調達規模を大きく超える産業需要を生み出す",
+        "国家安全保障の技術統合：ロボット・AI・自律性を単一司令部に統括することで、技術開発と軍事戦略の一体化を加速させている"
+      ]
+    }
+  },
+  {
+    "title": "AgiBot debuts NORA humanoid robot with human-like looks, dance skills and outfit-changing capabilities",
+    "link": "https://technode.com/2026/12/29/agibot-debuts-nora-humanoid-robot-with-human-like-looks-dance-skills-and-outfit-changing-capabilities/",
+    "published": "Tue, 29 Dec 2026 08:23:51 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-29 19:51:05",
+    "ai_summary": {
+      "title_ja": "AgiBot、人間らしい外見とダンススキル、着替え機能を備えた人型ロボット「NORA」をデビュー",
+      "summary": "中国のロボティクススタートアップAgiBottが、高度に人間らしい外観を持つ人型ロボット「NORA」を発表しました。同社が「世界初のエンボディド・アイドル」と称するNORAは、ダンスやバックベンド、ランウェイウォーク、顔の表情表現、マルチモーダル対話に対応しています。人型ロボットは新しい応用領域へ徐々に拡大しています。",
+      "insights": [
+        "エンターテインメント・文化産業への人型ロボット活用が新しいトレンド。従来の産業用途から消費者向けコンテンツ創出へシフト",
+        "高度な運動機能（ダンス、柔軟性）と視覚的表現力（顔の表情、着替え）の統合により、ロボットの汎用性と市場訴求力が向上",
+        "中国のロボティクス企業による差別化戦略。日米企業との競争において、文化的・エンターテインメント的なポジショニングで市場を開拓"
+      ]
+    }
+  },
+  {
+    "title": "Unitree open-sources robotic hand controls for pen spinning and camera-based motion tracking",
+    "link": "https://technode.com/2026/12/29/unitree-open-sources-robotic-hand-controls-for-pen-spinning-and-camera-based-motion-tracking/",
+    "published": "Tue, 29 Dec 2026 06:20:57 +0000",
+    "keywords": [
+      "World Model",
+      "robotics"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-29 19:51:09",
+    "ai_summary": {
+      "title_ja": "Unitreeがロボティクハンドのペン回転制御とカメラベース動作追跡をオープンソース化",
+      "summary": "Unitree Roboticsは、Dex5-Sロボティクハンドがペンを回転させ、通常のカメラを使用してリアルタイムで人間の指の動きを再現できるオープンソースソフトウェアをリリースした。同社のペン回転システムは強化学習と予測ワールドモデルを活用し、ペンが個々の指とどのように相互作用するかをシミュレートしている。",
+      "insights": [
+        "オープンソース化により、ロボティクハンド技術の民主化と研究開発の加速が実現し、業界全体のイノベーション促進が期待される",
+        "カメラベースのモーショントラッキングにより、高価な専用センサー不要で汎用カメラから人間の動作を認識・再現できる実用性の高さ",
+        "強化学習と予測モデルの組み合わせは、複雑な手作業タスク(ペン回転など)の自動化に向けた次世代のロボットマニピュレーション技術の新たな方向性を示唆している"
+      ]
+    }
+  },
+  {
+    "title": "Ant Group’s robotics startup Robbyant raises nearly $900 million in Series A funding",
+    "link": "https://technode.com/2026/12/29/ant-groups-robotics-startup-robbyant-raises-nearly-900-million-in-series-a-funding/",
+    "published": "Tue, 29 Dec 2026 06:20:47 +0000",
+    "keywords": [
+      "robotics",
+      "embodied AI"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-29 19:51:13",
+    "ai_summary": {
+      "title_ja": "アント・グループ傘下のロボティクススタートアップ「Robbyant」がシリーズA資金調達で約9億ドルを獲得",
+      "summary": "アント・グループが支援する具現化AI企業Robbyantが、シリーズA資金調達ラウンドで60億元（約8億9600万ドル）を調達したと発表しました。中国テレコムのAI投資ファンド、深圳キャピタルグループ、Legend Capital、Primavera Capital、Cathay Capitalなど20以上の機関投資家および戦略的投資家が参加しています。",
+      "insights": [
+        "中国のフィジカルAI産業が急速に成長しており、大型資金調達が可能な段階に進展している",
+        "アント・グループなど大手テック企業のロボティクス投資が活発化し、産業応用への期待が高まっている",
+        "具現化AI（Embodied AI）は金融・通信などの異なる産業セクターから投資を集める重要な分野として認識されている"
+      ]
+    }
+  },
+  {
     "title": "10 most popular robotics stories of 2026",
     "link": "https://www.therobotreport.com/10-most-popular-robotics-stories-of-2026/",
     "published": "Mon, 28 Dec 2026 20:03:10 +0000",
