@@ -1,5 +1,37 @@
 [
   {
+    "title": "10 robotics funding deals worth more than $1B in 2026",
+    "link": "https://www.therobotreport.com/10-robotics-funding-deals-worth-more-than-1b-in-2026/",
+    "published": "Tue, 29 Dec 2026 22:19:22 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-30 01:45:35",
+    "ai_summary": {
+      "title_ja": "2026年の10億ドルを超えるロボティクス資金調達取引10件",
+      "summary": "2026年にWaymo、Zipline、Physical Intelligence、NEURA Roboticsなど、ロボティクス分野の大型資金調達が10件、各々10億ドル以上の規模に達した。これはロボティクス産業への投資が急速に拡大していることを示す。自動運転、ドローン配送、汎用ロボット、産業用ロボットなど複数の領域で大型資金が集中している。",
+      "insights": [
+        "ロボティクス産業が成熟段階に入り、単一企業あたりの資金調達規模が10億ドルを超える大型化が進行中",
+        "自動運転(Waymo)、物流配送(Zipline)、AI搭載汎用ロボット(Physical Intelligence)など多様なロボティクスセクターが同時に高額資金を獲得",
+        "グローバルなロボティクス企業(米国、ドイツなど)が大規模な後期段階投資を集めており、商用化・市場展開段階への移行が加速"
+      ]
+    }
+  },
+  {
+    "title": "ロボットが“空気”を読む!?　富士通が描く「空間を理解するフィジカルAI」の正体",
+    "link": "https://www.itmedia.co.jp/business/articles/2612/30/news007.html",
+    "published": "Wed, 30 Dec 2026 08:00:00 +0900",
+    "keywords": [
+      "フィジカルAI"
+    ],
+    "source": "ITmedia AI+",
+    "flag": "JP",
+    "detected_at": "2026-12-30 01:45:41",
+    "ai_summary": null
+  },
+  {
     "title": "두산로보틱스, 엔비디아와 협업한 AI 에이전트 기반 샌딩 솔루션 CES 2027서 공개",
     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50340",
     "published": "2026-12-30 00:34:25",
