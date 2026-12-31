@@ -1,5 +1,167 @@
 [
   {
+    "title": "푸두로보틱스, 약 1억 5000만 달러 신규 투자 유치… 기업가치 20억 달러 돌파",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50366",
+    "published": "2026-12-31 12:42:04",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-31 19:44:16",
+    "ai_summary": {
+      "title_ja": "普渡ロボティクス、1億5000万ドルの新規投資調達…企業価値20億ドル突破",
+      "summary": "グローバル商用ロボット企業の普渡ロボティクスが1億5000万ドルの新規投資を調達し、企業評価額（Post-money Valuation）が20億ドルを超えた。今回の資金は新規ロボット製品開発、生産能力拡大、R&D強化、サプライチェーン最適化、グローバル事業体制の改善に充当される。これにより技術革新を加速化し、持続的なグローバル成長基盤を強化していく方針である。",
+      "insights": [
+        "配送・サービスロボット市場の成熟期突入を示唆し、ユニコーン企業による大型資金調達が継続的に行われている",
+        "生産能力拡大とR&D投資の同時実行により、製品差別化と製造スケールの両立を重視する戦略が顕著",
+        "グローバルサプライチェーン最適化への注力は、地政学的リスク対応と原価競争力向上を同時に実現する意図を反映"
+      ]
+    }
+  },
+  {
+    "title": "카운터포인트리서치, \"2035년 글로벌 피지컬 AI 출하량 3500만 대 돌파\"",
+    "link": "https://www.irobotnews.com/news/articleView.html?idxno=50365",
+    "published": "2026-12-31 12:39:05",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "The Robot Times (韓)",
+    "flag": "KR",
+    "detected_at": "2026-12-31 19:44:19",
+    "ai_summary": {
+      "title_ja": "カウンターポイントリサーチ、「2035年グローバルフィジカルAI出荷量3500万台突破」と予測",
+      "summary": "フィジカルAIがロボット産業の新たな成長エンジンとして台頭し、2027年には技術実証から実商用化への競争が本格化する見通し。ヒューマノイドロボットの性能と価格競争力を左右するアクチュエータやセンサーなどハードウェア部品に注目が集まっている。自動車産業で蓄積した部品技術と大量生産能力をロボット分野に拡張する動きが加速している。",
+      "insights": [
+        "2035年の市場規模：グローバルフィジカルAI出荷量が3500万台に達する予測で、ロボット市場の急速な拡大を示唆",
+        "2027年が商用化のターニングポイント：技術デモンストレーションから実用的商業利用への転換期となり、実装・導入競争が激化",
+        "部品産業への波及効果：自動車産業のサプライチェーン・製造基盤がロボット産業に流用され、部品コストダウンと信頼性向上が加速する可能性"
+      ]
+    }
+  },
+  {
+    "title": "푸두 로보틱스, 약 1억 5000만 달러 신규 투자 유치…투자 후 기업가치 20억 달러 돌파",
+    "link": "https://zdnet.co.kr/view/?no=20261231221003",
+    "published": "Thu, 31 Dec 2026 22:10:03 +0900",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-31 19:44:24",
+    "ai_summary": {
+      "title_ja": "プドゥロボティクス、約1億5000万ドルの新規投資を調達…投資後企業価値20億ドルを突破",
+      "summary": "商業用ロボット分野のグローバルリーダーであるプドゥロボティクスが約1億5000万ドルの新規資金を確保し、企業価値が20億ドルを超えた。調達資金は新製品開発の加速、製造能力の拡大、R&D強化に充当される。同社は現在15万台以上のロボットを100以上の国・地域で展開しており、フロスト&サリバンの調査では配送・清掃ロボット市場で世界1位を達成している。",
+      "insights": [
+        "プドゥロボティクスは配送・清掃・産業搬送・体化型AI・屋外管理・家庭用芝刈りの6つの製品ラインを展開する垂直統合型プレイヤーとして、屋内外・商業用途から家庭用まで広範なロボット応用領域をカバーしている",
+        "グローバル商業用サービスロボット市場での圧倒的シェア(売上・出荷量共に1位)と10業種以上への導入実績から、コマーシャルロボット市場の成熟化と多産業への急速な浸透が進行中であることが示唆される",
+        "20億ドルの企業価値突破と1億5000万ドルの追加投資は、供給チェーン強化と国際展開の加速を意味し、ロボティクス産業における資本集約化とスケール競争の激化を反映している"
+      ]
+    }
+  },
+  {
+    "title": "안랩, 로봇 보안시장 진출...'EPS for ROS' 출시",
+    "link": "https://zdnet.co.kr/view/?no=20261231165946",
+    "published": "Thu, 31 Dec 2026 16:59:46 +0900",
+    "keywords": [
+      "Physical AI"
+    ],
+    "source": "ZDNet Korea",
+    "flag": "KR",
+    "detected_at": "2026-12-31 19:44:29",
+    "ai_summary": {
+      "title_ja": "安ラブ、ロボット保安市場に進出...『EPS for ROS』を出市",
+      "summary": "セキュリティ企業の安ラブがPhysical AI時代に対応したロボット専用セキュリティソリューション『AhnLab EPS for ROS』を発表した。ROS（Robot Operating System）環境に特化したエンドポイント保安ソリューションで、ロボット内の不正プログラム実行やデータ改ざんによる誤動作リスクを軽減する。軽量設計により既存ロボットシステムの性能を損なわずにセキュリティ機能を提供する。",
+      "insights": [
+        "Physical AI時代の産業用ロボット普及に伴い、サイバー攻撃が物理的事故に直結するリスクが急増しており、ロボット専用セキュリティの需要が急速に拡大している",
+        "ROS環境での非認可プログラム実行やAIモデル・経路情報の改ざん検知・遮断機能は、自動運転・自律ロボット運用の信頼性確保に必須の技術",
+        "カーネルドライバ不要な軽量アーキテクチャにより、既存ロボットシステムの性能を維持しながらセキュリティ実装可能な設計アプローチが産業用途での採用障壁を低減する"
+      ]
+    }
+  },
+  {
+    "title": "ViTai Robotics Launches VT-TacGlove Visuotactile Data-Collection Glove",
+    "link": "https://pandaily.com/vitai-robotics-vt-tacglove-visuotactile-data-collection-glove",
+    "published": "Thu, 31 Dec 2026 07:03:47 GMT",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "Pandaily",
+    "flag": "CN",
+    "detected_at": "2026-12-31 19:44:36",
+    "ai_summary": {
+      "title_ja": "ViTai Roboticsが視覚触覚データ収集グローブ「VT-TacGlove」を発表",
+      "summary": "ViTai Roboticsは、2.8mm指先センサを備えた視覚触覚データ収集グローブ「VT-TacGlove」を発表した。本デバイスは触覚画像、手のひら圧力、手姿勢を同時に記録することが可能である。これにより、ロボット学習やハプティック技術の発展に必要な高精度な触覚データセットの構築が加速される。",
+      "insights": [
+        "マルチモーダルセンサ統合：視覚と触覚を同時取得することで、ロボットビジョン言語モデル(Robot VLM)や触覚知能の教師データとして活用可能",
+        "センサ小型化の進展：2.8mm極小指先センサの実装により、自然な手作業データ収集が実現し、ヒューマノイドロボット学習の実用性が向上",
+        "触覚データセット産業化：触覚AI学習の標準化に向けた重要なツール開発であり、製造・医療・操作タスク分野でのロボット自動化を加速"
+      ]
+    }
+  },
+  {
+    "title": "China tech in 2026: AI, Robotics, Chips, Wuxia and Auto Journeys | 2026 in Review",
+    "link": "https://technode.com/2026/12/31/china-tech-in-2026-ai-robotics-chips-wuxia-and-auto-journeys-2026-in-review/",
+    "published": "Thu, 31 Dec 2026 09:16:50 +0000",
+    "keywords": [
+      "robotics",
+      "humanoid"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-31 19:44:43",
+    "ai_summary": {
+      "title_ja": "2026年の中国テクノロジー：AI、ロボティクス、チップ、ゲーム、自動車産業のレビュー",
+      "summary": "2026年の中国テクノロジー産業は、AIの高度化と能力向上、ヒューマノイドロボットの量産化への進展、国内チップメーカーの技術進展が顕著である。さらに中国製ゲームのグローバル展開と中国車の海外販売拡大も加速している。これらの分野は中国のテクノロジー覇権確立を示す重要な指標となっている。",
+      "insights": [
+        "AI技術は単なる機能向上から実用的能力の段階へシフトしており、産業応用での競争力が高まっている",
+        "ヒューマノイドロボットが試験段階から量産段階への転換点を迎え、製造業や労働力不足への解決策として機能し始めている",
+        "国内チップ産業の進展により、米国による技術制裁に対する自立性が強化されている",
+        "ゲームや自動車といった文化・産業製品のグローバル展開拡大は、中国テクノロジーの国際的な認知度と影響力の向上を示唆している"
+      ]
+    }
+  },
+  {
+    "title": "From kung fu robots to the Microducks, 2026 offered clues about how close robots are to becoming part of everyday life | 2026 in Review",
+    "link": "https://technode.com/2026/12/31/from-kung-fu-robots-to-the-microducks-2026-offered-clues-about-how-close-robots-are-to-becoming-part-of-everyday-life-2026-in-review/",
+    "published": "Thu, 31 Dec 2026 09:16:47 +0000",
+    "keywords": [
+      "humanoid"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-31 19:44:47",
+    "ai_summary": {
+      "title_ja": "カンフー・ロボットからマイクロダックまで、2026年から見えるロボットが日常生活に統合される距離感",
+      "summary": "2026年12月19日、北京でのX-Humanoid Ecosystem Dayでは、ロボット製造にロボットが関与する光景が展示された。X-Humanoidの車輪型Tianyiロボットが人型ロボットTiangong 3.0にチップとバッテリーを取り付けるパイロット生産ラインが公開され、ロボットの実用化が現実に近づいていることが示された。",
+      "insights": [
+        "ロボット自動化生産の段階的実現：人間の関与を残しつつ、ロボット同士が協働して他のロボットを製造する段階に達している",
+        "2026年時点でのロボット実用化の加速：複数の企業による多様なロボット形態（人型・車輪型等）が産業プロセスに統合されつつある",
+        "日常生活への統合への転換点：カンフーロボットからマイクロダックまで多様なロボットが登場し、産業用から生活用ロボットへの移行段階を示唆している"
+      ]
+    }
+  },
+  {
+    "title": "Xiaomi to open-source robotics model that handled over 200 tasks in unfamiliar settings",
+    "link": "https://technode.com/2026/12/31/xiaomi-to-open-source-robotics-model-that-handled-over-200-tasks-in-unfamiliar-settings/",
+    "published": "Thu, 31 Dec 2026 07:01:55 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "TechNode",
+    "flag": "CN",
+    "detected_at": "2026-12-31 19:44:51",
+    "ai_summary": {
+      "title_ja": "シャオミが200以上のタスクを未知の環境で実行可能なロボティクスモデルをオープンソース化へ",
+      "summary": "シャオミがXiaomi-Robotics-2という汎用ロボティクス財団モデルを発表し、訓練時に未経験の環境で200以上のタスクを実行可能であることを実証した。CEO雷軍はこのモデルを近日中にオープンソース化する計画を発表している。単一のモデルウェイトセットで、柔軟な物体の取り扱いから様々な操作まで多様なロボット能力を実現している。",
+      "insights": [
+        "生成型AIの汎用性：単一モデルで200以上の多様なタスク実行が可能であり、ロボティクス分野でも大規模言語モデル的なスケーリング効果が発揮されている",
+        "オープンソース戦略：シャオミがモデルをオープンソース化することで、ロボティクス産業全体のエコシステム構築と技術普及を加速させる動き",
+        "AIロボットの実用化加速：未知環境への汎化能力が実証されたことで、実世界でのロボット導入に向けた大きな前進が示唆されている"
+      ]
+    }
+  },
+  {
     "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
     "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
     "published": "Wed, 30 Dec 2026 21:19:04 +0000",
