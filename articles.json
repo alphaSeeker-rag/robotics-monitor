@@ -1,5 +1,26 @@
 [
   {
+    "title": "Why demos don’t ship: Inside Anyware Robotics’ deployment engine for physical AI",
+    "link": "https://www.therobotreport.com/why-demos-dont-ship-inside-anyware-robotics-deployment-engine-for-physical-ai/",
+    "published": "Wed, 30 Dec 2026 21:19:04 +0000",
+    "keywords": [
+      "robotics",
+      "Physical AI"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2026-12-31 01:29:11",
+    "ai_summary": {
+      "title_ja": "デモが製品化しない理由：Anyware RoboticsのフィジカルAI展開エンジンの内部構造",
+      "summary": "Anyware Roboticsは、ファンデーションモデルとInstinctメモリ、Pixmoロボットを組み合わせることで、AIデモの成功率（90%）を産業用労働の信頼性レベル（99.9%）に高める展開エンジンを開発している。これにより、ロボティクスにおけるデモと実運用のギャップを埋めるソリューションを提供している。",
+      "insights": [
+        "AIの汎用性と産業応用のギャップ：デモレベルのAI（90%成功率）から実運用レベル（99.9%信頼性）への段階的な改善が、フィジカルAI産業化の鍵となっている",
+        "メモリシステムの重要性：Instinctメモリのような継続学習メカニズムにより、ロボットが環境変化に適応し、エラー率を大幅に低減できる",
+        "ハードウェア×ソフトウェアの統合戦略：ファンデーションモデル、メモリシステム、物理的なロボット（Pixmo）の三層統合が、実用的なAI展開の必須条件であることを示唆している"
+      ]
+    }
+  },
+  {
     "title": "1X, 가정용 휴머노이드 '네오' 첫 배송…개발자용 제품은 내년부터 공급",
     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50353",
     "published": "2026-12-30 10:52:09",
