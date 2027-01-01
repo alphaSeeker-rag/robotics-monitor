@@ -1,5 +1,25 @@
 [
   {
+    "title": "Is your organization ready for robots?",
+    "link": "https://www.therobotreport.com/is-your-organization-ready-for-robots/",
+    "published": "Thu, 31 Dec 2026 21:14:21 +0000",
+    "keywords": [
+      "robotics"
+    ],
+    "source": "The Robot Report",
+    "flag": "US",
+    "detected_at": "2027-01-01 01:46:28",
+    "ai_summary": {
+      "title_ja": "あなたの組織はロボット導入に対応できているか？",
+      "summary": "Intelのロボティクス部門のJohn Healyが、Intelが最近発表した「ロボティクス対応ギャップレポート」の調査結果を紹介している。本レポートは、組織がロボット技術の導入にどの程度準備できているかを分析したもので、産業界全体のロボット導入に向けた準備状況の現状と課題を明らかにしている。",
+      "insights": [
+        "多くの組織がロボット導入に関する戦略や人材育成の面で準備不足である可能性が高い",
+        "Intel等の大手テック企業がロボティクス分野のリーダーシップを強化し、企業の導入支援に注力している",
+        "ロボット導入の成功には、技術的インフラだけでなく、組織文化、人材育成、長期戦略の構築が不可欠である"
+      ]
+    }
+  },
+  {
     "title": "푸두로보틱스, 약 1억 5000만 달러 신규 투자 유치… 기업가치 20억 달러 돌파",
     "link": "https://www.irobotnews.com/news/articleView.html?idxno=50366",
     "published": "2026-12-31 12:42:04",
